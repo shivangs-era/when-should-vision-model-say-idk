@@ -1,0 +1,4 @@
+Condition,Always-predict error,Coverage at fixed cutoff,Error among answers,Answered and wrong,Answered,Total
+Clean,0.437,0.91,0.4098901098901099,373,910,1000
+Light blur,0.543,0.805,0.493167701863354,397,805,1000
+Strong blur,0.64,0.644,0.5745341614906833,370,644,1000

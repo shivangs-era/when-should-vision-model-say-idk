@@ -1,0 +1,3001 @@
+image_id,condition,true_label,true_class,predicted_label,predicted_class,top_score,correct,answered
+7819,Clean,1,automobile,1,automobile,0.6659932136535645,True,True
+4052,Clean,5,dog,5,dog,0.5728200078010559,True,True
+5517,Clean,1,automobile,5,dog,0.5741013884544373,False,True
+9653,Clean,6,frog,6,frog,0.7640708088874817,True,True
+8540,Clean,4,deer,6,frog,0.39562252163887024,False,True
+2049,Clean,3,cat,6,frog,0.33283668756484985,False,True
+967,Clean,9,truck,9,truck,0.8995391130447388,True,True
+6294,Clean,0,airplane,0,airplane,0.6532582640647888,True,True
+9725,Clean,8,ship,8,ship,0.43433305621147156,True,True
+5615,Clean,5,dog,5,dog,0.7271228432655334,True,True
+7969,Clean,6,frog,6,frog,0.70685875415802,True,True
+2000,Clean,1,automobile,9,truck,0.46352583169937134,False,True
+442,Clean,9,truck,9,truck,0.6274108290672302,True,True
+5745,Clean,5,dog,5,dog,0.3917895555496216,True,True
+4212,Clean,1,automobile,1,automobile,0.4305407702922821,True,True
+4582,Clean,8,ship,8,ship,0.6234272122383118,True,True
+7487,Clean,1,automobile,1,automobile,0.9400792121887207,True,True
+5625,Clean,5,dog,5,dog,0.9179977178573608,True,True
+2230,Clean,3,cat,5,dog,0.49397405982017517,False,True
+3567,Clean,6,frog,6,frog,0.9684655070304871,True,True
+8059,Clean,3,cat,5,dog,0.4952661991119385,False,True
+3229,Clean,9,truck,1,automobile,0.7539606094360352,False,True
+2689,Clean,5,dog,5,dog,0.31484976410865784,True,False
+517,Clean,9,truck,1,automobile,0.4478842616081238,False,True
+1092,Clean,6,frog,7,horse,0.41961073875427246,False,True
+6229,Clean,6,frog,2,bird,0.46928682923316956,False,True
+9676,Clean,3,cat,5,dog,0.7773167490959167,False,True
+3809,Clean,4,deer,4,deer,0.3516715466976166,True,True
+9481,Clean,2,bird,5,dog,0.6777480244636536,False,True
+7049,Clean,2,bird,2,bird,0.4047909080982208,True,True
+8886,Clean,4,deer,4,deer,0.43849262595176697,True,True
+4309,Clean,7,horse,2,bird,0.4976169168949127,False,True
+2614,Clean,0,airplane,0,airplane,0.8697614073753357,True,True
+1794,Clean,3,cat,4,deer,0.5470880270004272,False,True
+9578,Clean,3,cat,5,dog,0.5994333624839783,False,True
+4907,Clean,5,dog,5,dog,0.7069091200828552,True,True
+8376,Clean,7,horse,5,dog,0.8326708078384399,False,True
+1472,Clean,7,horse,7,horse,0.5426648855209351,True,True
+7523,Clean,0,airplane,0,airplane,0.6782598495483398,True,True
+8502,Clean,1,automobile,1,automobile,0.5752343535423279,True,True
+5288,Clean,4,deer,4,deer,0.4657839238643646,True,True
+2757,Clean,1,automobile,9,truck,0.7509733438491821,False,True
+3750,Clean,9,truck,8,ship,0.6105273365974426,False,True
+5346,Clean,7,horse,2,bird,0.2920735776424408,False,False
+6269,Clean,7,horse,7,horse,0.667264461517334,True,True
+7371,Clean,6,frog,6,frog,0.7539151906967163,True,True
+2484,Clean,1,automobile,1,automobile,0.9853750467300415,True,True
+903,Clean,5,dog,3,cat,0.35184475779533386,False,True
+8480,Clean,2,bird,2,bird,0.6520270109176636,True,True
+2006,Clean,7,horse,7,horse,0.9067339897155762,True,True
+7481,Clean,4,deer,4,deer,0.5369654893875122,True,True
+937,Clean,5,dog,5,dog,0.3777565360069275,True,True
+5949,Clean,6,frog,6,frog,0.9902297854423523,True,True
+6845,Clean,2,bird,4,deer,0.35494574904441833,False,True
+8272,Clean,9,truck,1,automobile,0.8285048007965088,False,True
+5364,Clean,7,horse,7,horse,0.45019975304603577,True,True
+6087,Clean,4,deer,6,frog,0.3007011115550995,False,False
+3706,Clean,4,deer,4,deer,0.7060589790344238,True,True
+4890,Clean,1,automobile,1,automobile,0.9263402223587036,True,True
+8846,Clean,6,frog,6,frog,0.9567154049873352,True,True
+3802,Clean,7,horse,7,horse,0.720304548740387,True,True
+7160,Clean,5,dog,5,dog,0.5168728828430176,True,True
+4457,Clean,3,cat,5,dog,0.28813430666923523,False,False
+8598,Clean,3,cat,3,cat,0.7767413854598999,True,True
+5141,Clean,6,frog,8,ship,0.4539635479450226,False,True
+4130,Clean,6,frog,5,dog,0.3403637707233429,False,True
+1319,Clean,0,airplane,0,airplane,0.8092049956321716,True,True
+6170,Clean,2,bird,6,frog,0.6335153579711914,False,True
+8987,Clean,2,bird,5,dog,0.47279468178749084,False,True
+1933,Clean,3,cat,3,cat,0.6462687253952026,True,True
+644,Clean,9,truck,0,airplane,0.3311489522457123,False,True
+8626,Clean,1,automobile,5,dog,0.6351624131202698,False,True
+415,Clean,9,truck,9,truck,0.4535444378852844,True,True
+5516,Clean,0,airplane,2,bird,0.7346400618553162,False,True
+6862,Clean,5,dog,3,cat,0.35696887969970703,False,True
+2938,Clean,2,bird,4,deer,0.47355300188064575,False,True
+5500,Clean,8,ship,8,ship,0.4776153564453125,True,True
+2771,Clean,7,horse,4,deer,0.3945481479167938,False,True
+8180,Clean,4,deer,4,deer,0.5553203225135803,True,True
+4710,Clean,3,cat,5,dog,0.5311047434806824,False,True
+7318,Clean,4,deer,4,deer,0.49685654044151306,True,True
+496,Clean,0,airplane,0,airplane,0.28393229842185974,True,False
+7117,Clean,6,frog,2,bird,0.6085342168807983,False,True
+1100,Clean,7,horse,8,ship,0.687473475933075,False,True
+9684,Clean,7,horse,6,frog,0.43624380230903625,False,True
+4580,Clean,6,frog,2,bird,0.3373032212257385,False,True
+533,Clean,5,dog,5,dog,0.7984520792961121,True,True
+1089,Clean,6,frog,6,frog,0.9425477385520935,True,True
+5078,Clean,8,ship,8,ship,0.7215631008148193,True,True
+7539,Clean,5,dog,6,frog,0.27719375491142273,False,False
+2388,Clean,0,airplane,0,airplane,0.9604544043540955,True,True
+1202,Clean,2,bird,5,dog,0.6048792600631714,False,True
+6140,Clean,9,truck,9,truck,0.9197685122489929,True,True
+6055,Clean,0,airplane,0,airplane,0.480881929397583,True,True
+9205,Clean,4,deer,4,deer,0.535186231136322,True,True
+6029,Clean,0,airplane,0,airplane,0.6484339237213135,True,True
+5023,Clean,2,bird,4,deer,0.8530120253562927,False,True
+9686,Clean,2,bird,9,truck,0.5531954169273376,False,True
+3842,Clean,8,ship,8,ship,0.4814701974391937,True,True
+6139,Clean,9,truck,9,truck,0.9024240374565125,True,True
+1619,Clean,4,deer,2,bird,0.4302750825881958,False,True
+7609,Clean,0,airplane,5,dog,0.6071287989616394,False,True
+436,Clean,2,bird,2,bird,0.25258320569992065,True,False
+1070,Clean,3,cat,5,dog,0.5646162629127502,False,True
+4313,Clean,0,airplane,2,bird,0.5131101012229919,False,True
+3558,Clean,5,dog,5,dog,0.9247223734855652,True,True
+1275,Clean,3,cat,5,dog,0.3225656747817993,False,True
+471,Clean,7,horse,7,horse,0.1757713109254837,True,False
+3791,Clean,2,bird,5,dog,0.7241767644882202,False,True
+5102,Clean,5,dog,4,deer,0.4688873887062073,False,True
+4105,Clean,7,horse,7,horse,0.6596086621284485,True,True
+9763,Clean,1,automobile,1,automobile,0.8785863518714905,True,True
+589,Clean,9,truck,9,truck,0.4803149700164795,True,True
+8926,Clean,4,deer,4,deer,0.9078391194343567,True,True
+1174,Clean,1,automobile,1,automobile,0.5709275007247925,True,True
+331,Clean,9,truck,9,truck,0.6468934416770935,True,True
+3144,Clean,1,automobile,1,automobile,0.9381633400917053,True,True
+1086,Clean,4,deer,2,bird,0.2979486286640167,False,False
+7675,Clean,8,ship,5,dog,0.5943935513496399,False,True
+5094,Clean,9,truck,0,airplane,0.4334529936313629,False,True
+6013,Clean,6,frog,6,frog,0.8340864181518555,True,True
+1206,Clean,1,automobile,1,automobile,0.8147481679916382,True,True
+6097,Clean,5,dog,5,dog,0.8947760462760925,True,True
+9439,Clean,0,airplane,4,deer,0.2634427547454834,False,False
+3862,Clean,4,deer,4,deer,0.2988291382789612,True,False
+3505,Clean,4,deer,5,dog,0.4125414788722992,False,True
+2303,Clean,2,bird,6,frog,0.3413935899734497,False,True
+7699,Clean,9,truck,9,truck,0.7654011249542236,True,True
+9782,Clean,2,bird,2,bird,0.43556779623031616,True,True
+1681,Clean,5,dog,6,frog,0.28922221064567566,False,False
+6128,Clean,0,airplane,8,ship,0.5619120001792908,False,True
+5200,Clean,3,cat,3,cat,0.5123061537742615,True,True
+3428,Clean,2,bird,2,bird,0.4801423251628876,True,True
+8537,Clean,0,airplane,0,airplane,0.8068402409553528,True,True
+6307,Clean,4,deer,7,horse,0.31442609429359436,False,False
+5525,Clean,3,cat,7,horse,0.517233669757843,False,True
+4933,Clean,3,cat,5,dog,0.9336827397346497,False,True
+6000,Clean,8,ship,8,ship,0.5626489520072937,True,True
+9121,Clean,3,cat,3,cat,0.43307700753211975,True,True
+7184,Clean,5,dog,5,dog,0.31856682896614075,True,False
+6497,Clean,4,deer,4,deer,0.5142770409584045,True,True
+8702,Clean,0,airplane,8,ship,0.8311352133750916,False,True
+4413,Clean,6,frog,6,frog,0.7951485514640808,True,True
+3670,Clean,9,truck,9,truck,0.906159520149231,True,True
+2467,Clean,9,truck,9,truck,0.5643805861473083,True,True
+2207,Clean,3,cat,3,cat,0.22401203215122223,True,False
+3573,Clean,2,bird,2,bird,0.2831515669822693,True,False
+8637,Clean,4,deer,4,deer,0.5035090446472168,True,True
+3627,Clean,4,deer,1,automobile,0.8334118723869324,False,True
+9393,Clean,4,deer,4,deer,0.43787145614624023,True,True
+9488,Clean,6,frog,5,dog,0.46675071120262146,False,True
+8243,Clean,4,deer,4,deer,0.5476601123809814,True,True
+3948,Clean,1,automobile,1,automobile,0.348825067281723,True,True
+6240,Clean,2,bird,2,bird,0.46622177958488464,True,True
+1071,Clean,6,frog,6,frog,0.8559198975563049,True,True
+7885,Clean,3,cat,5,dog,0.41178613901138306,False,True
+8610,Clean,2,bird,3,cat,0.19819141924381256,False,False
+8635,Clean,6,frog,6,frog,0.5231715440750122,True,True
+6489,Clean,8,ship,8,ship,0.9208135008811951,True,True
+1507,Clean,2,bird,8,ship,0.7918047308921814,False,True
+2997,Clean,2,bird,5,dog,0.8467912673950195,False,True
+6221,Clean,0,airplane,8,ship,0.9733337759971619,False,True
+2667,Clean,1,automobile,1,automobile,0.9729490280151367,True,True
+5219,Clean,2,bird,6,frog,0.6177180409431458,False,True
+2428,Clean,6,frog,6,frog,0.42257580161094666,True,True
+2874,Clean,8,ship,8,ship,0.45219773054122925,True,True
+3308,Clean,7,horse,7,horse,0.5518977046012878,True,True
+4120,Clean,4,deer,2,bird,0.8738918900489807,False,True
+5030,Clean,4,deer,4,deer,0.6531888246536255,True,True
+6867,Clean,6,frog,6,frog,0.881470263004303,True,True
+7635,Clean,9,truck,9,truck,0.4153596758842468,True,True
+126,Clean,8,ship,0,airplane,0.6574738621711731,False,True
+4243,Clean,6,frog,6,frog,0.9176064133644104,True,True
+1377,Clean,3,cat,5,dog,0.2390071451663971,False,False
+406,Clean,0,airplane,0,airplane,0.993368923664093,True,True
+5832,Clean,9,truck,6,frog,0.4644832909107208,False,True
+7089,Clean,7,horse,7,horse,0.7962128520011902,True,True
+3261,Clean,0,airplane,0,airplane,0.8993273377418518,True,True
+9961,Clean,3,cat,5,dog,0.6190077066421509,False,True
+6696,Clean,0,airplane,4,deer,0.48863646388053894,False,True
+5114,Clean,7,horse,7,horse,0.5112003684043884,True,True
+6964,Clean,5,dog,5,dog,0.823465883731842,True,True
+5446,Clean,6,frog,5,dog,0.7181187272071838,False,True
+5649,Clean,0,airplane,0,airplane,0.3730129301548004,True,True
+5636,Clean,4,deer,4,deer,0.27128517627716064,True,False
+8837,Clean,1,automobile,1,automobile,0.9888948202133179,True,True
+1149,Clean,7,horse,5,dog,0.33333349227905273,False,True
+8389,Clean,1,automobile,1,automobile,0.8087336421012878,True,True
+4073,Clean,6,frog,6,frog,0.5909652709960938,True,True
+5379,Clean,4,deer,4,deer,0.5130530595779419,True,True
+7981,Clean,5,dog,5,dog,0.8964226245880127,True,True
+3395,Clean,9,truck,9,truck,0.6486189961433411,True,True
+9208,Clean,0,airplane,8,ship,0.4483773708343506,False,True
+1478,Clean,7,horse,7,horse,0.8670585751533508,True,True
+3232,Clean,7,horse,5,dog,0.5917664766311646,False,True
+5592,Clean,3,cat,3,cat,0.47732287645339966,True,True
+4298,Clean,9,truck,9,truck,0.8095992207527161,True,True
+525,Clean,5,dog,6,frog,0.4007636606693268,False,True
+6196,Clean,3,cat,2,bird,0.25709328055381775,False,False
+5521,Clean,9,truck,1,automobile,0.9676699638366699,False,True
+7386,Clean,5,dog,5,dog,0.7650454044342041,True,True
+901,Clean,6,frog,6,frog,0.4200986921787262,True,True
+2293,Clean,8,ship,1,automobile,0.5748660564422607,False,True
+9313,Clean,7,horse,5,dog,0.3199848234653473,False,False
+2682,Clean,7,horse,4,deer,0.2949150800704956,False,False
+5885,Clean,4,deer,4,deer,0.45091354846954346,True,True
+8273,Clean,6,frog,6,frog,0.767568826675415,True,True
+6692,Clean,6,frog,6,frog,0.8772048950195312,True,True
+975,Clean,0,airplane,0,airplane,0.783374011516571,True,True
+1662,Clean,3,cat,7,horse,0.2281745970249176,False,False
+2782,Clean,0,airplane,1,automobile,0.38056832551956177,False,True
+9271,Clean,0,airplane,0,airplane,0.8087599873542786,True,True
+1078,Clean,0,airplane,0,airplane,0.9790999293327332,True,True
+9832,Clean,2,bird,4,deer,0.2369910478591919,False,False
+3813,Clean,8,ship,8,ship,0.9657164216041565,True,True
+1985,Clean,6,frog,2,bird,0.4223850667476654,False,True
+9519,Clean,9,truck,9,truck,0.7808086276054382,True,True
+4866,Clean,9,truck,9,truck,0.7594725489616394,True,True
+5558,Clean,7,horse,7,horse,0.34356582164764404,True,True
+8625,Clean,5,dog,5,dog,0.8022592663764954,True,True
+5095,Clean,8,ship,8,ship,0.7914850115776062,True,True
+6887,Clean,4,deer,6,frog,0.3956765830516815,False,True
+7887,Clean,5,dog,5,dog,0.8680723905563354,True,True
+1708,Clean,7,horse,2,bird,0.5178263783454895,False,True
+3020,Clean,1,automobile,1,automobile,0.7588428258895874,True,True
+4466,Clean,1,automobile,8,ship,0.7506392002105713,False,True
+3251,Clean,5,dog,4,deer,0.42552074790000916,False,True
+1240,Clean,2,bird,6,frog,0.321975976228714,False,True
+1666,Clean,6,frog,6,frog,0.7861078977584839,True,True
+3800,Clean,9,truck,1,automobile,0.3608648180961609,False,True
+88,Clean,8,ship,8,ship,0.35159897804260254,True,True
+5567,Clean,6,frog,6,frog,0.6897525787353516,True,True
+7370,Clean,3,cat,0,airplane,0.3552490472793579,False,True
+1907,Clean,1,automobile,9,truck,0.26892733573913574,False,False
+9096,Clean,9,truck,9,truck,0.8391897082328796,True,True
+6062,Clean,3,cat,4,deer,0.3870100677013397,False,True
+1425,Clean,4,deer,3,cat,0.29602035880088806,False,False
+8581,Clean,8,ship,8,ship,0.6211267709732056,True,True
+9973,Clean,0,airplane,0,airplane,0.43894776701927185,True,True
+9253,Clean,2,bird,0,airplane,0.8957865238189697,False,True
+9231,Clean,7,horse,5,dog,0.25669899582862854,False,False
+4435,Clean,3,cat,5,dog,0.5568444132804871,False,True
+7895,Clean,4,deer,6,frog,0.5532087683677673,False,True
+5053,Clean,7,horse,5,dog,0.2992783784866333,False,False
+1935,Clean,6,frog,5,dog,0.37743234634399414,False,True
+8334,Clean,6,frog,6,frog,0.4856950342655182,True,True
+1502,Clean,2,bird,4,deer,0.3637416362762451,False,True
+7565,Clean,1,automobile,1,automobile,0.7691578269004822,True,True
+3565,Clean,1,automobile,1,automobile,0.8356356620788574,True,True
+2269,Clean,3,cat,4,deer,0.5503547191619873,False,True
+6834,Clean,1,automobile,9,truck,0.41607314348220825,False,True
+8628,Clean,7,horse,5,dog,0.5090652108192444,False,True
+393,Clean,2,bird,5,dog,0.6855076551437378,False,True
+3076,Clean,2,bird,2,bird,0.44920438528060913,True,True
+9744,Clean,1,automobile,9,truck,0.9408503770828247,False,True
+8735,Clean,3,cat,7,horse,0.34112629294395447,False,True
+3788,Clean,7,horse,7,horse,0.7148575186729431,True,True
+3757,Clean,4,deer,8,ship,0.5438238978385925,False,True
+4387,Clean,0,airplane,2,bird,0.602676272392273,False,True
+8045,Clean,5,dog,5,dog,0.4082512855529785,True,True
+174,Clean,9,truck,9,truck,0.7701112031936646,True,True
+3626,Clean,9,truck,9,truck,0.6183643937110901,True,True
+8149,Clean,9,truck,9,truck,0.7072139382362366,True,True
+8266,Clean,5,dog,5,dog,0.32725897431373596,True,True
+4489,Clean,7,horse,7,horse,0.9522973299026489,True,True
+1603,Clean,3,cat,3,cat,0.2818193733692169,True,False
+63,Clean,3,cat,1,automobile,0.5625442862510681,False,True
+1162,Clean,7,horse,7,horse,0.8930892944335938,True,True
+4302,Clean,2,bird,5,dog,0.42805278301239014,False,True
+8172,Clean,5,dog,5,dog,0.3289775252342224,True,True
+6590,Clean,5,dog,5,dog,0.9533755779266357,True,True
+8704,Clean,8,ship,0,airplane,0.47176918387413025,False,True
+6021,Clean,3,cat,5,dog,0.750450611114502,False,True
+1166,Clean,3,cat,6,frog,0.35589924454689026,False,True
+2971,Clean,4,deer,4,deer,0.7561681866645813,True,True
+2026,Clean,5,dog,5,dog,0.4212455451488495,True,True
+7836,Clean,0,airplane,0,airplane,0.6717550754547119,True,True
+4941,Clean,6,frog,3,cat,0.4267129898071289,False,True
+7423,Clean,6,frog,6,frog,0.7803548574447632,True,True
+8806,Clean,3,cat,5,dog,0.4472270905971527,False,True
+3658,Clean,2,bird,4,deer,0.30214187502861023,False,False
+5062,Clean,5,dog,2,bird,0.5420202016830444,False,True
+6209,Clean,7,horse,7,horse,0.8559536933898926,True,True
+364,Clean,9,truck,9,truck,0.9678138494491577,True,True
+3331,Clean,8,ship,8,ship,0.7411585450172424,True,True
+8650,Clean,2,bird,5,dog,0.9325171113014221,False,True
+6670,Clean,3,cat,5,dog,0.22838419675827026,False,False
+2767,Clean,5,dog,4,deer,0.5418232083320618,False,True
+1853,Clean,9,truck,9,truck,0.7395163178443909,True,True
+7787,Clean,5,dog,5,dog,0.6975957155227661,True,True
+6940,Clean,1,automobile,1,automobile,0.6639911532402039,True,True
+484,Clean,5,dog,5,dog,0.5412426590919495,True,True
+474,Clean,5,dog,5,dog,0.7031661868095398,True,True
+2023,Clean,5,dog,6,frog,0.6191529631614685,False,True
+253,Clean,9,truck,9,truck,0.3779813349246979,True,True
+6908,Clean,6,frog,6,frog,0.6421409845352173,True,True
+7239,Clean,4,deer,0,airplane,0.2835242450237274,False,False
+6295,Clean,8,ship,8,ship,0.6655173301696777,True,True
+1453,Clean,5,dog,4,deer,0.36574453115463257,False,True
+5563,Clean,1,automobile,2,bird,0.4247322380542755,False,True
+4494,Clean,8,ship,8,ship,0.8852313160896301,True,True
+7567,Clean,7,horse,5,dog,0.5257987976074219,False,True
+4916,Clean,6,frog,6,frog,0.44999250769615173,True,True
+6176,Clean,9,truck,9,truck,0.7669225931167603,True,True
+3841,Clean,9,truck,9,truck,0.9451429843902588,True,True
+1803,Clean,2,bird,5,dog,0.5517926812171936,False,True
+2371,Clean,4,deer,8,ship,0.718813955783844,False,True
+1919,Clean,4,deer,7,horse,0.41696545481681824,False,True
+3025,Clean,2,bird,6,frog,0.22418537735939026,False,False
+1016,Clean,1,automobile,1,automobile,0.8448933362960815,True,True
+1177,Clean,9,truck,9,truck,0.7363293170928955,True,True
+2384,Clean,5,dog,4,deer,0.630331814289093,False,True
+452,Clean,7,horse,5,dog,0.46072423458099365,False,True
+1463,Clean,0,airplane,0,airplane,0.801550030708313,True,True
+4677,Clean,4,deer,4,deer,0.3628448247909546,True,True
+7108,Clean,2,bird,5,dog,0.5034865736961365,False,True
+5960,Clean,2,bird,2,bird,0.4253692924976349,True,True
+8712,Clean,1,automobile,1,automobile,0.7683335542678833,True,True
+5683,Clean,6,frog,2,bird,0.4840775430202484,False,True
+6828,Clean,3,cat,5,dog,0.4843909442424774,False,True
+1889,Clean,9,truck,8,ship,0.522284209728241,False,True
+5163,Clean,5,dog,5,dog,0.7236256003379822,True,True
+4254,Clean,8,ship,8,ship,0.9685201644897461,True,True
+3625,Clean,8,ship,0,airplane,0.5437784790992737,False,True
+7143,Clean,4,deer,2,bird,0.41995275020599365,False,True
+700,Clean,7,horse,7,horse,0.7414402961730957,True,True
+4619,Clean,9,truck,8,ship,0.6933412551879883,False,True
+9830,Clean,1,automobile,1,automobile,0.5313682556152344,True,True
+1186,Clean,4,deer,4,deer,0.6721568703651428,True,True
+5499,Clean,6,frog,6,frog,0.457983136177063,True,True
+6249,Clean,5,dog,5,dog,0.40113043785095215,True,True
+62,Clean,6,frog,6,frog,0.31111598014831543,True,False
+5376,Clean,5,dog,5,dog,0.7055636048316956,True,True
+7904,Clean,1,automobile,1,automobile,0.8840685486793518,True,True
+6633,Clean,0,airplane,2,bird,0.299687922000885,False,False
+3127,Clean,4,deer,6,frog,0.4339365065097809,False,True
+4598,Clean,1,automobile,1,automobile,0.6471767425537109,True,True
+8281,Clean,3,cat,5,dog,0.8674570322036743,False,True
+8086,Clean,4,deer,2,bird,0.3362850546836853,False,True
+4780,Clean,0,airplane,0,airplane,0.8021173477172852,True,True
+6066,Clean,2,bird,6,frog,0.3625222146511078,False,True
+4444,Clean,8,ship,8,ship,0.8681154251098633,True,True
+6270,Clean,2,bird,6,frog,0.9105107188224792,False,True
+781,Clean,1,automobile,8,ship,0.3254036605358124,False,True
+3266,Clean,7,horse,7,horse,0.7264330983161926,True,True
+8512,Clean,9,truck,9,truck,0.5651211142539978,True,True
+6130,Clean,1,automobile,1,automobile,0.6463304758071899,True,True
+4528,Clean,5,dog,5,dog,0.4158593714237213,True,True
+7053,Clean,1,automobile,1,automobile,0.5996084809303284,True,True
+3309,Clean,4,deer,2,bird,0.5017228126525879,False,True
+7408,Clean,4,deer,5,dog,0.4036893844604492,False,True
+6306,Clean,0,airplane,9,truck,0.706055760383606,False,True
+313,Clean,0,airplane,0,airplane,0.2886524796485901,True,False
+8669,Clean,4,deer,5,dog,0.4874488115310669,False,True
+9858,Clean,4,deer,5,dog,0.3590647280216217,False,True
+4908,Clean,6,frog,2,bird,0.2780311703681946,False,False
+2309,Clean,6,frog,5,dog,0.6426286101341248,False,True
+8433,Clean,3,cat,5,dog,0.5983771681785583,False,True
+5881,Clean,3,cat,5,dog,0.6175722479820251,False,True
+4268,Clean,4,deer,6,frog,0.4285833239555359,False,True
+7594,Clean,0,airplane,1,automobile,0.4820670485496521,False,True
+779,Clean,5,dog,6,frog,0.8924857974052429,False,True
+9358,Clean,2,bird,8,ship,0.4423789381980896,False,True
+4959,Clean,7,horse,7,horse,0.8177905082702637,True,True
+5469,Clean,5,dog,2,bird,0.2635916471481323,False,False
+9282,Clean,7,horse,2,bird,0.4117206335067749,False,True
+9818,Clean,0,airplane,8,ship,0.6505306959152222,False,True
+7169,Clean,1,automobile,1,automobile,0.8245380520820618,True,True
+8569,Clean,6,frog,6,frog,0.5473934412002563,True,True
+4501,Clean,5,dog,5,dog,0.8471149206161499,True,True
+5927,Clean,6,frog,2,bird,0.5178329944610596,False,True
+8832,Clean,6,frog,6,frog,0.6758036017417908,True,True
+8393,Clean,8,ship,8,ship,0.5218738317489624,True,True
+1691,Clean,8,ship,8,ship,0.9690362811088562,True,True
+2654,Clean,5,dog,6,frog,0.539248526096344,False,True
+3805,Clean,9,truck,9,truck,0.7855808734893799,True,True
+218,Clean,8,ship,8,ship,0.2610883116722107,True,False
+3136,Clean,4,deer,4,deer,0.4353902041912079,True,True
+7642,Clean,9,truck,9,truck,0.6498936414718628,True,True
+2943,Clean,1,automobile,1,automobile,0.6860417127609253,True,True
+1534,Clean,4,deer,4,deer,0.6463614106178284,True,True
+121,Clean,3,cat,4,deer,0.27821478247642517,False,False
+7856,Clean,6,frog,6,frog,0.46214479207992554,True,True
+1280,Clean,3,cat,5,dog,0.8266448378562927,False,True
+2168,Clean,5,dog,6,frog,0.3466632664203644,False,True
+2818,Clean,5,dog,5,dog,0.7362912893295288,True,True
+7114,Clean,1,automobile,1,automobile,0.8492472767829895,True,True
+223,Clean,4,deer,5,dog,0.6903945803642273,False,True
+795,Clean,7,horse,5,dog,0.5727165937423706,False,True
+5799,Clean,1,automobile,2,bird,0.5445522665977478,False,True
+950,Clean,3,cat,5,dog,0.3973725736141205,False,True
+5632,Clean,3,cat,9,truck,0.5327039361000061,False,True
+653,Clean,6,frog,6,frog,0.6270554661750793,True,True
+8136,Clean,3,cat,2,bird,0.25823974609375,False,False
+3333,Clean,2,bird,2,bird,0.49636369943618774,True,True
+921,Clean,9,truck,1,automobile,0.47389328479766846,False,True
+7502,Clean,8,ship,8,ship,0.5071542263031006,True,True
+8968,Clean,8,ship,8,ship,0.5825474858283997,True,True
+5497,Clean,3,cat,5,dog,0.36142000555992126,False,True
+2379,Clean,0,airplane,0,airplane,0.48674115538597107,True,True
+2786,Clean,4,deer,7,horse,0.48098182678222656,False,True
+692,Clean,2,bird,2,bird,0.8072361946105957,True,True
+3112,Clean,0,airplane,0,airplane,0.6983422636985779,True,True
+6394,Clean,0,airplane,8,ship,0.5882477164268494,False,True
+3574,Clean,5,dog,0,airplane,0.33216217160224915,False,True
+4365,Clean,9,truck,9,truck,0.5503578186035156,True,True
+8240,Clean,7,horse,7,horse,0.8467048406600952,True,True
+953,Clean,1,automobile,0,airplane,0.4191190302371979,False,True
+4843,Clean,1,automobile,1,automobile,0.9378291368484497,True,True
+9092,Clean,6,frog,6,frog,0.864351749420166,True,True
+6526,Clean,8,ship,8,ship,0.7496308088302612,True,True
+1049,Clean,4,deer,1,automobile,0.60154128074646,False,True
+2879,Clean,0,airplane,2,bird,0.3937540054321289,False,True
+7271,Clean,7,horse,7,horse,0.4388786852359772,True,True
+8666,Clean,0,airplane,8,ship,0.9098145961761475,False,True
+9086,Clean,0,airplane,0,airplane,0.8032750487327576,True,True
+7283,Clean,3,cat,5,dog,0.4601558446884155,False,True
+9206,Clean,8,ship,8,ship,0.5702157616615295,True,True
+1189,Clean,0,airplane,0,airplane,0.493977427482605,True,True
+5381,Clean,3,cat,3,cat,0.6240654587745667,True,True
+7128,Clean,7,horse,3,cat,0.5461199879646301,False,True
+4577,Clean,6,frog,6,frog,0.7514522075653076,True,True
+7413,Clean,1,automobile,1,automobile,0.5798293948173523,True,True
+8486,Clean,4,deer,4,deer,0.5628348588943481,True,True
+5043,Clean,0,airplane,8,ship,0.49566519260406494,False,True
+5157,Clean,6,frog,6,frog,0.6598929762840271,True,True
+1672,Clean,6,frog,2,bird,0.3824352025985718,False,True
+9113,Clean,1,automobile,2,bird,0.3942092955112457,False,True
+2533,Clean,8,ship,3,cat,0.5897709131240845,False,True
+5990,Clean,8,ship,8,ship,0.8444327116012573,True,True
+8642,Clean,3,cat,6,frog,0.9015862345695496,False,True
+7979,Clean,3,cat,3,cat,0.5525962114334106,True,True
+1767,Clean,2,bird,2,bird,0.6063774228096008,True,True
+2901,Clean,2,bird,2,bird,0.5555451512336731,True,True
+351,Clean,1,automobile,1,automobile,0.6281900405883789,True,True
+6789,Clean,1,automobile,1,automobile,0.7315143346786499,True,True
+2712,Clean,1,automobile,8,ship,0.8709450960159302,False,True
+7460,Clean,5,dog,5,dog,0.7491231560707092,True,True
+60,Clean,7,horse,7,horse,0.42834144830703735,True,True
+8142,Clean,7,horse,9,truck,0.2783820629119873,False,False
+946,Clean,0,airplane,0,airplane,0.3901551067829132,True,True
+193,Clean,1,automobile,1,automobile,0.40494856238365173,True,True
+8842,Clean,4,deer,6,frog,0.47900819778442383,False,True
+1577,Clean,5,dog,5,dog,0.5099063515663147,True,True
+1334,Clean,3,cat,2,bird,0.6728501915931702,False,True
+2723,Clean,2,bird,8,ship,0.48916491866111755,False,True
+4672,Clean,6,frog,6,frog,0.7736158967018127,True,True
+5091,Clean,0,airplane,3,cat,0.3824479281902313,False,True
+5772,Clean,9,truck,9,truck,0.5115265846252441,True,True
+1124,Clean,3,cat,2,bird,0.7455201148986816,False,True
+6607,Clean,7,horse,7,horse,0.6529054045677185,True,True
+3569,Clean,9,truck,6,frog,0.7239740490913391,False,True
+8359,Clean,2,bird,2,bird,0.7286644577980042,True,True
+54,Clean,8,ship,8,ship,0.9635558128356934,True,True
+6801,Clean,6,frog,6,frog,0.9674832224845886,True,True
+5132,Clean,1,automobile,9,truck,0.5057852864265442,False,True
+6092,Clean,5,dog,5,dog,0.607939600944519,True,True
+8577,Clean,3,cat,2,bird,0.36656829714775085,False,True
+6402,Clean,8,ship,9,truck,0.38261935114860535,False,True
+31,Clean,5,dog,5,dog,0.3497921824455261,True,True
+160,Clean,2,bird,2,bird,0.4798169434070587,True,True
+3691,Clean,1,automobile,1,automobile,0.9557878971099854,True,True
+7291,Clean,3,cat,5,dog,0.774196445941925,False,True
+5729,Clean,8,ship,8,ship,0.7273569107055664,True,True
+7237,Clean,7,horse,7,horse,0.6182839274406433,True,True
+7415,Clean,3,cat,4,deer,0.3940483331680298,False,True
+6734,Clean,8,ship,8,ship,0.9103673100471497,True,True
+1637,Clean,5,dog,4,deer,0.24761620163917542,False,False
+1634,Clean,6,frog,6,frog,0.658267617225647,True,True
+5967,Clean,9,truck,9,truck,0.896228015422821,True,True
+7017,Clean,1,automobile,2,bird,0.32602933049201965,False,True
+799,Clean,2,bird,2,bird,0.3404328525066376,True,True
+6630,Clean,7,horse,7,horse,0.5442237854003906,True,True
+6398,Clean,6,frog,6,frog,0.2337685525417328,True,False
+6064,Clean,5,dog,2,bird,0.2971186339855194,False,False
+231,Clean,1,automobile,1,automobile,0.9118633270263672,True,True
+4500,Clean,3,cat,2,bird,0.2380439043045044,False,False
+6070,Clean,8,ship,9,truck,0.7017518877983093,False,True
+6644,Clean,0,airplane,0,airplane,0.714815080165863,True,True
+8548,Clean,3,cat,5,dog,0.5469435453414917,False,True
+9242,Clean,7,horse,7,horse,0.5343371033668518,True,True
+1331,Clean,8,ship,8,ship,0.8002203702926636,True,True
+841,Clean,0,airplane,0,airplane,0.6710829734802246,True,True
+556,Clean,6,frog,6,frog,0.6536353826522827,True,True
+3634,Clean,3,cat,2,bird,0.5102059841156006,False,True
+4099,Clean,4,deer,6,frog,0.4172528386116028,False,True
+7920,Clean,9,truck,9,truck,0.41538381576538086,True,True
+6623,Clean,0,airplane,0,airplane,0.4914782643318176,True,True
+8681,Clean,2,bird,6,frog,0.3419620096683502,False,True
+9075,Clean,0,airplane,0,airplane,0.7791298031806946,True,True
+7110,Clean,3,cat,5,dog,0.29527193307876587,False,False
+7220,Clean,9,truck,2,bird,0.4276832640171051,False,True
+4919,Clean,8,ship,8,ship,0.9647500514984131,True,True
+8269,Clean,8,ship,8,ship,0.7064700722694397,True,True
+6645,Clean,6,frog,6,frog,0.5123217105865479,True,True
+2873,Clean,9,truck,9,truck,0.815107524394989,True,True
+6044,Clean,7,horse,2,bird,0.24326419830322266,False,False
+9230,Clean,2,bird,8,ship,0.5301399827003479,False,True
+9213,Clean,2,bird,7,horse,0.8166293501853943,False,True
+5236,Clean,0,airplane,8,ship,0.6853194236755371,False,True
+4024,Clean,8,ship,8,ship,0.3950120508670807,True,True
+3115,Clean,5,dog,2,bird,0.6556086540222168,False,True
+8417,Clean,1,automobile,1,automobile,0.593324601650238,True,True
+3643,Clean,8,ship,8,ship,0.8837985992431641,True,True
+4149,Clean,9,truck,9,truck,0.8735104203224182,True,True
+8868,Clean,4,deer,6,frog,0.3933084011077881,False,True
+7520,Clean,4,deer,2,bird,0.33558759093284607,False,True
+6312,Clean,2,bird,2,bird,0.5564641356468201,True,True
+706,Clean,2,bird,8,ship,0.30136364698410034,False,False
+1971,Clean,4,deer,5,dog,0.503140389919281,False,True
+4143,Clean,5,dog,5,dog,0.9604957699775696,True,True
+6119,Clean,1,automobile,1,automobile,0.9326192736625671,True,True
+2331,Clean,2,bird,3,cat,0.2808763086795807,False,False
+9735,Clean,6,frog,8,ship,0.6540610194206238,False,True
+9033,Clean,2,bird,5,dog,0.7248202562332153,False,True
+9587,Clean,7,horse,9,truck,0.31007665395736694,False,False
+4792,Clean,0,airplane,2,bird,0.37932494282722473,False,True
+8239,Clean,8,ship,8,ship,0.5198463797569275,True,True
+679,Clean,5,dog,2,bird,0.5080145597457886,False,True
+4615,Clean,5,dog,4,deer,0.48862332105636597,False,True
+2341,Clean,0,airplane,0,airplane,0.8073503375053406,True,True
+9824,Clean,1,automobile,9,truck,0.7176424860954285,False,True
+1030,Clean,3,cat,9,truck,0.6059004664421082,False,True
+4624,Clean,5,dog,5,dog,0.6196483373641968,True,True
+7380,Clean,7,horse,2,bird,0.36677679419517517,False,True
+2380,Clean,8,ship,8,ship,0.9164760708808899,True,True
+6325,Clean,7,horse,7,horse,0.9681879878044128,True,True
+2029,Clean,3,cat,5,dog,0.347204327583313,False,True
+750,Clean,9,truck,9,truck,0.880681574344635,True,True
+2535,Clean,0,airplane,6,frog,0.6715210676193237,False,True
+3502,Clean,8,ship,5,dog,0.5449532866477966,False,True
+4771,Clean,0,airplane,0,airplane,0.71347576379776,True,True
+2509,Clean,2,bird,9,truck,0.2788248658180237,False,False
+4401,Clean,1,automobile,1,automobile,0.3738434910774231,True,True
+2147,Clean,7,horse,2,bird,0.5919380187988281,False,True
+3085,Clean,2,bird,2,bird,0.3167758882045746,True,False
+2693,Clean,9,truck,1,automobile,0.4989332854747772,False,True
+3138,Clean,8,ship,8,ship,0.8500326871871948,True,True
+3066,Clean,1,automobile,9,truck,0.6569986939430237,False,True
+9846,Clean,8,ship,8,ship,0.6512808203697205,True,True
+473,Clean,0,airplane,2,bird,0.327450156211853,False,True
+734,Clean,9,truck,1,automobile,0.4704457223415375,False,True
+9050,Clean,5,dog,2,bird,0.4009012281894684,False,True
+8640,Clean,1,automobile,1,automobile,0.9958603978157043,True,True
+4146,Clean,2,bird,2,bird,0.4191056489944458,True,True
+9889,Clean,8,ship,8,ship,0.4704797565937042,True,True
+2277,Clean,5,dog,5,dog,0.8689973950386047,True,True
+8838,Clean,8,ship,8,ship,0.9718317985534668,True,True
+1675,Clean,5,dog,5,dog,0.8101433515548706,True,True
+2954,Clean,9,truck,9,truck,0.7082661986351013,True,True
+5168,Clean,7,horse,7,horse,0.5811955332756042,True,True
+5732,Clean,3,cat,5,dog,0.4823741018772125,False,True
+414,Clean,1,automobile,1,automobile,0.9088583588600159,True,True
+1779,Clean,3,cat,5,dog,0.6258876919746399,False,True
+9155,Clean,5,dog,5,dog,0.676161527633667,True,True
+8442,Clean,6,frog,6,frog,0.8811682462692261,True,True
+9366,Clean,2,bird,2,bird,0.31109559535980225,True,False
+9533,Clean,0,airplane,2,bird,0.5529070496559143,False,True
+4492,Clean,8,ship,8,ship,0.9913030862808228,True,True
+7773,Clean,4,deer,8,ship,0.4584542512893677,False,True
+2036,Clean,5,dog,5,dog,0.42519256472587585,True,True
+4060,Clean,6,frog,6,frog,0.9796792268753052,True,True
+8538,Clean,7,horse,2,bird,0.7212045788764954,False,True
+2835,Clean,4,deer,8,ship,0.33112695813179016,False,True
+4446,Clean,0,airplane,1,automobile,0.4882607161998749,False,True
+9127,Clean,8,ship,8,ship,0.6000128388404846,True,True
+2394,Clean,6,frog,6,frog,0.6738129258155823,True,True
+3554,Clean,1,automobile,1,automobile,0.6690934896469116,True,True
+2815,Clean,3,cat,5,dog,0.31447961926460266,False,False
+1389,Clean,5,dog,6,frog,0.45210278034210205,False,True
+3260,Clean,7,horse,7,horse,0.7477051615715027,True,True
+9554,Clean,7,horse,7,horse,0.9450077414512634,True,True
+6509,Clean,9,truck,1,automobile,0.9265204668045044,False,True
+5970,Clean,1,automobile,1,automobile,0.8831886649131775,True,True
+1260,Clean,1,automobile,1,automobile,0.48937878012657166,True,True
+916,Clean,3,cat,5,dog,0.24195106327533722,False,False
+4633,Clean,1,automobile,1,automobile,0.9739675521850586,True,True
+531,Clean,0,airplane,5,dog,0.4425729513168335,False,True
+6544,Clean,0,airplane,0,airplane,0.6551348567008972,True,True
+5433,Clean,3,cat,5,dog,0.7634992003440857,False,True
+6694,Clean,3,cat,5,dog,0.49346697330474854,False,True
+5159,Clean,6,frog,6,frog,0.5853408575057983,True,True
+2252,Clean,3,cat,5,dog,0.5102736353874207,False,True
+3458,Clean,5,dog,5,dog,0.4985308349132538,True,True
+2209,Clean,4,deer,4,deer,0.5404988527297974,True,True
+8847,Clean,5,dog,4,deer,0.7148218750953674,False,True
+7505,Clean,7,horse,5,dog,0.45857441425323486,False,True
+7201,Clean,4,deer,5,dog,0.4507482051849365,False,True
+5587,Clean,0,airplane,0,airplane,0.553334653377533,True,True
+1497,Clean,8,ship,8,ship,0.4920637905597687,True,True
+5161,Clean,3,cat,3,cat,0.5838336944580078,True,True
+7175,Clean,7,horse,7,horse,0.8071882128715515,True,True
+9873,Clean,2,bird,2,bird,0.28766393661499023,True,False
+110,Clean,4,deer,4,deer,0.6383994221687317,True,True
+449,Clean,2,bird,2,bird,0.6826968789100647,True,True
+9641,Clean,6,frog,2,bird,0.6177811026573181,False,True
+155,Clean,5,dog,5,dog,0.6859899163246155,True,True
+2737,Clean,8,ship,1,automobile,0.4467453360557556,False,True
+7127,Clean,5,dog,5,dog,0.6031297445297241,True,True
+2810,Clean,9,truck,1,automobile,0.3660776615142822,False,True
+8911,Clean,4,deer,8,ship,0.31398794054985046,False,False
+7042,Clean,8,ship,8,ship,0.9486306309700012,True,True
+8257,Clean,3,cat,5,dog,0.4424559772014618,False,True
+6577,Clean,1,automobile,9,truck,0.6868661046028137,False,True
+6659,Clean,1,automobile,1,automobile,0.6168121099472046,True,True
+1768,Clean,2,bird,8,ship,0.41875535249710083,False,True
+9342,Clean,6,frog,6,frog,0.6612844467163086,True,True
+7418,Clean,8,ship,4,deer,0.3109983205795288,False,False
+4245,Clean,1,automobile,1,automobile,0.8366780877113342,True,True
+1079,Clean,6,frog,6,frog,0.6346971392631531,True,True
+9883,Clean,7,horse,2,bird,0.3129657804965973,False,False
+3896,Clean,7,horse,5,dog,0.8041518926620483,False,True
+3897,Clean,0,airplane,0,airplane,0.6873123645782471,True,True
+242,Clean,8,ship,1,automobile,0.4026523232460022,False,True
+8995,Clean,9,truck,9,truck,0.4449872076511383,True,True
+6818,Clean,7,horse,7,horse,0.7359112501144409,True,True
+5969,Clean,5,dog,2,bird,0.7579700946807861,False,True
+3639,Clean,7,horse,7,horse,0.6472434401512146,True,True
+3523,Clean,4,deer,6,frog,0.47944360971450806,False,True
+6155,Clean,8,ship,8,ship,0.6607098579406738,True,True
+1782,Clean,3,cat,5,dog,0.6633917689323425,False,True
+5399,Clean,6,frog,6,frog,0.3921239376068115,True,True
+107,Clean,6,frog,6,frog,0.7719635963439941,True,True
+2852,Clean,2,bird,2,bird,0.399918794631958,True,True
+2994,Clean,8,ship,8,ship,0.899357259273529,True,True
+4207,Clean,1,automobile,1,automobile,0.7350472807884216,True,True
+610,Clean,6,frog,6,frog,0.8494407534599304,True,True
+8643,Clean,0,airplane,8,ship,0.5767476558685303,False,True
+534,Clean,6,frog,6,frog,0.657033383846283,True,True
+3571,Clean,5,dog,5,dog,0.38962531089782715,True,True
+2045,Clean,1,automobile,1,automobile,0.7107085585594177,True,True
+9030,Clean,2,bird,2,bird,0.5884441137313843,True,True
+4354,Clean,7,horse,5,dog,0.365774542093277,False,True
+4020,Clean,8,ship,8,ship,0.5554037094116211,True,True
+4328,Clean,0,airplane,0,airplane,0.8831488490104675,True,True
+9915,Clean,2,bird,2,bird,0.8008812665939331,True,True
+1735,Clean,0,airplane,0,airplane,0.37834393978118896,True,True
+172,Clean,9,truck,1,automobile,0.5313897132873535,False,True
+9573,Clean,2,bird,5,dog,0.5060997605323792,False,True
+881,Clean,4,deer,4,deer,0.33351922035217285,True,True
+9839,Clean,3,cat,7,horse,0.5112553834915161,False,True
+77,Clean,3,cat,5,dog,0.46593034267425537,False,True
+7081,Clean,4,deer,2,bird,0.31139007210731506,False,False
+2157,Clean,3,cat,5,dog,0.397775262594223,False,True
+2333,Clean,6,frog,6,frog,0.9210445880889893,True,True
+7831,Clean,2,bird,4,deer,0.39439862966537476,False,True
+6286,Clean,8,ship,9,truck,0.31248292326927185,False,False
+275,Clean,5,dog,5,dog,0.6626883745193481,True,True
+3837,Clean,9,truck,9,truck,0.6031118035316467,True,True
+6856,Clean,6,frog,6,frog,0.40527456998825073,True,True
+9737,Clean,5,dog,5,dog,0.4362120032310486,True,True
+7870,Clean,6,frog,6,frog,0.40963780879974365,True,True
+6507,Clean,4,deer,2,bird,0.40964576601982117,False,True
+9582,Clean,5,dog,5,dog,0.79740971326828,True,True
+6263,Clean,2,bird,2,bird,0.5670220255851746,True,True
+420,Clean,4,deer,4,deer,0.4010622799396515,True,True
+6822,Clean,4,deer,5,dog,0.4782434403896332,False,True
+6977,Clean,7,horse,5,dog,0.7374577522277832,False,True
+6662,Clean,6,frog,4,deer,0.27188342809677124,False,False
+7731,Clean,1,automobile,1,automobile,0.8777517676353455,True,True
+580,Clean,4,deer,4,deer,0.41444242000579834,True,True
+4749,Clean,2,bird,2,bird,0.3390956223011017,True,True
+6331,Clean,0,airplane,0,airplane,0.7735236287117004,True,True
+9807,Clean,1,automobile,2,bird,0.6615475416183472,False,True
+3877,Clean,4,deer,4,deer,0.491441011428833,True,True
+9423,Clean,2,bird,4,deer,0.3883665204048157,False,True
+5947,Clean,5,dog,5,dog,0.982008695602417,True,True
+7004,Clean,3,cat,4,deer,0.6138153672218323,False,True
+202,Clean,8,ship,8,ship,0.7502973079681396,True,True
+7633,Clean,7,horse,7,horse,0.6555740833282471,True,True
+1462,Clean,4,deer,4,deer,0.4589845538139343,True,True
+1584,Clean,7,horse,4,deer,0.6864763498306274,False,True
+8427,Clean,2,bird,4,deer,0.6024428606033325,False,True
+4048,Clean,5,dog,7,horse,0.772995114326477,False,True
+2919,Clean,8,ship,8,ship,0.9301629662513733,True,True
+4071,Clean,3,cat,6,frog,0.8896163702011108,False,True
+2751,Clean,2,bird,2,bird,0.4997623562812805,True,True
+255,Clean,0,airplane,8,ship,0.28489673137664795,False,False
+7119,Clean,5,dog,8,ship,0.4181634187698364,False,True
+7944,Clean,2,bird,2,bird,0.924887478351593,True,True
+7537,Clean,4,deer,2,bird,0.4012105166912079,False,True
+5716,Clean,0,airplane,0,airplane,0.8313775062561035,True,True
+7362,Clean,9,truck,9,truck,0.5494290590286255,True,True
+4088,Clean,7,horse,7,horse,0.6268160939216614,True,True
+1480,Clean,1,automobile,8,ship,0.6280465722084045,False,True
+5512,Clean,9,truck,9,truck,0.3419167101383209,True,True
+7463,Clean,2,bird,2,bird,0.821502149105072,True,True
+2501,Clean,4,deer,4,deer,0.3079085648059845,True,False
+7554,Clean,7,horse,5,dog,0.6805623173713684,False,True
+9209,Clean,9,truck,1,automobile,0.8058331608772278,False,True
+8778,Clean,3,cat,2,bird,0.5317510366439819,False,True
+8189,Clean,8,ship,9,truck,0.35455164313316345,False,True
+5921,Clean,7,horse,6,frog,0.3470918536186218,False,True
+1432,Clean,9,truck,9,truck,0.5738863945007324,True,True
+9054,Clean,8,ship,0,airplane,0.36161673069000244,False,True
+1253,Clean,8,ship,8,ship,0.9401542544364929,True,True
+4189,Clean,1,automobile,1,automobile,0.7415368556976318,True,True
+7452,Clean,4,deer,4,deer,0.6637820601463318,True,True
+2729,Clean,5,dog,5,dog,0.46784719824790955,True,True
+3832,Clean,7,horse,7,horse,0.335632860660553,True,True
+3879,Clean,7,horse,7,horse,0.5176570415496826,True,True
+3521,Clean,8,ship,8,ship,0.4233337938785553,True,True
+2283,Clean,4,deer,6,frog,0.5564454793930054,False,True
+9107,Clean,5,dog,2,bird,0.2531968355178833,False,False
+1869,Clean,8,ship,8,ship,0.8591954708099365,True,True
+5345,Clean,4,deer,4,deer,0.240516796708107,True,False
+9594,Clean,9,truck,9,truck,0.6418887376785278,True,True
+9569,Clean,6,frog,6,frog,0.4787820279598236,True,True
+8443,Clean,2,bird,2,bird,0.18987204134464264,True,False
+4195,Clean,3,cat,2,bird,0.29904669523239136,False,False
+2862,Clean,6,frog,5,dog,0.42781513929367065,False,True
+3445,Clean,0,airplane,0,airplane,0.6081274151802063,True,True
+1310,Clean,0,airplane,8,ship,0.611249566078186,False,True
+1631,Clean,1,automobile,1,automobile,0.9080755710601807,True,True
+9774,Clean,5,dog,6,frog,0.24698501825332642,False,False
+417,Clean,7,horse,5,dog,0.740698516368866,False,True
+9451,Clean,8,ship,8,ship,0.6101434826850891,True,True
+1972,Clean,6,frog,5,dog,0.44131550192832947,False,True
+2127,Clean,2,bird,7,horse,0.4699708819389343,False,True
+5242,Clean,0,airplane,0,airplane,0.6610768437385559,True,True
+865,Clean,1,automobile,1,automobile,0.5452285408973694,True,True
+8465,Clean,9,truck,1,automobile,0.6384496092796326,False,True
+9917,Clean,2,bird,2,bird,0.41917675733566284,True,True
+7769,Clean,4,deer,4,deer,0.43932268023490906,True,True
+7242,Clean,7,horse,4,deer,0.392752081155777,False,True
+7057,Clean,6,frog,6,frog,0.97557133436203,True,True
+7933,Clean,3,cat,5,dog,0.4337088465690613,False,True
+2454,Clean,1,automobile,8,ship,0.5755276679992676,False,True
+1267,Clean,4,deer,4,deer,0.39831843972206116,True,True
+2616,Clean,1,automobile,1,automobile,0.5823200941085815,True,True
+7541,Clean,0,airplane,2,bird,0.6579065322875977,False,True
+7037,Clean,7,horse,5,dog,0.4633081257343292,False,True
+7336,Clean,5,dog,5,dog,0.2791963815689087,True,False
+9476,Clean,8,ship,8,ship,0.9751099944114685,True,True
+2999,Clean,6,frog,6,frog,0.6504045128822327,True,True
+9727,Clean,6,frog,6,frog,0.3736545443534851,True,True
+2131,Clean,7,horse,7,horse,0.7680795192718506,True,True
+1836,Clean,4,deer,4,deer,0.44019484519958496,True,True
+4420,Clean,5,dog,5,dog,0.38346943259239197,True,True
+7038,Clean,0,airplane,0,airplane,0.39009982347488403,True,True
+4688,Clean,7,horse,7,horse,0.8745015263557434,True,True
+7538,Clean,5,dog,4,deer,0.4138137996196747,False,True
+9584,Clean,3,cat,3,cat,0.3763001263141632,True,True
+922,Clean,9,truck,9,truck,0.6288263201713562,True,True
+874,Clean,3,cat,5,dog,0.7430089116096497,False,True
+5131,Clean,6,frog,6,frog,0.4717687964439392,True,True
+9524,Clean,4,deer,4,deer,0.5689343214035034,True,True
+8514,Clean,7,horse,4,deer,0.3456002175807953,False,True
+2858,Clean,4,deer,4,deer,0.6940538287162781,True,True
+6925,Clean,2,bird,2,bird,0.4431876838207245,True,True
+4800,Clean,9,truck,9,truck,0.8885663151741028,True,True
+8233,Clean,4,deer,6,frog,0.6235026121139526,False,True
+90,Clean,0,airplane,0,airplane,0.5762523412704468,True,True
+807,Clean,4,deer,6,frog,0.5337001085281372,False,True
+7405,Clean,7,horse,7,horse,0.7765320539474487,True,True
+4731,Clean,4,deer,4,deer,0.5346866250038147,True,True
+4222,Clean,8,ship,0,airplane,0.45489925146102905,False,True
+9057,Clean,8,ship,3,cat,0.5103052258491516,False,True
+3702,Clean,1,automobile,8,ship,0.42122164368629456,False,True
+8052,Clean,7,horse,7,horse,0.7437541484832764,True,True
+4603,Clean,6,frog,6,frog,0.5774569511413574,True,True
+9956,Clean,0,airplane,0,airplane,0.46168771386146545,True,True
+9849,Clean,0,airplane,2,bird,0.49616387486457825,False,True
+7173,Clean,1,automobile,6,frog,0.7149471044540405,False,True
+1943,Clean,8,ship,8,ship,0.6443692445755005,True,True
+8845,Clean,2,bird,2,bird,0.7309624552726746,True,True
+5835,Clean,3,cat,4,deer,0.33358970284461975,False,True
+7043,Clean,6,frog,6,frog,0.8504224419593811,True,True
+7910,Clean,3,cat,5,dog,0.7342233061790466,False,True
+6857,Clean,2,bird,2,bird,0.41565826535224915,True,True
+9857,Clean,0,airplane,1,automobile,0.9460551142692566,False,True
+6665,Clean,4,deer,5,dog,0.6366691589355469,False,True
+5479,Clean,2,bird,5,dog,0.3048301041126251,False,False
+9013,Clean,7,horse,7,horse,0.676969051361084,True,True
+6689,Clean,8,ship,4,deer,0.4649712145328522,False,True
+7448,Clean,9,truck,9,truck,0.6932407021522522,True,True
+9517,Clean,9,truck,6,frog,0.2813165783882141,False,False
+4806,Clean,1,automobile,1,automobile,0.9018412232398987,True,True
+1222,Clean,9,truck,1,automobile,0.8399760127067566,False,True
+9463,Clean,9,truck,1,automobile,0.3548288345336914,False,True
+8219,Clean,3,cat,3,cat,0.3758351504802704,True,True
+8975,Clean,8,ship,8,ship,0.9963165521621704,True,True
+5150,Clean,4,deer,4,deer,0.39422303438186646,True,True
+3108,Clean,8,ship,2,bird,0.21320636570453644,False,False
+6157,Clean,0,airplane,4,deer,0.4866172671318054,False,True
+9507,Clean,0,airplane,8,ship,0.4629828631877899,False,True
+8578,Clean,2,bird,5,dog,0.9360900521278381,False,True
+8916,Clean,6,frog,6,frog,0.3500444293022156,True,True
+175,Clean,9,truck,9,truck,0.6836786270141602,True,True
+1874,Clean,8,ship,0,airplane,0.7205043435096741,False,True
+8348,Clean,6,frog,6,frog,0.5784326791763306,True,True
+4177,Clean,6,frog,6,frog,0.7552512884140015,True,True
+1427,Clean,9,truck,9,truck,0.454708069562912,True,True
+8007,Clean,0,airplane,6,frog,0.4332175552845001,False,True
+6204,Clean,4,deer,7,horse,0.7210079431533813,False,True
+9938,Clean,9,truck,9,truck,0.7917971014976501,True,True
+6582,Clean,4,deer,4,deer,0.5944581627845764,True,True
+6274,Clean,9,truck,9,truck,0.639882504940033,True,True
+5718,Clean,1,automobile,1,automobile,0.7030781507492065,True,True
+8286,Clean,7,horse,2,bird,0.44115179777145386,False,True
+9135,Clean,7,horse,7,horse,0.5603346228599548,True,True
+6549,Clean,0,airplane,8,ship,0.7640650272369385,False,True
+8343,Clean,3,cat,5,dog,0.34318941831588745,False,True
+1956,Clean,7,horse,7,horse,0.7569174766540527,True,True
+2189,Clean,2,bird,2,bird,0.8708693385124207,True,True
+9442,Clean,4,deer,7,horse,0.25150349736213684,False,False
+6194,Clean,1,automobile,1,automobile,0.4090706408023834,True,True
+9403,Clean,9,truck,5,dog,0.4357033967971802,False,True
+2734,Clean,7,horse,7,horse,0.8786165118217468,True,True
+3935,Clean,4,deer,7,horse,0.48070263862609863,False,True
+6980,Clean,0,airplane,9,truck,0.42082130908966064,False,True
+2177,Clean,9,truck,5,dog,0.4157361388206482,False,True
+6036,Clean,0,airplane,0,airplane,0.8399215340614319,True,True
+4946,Clean,4,deer,2,bird,0.3729936480522156,False,True
+4386,Clean,6,frog,6,frog,0.5612778067588806,True,True
+2187,Clean,5,dog,6,frog,0.5104647874832153,False,True
+9040,Clean,2,bird,5,dog,0.5119887590408325,False,True
+1752,Clean,5,dog,5,dog,0.5074138045310974,True,True
+7012,Clean,7,horse,7,horse,0.8274106979370117,True,True
+7433,Clean,5,dog,5,dog,0.8548616766929626,True,True
+3827,Clean,4,deer,4,deer,0.40312185883522034,True,True
+1895,Clean,8,ship,0,airplane,0.5736427307128906,False,True
+4340,Clean,0,airplane,0,airplane,0.9494176506996155,True,True
+8936,Clean,9,truck,9,truck,0.2534691095352173,True,False
+8294,Clean,8,ship,8,ship,0.992095410823822,True,True
+663,Clean,6,frog,6,frog,0.7268968224525452,True,True
+2944,Clean,9,truck,1,automobile,0.596271276473999,False,True
+7875,Clean,2,bird,2,bird,0.5034633874893188,True,True
+7595,Clean,1,automobile,9,truck,0.407980352640152,False,True
+6349,Clean,0,airplane,2,bird,0.5836527347564697,False,True
+443,Clean,9,truck,1,automobile,0.47464993596076965,False,True
+4639,Clean,0,airplane,2,bird,0.2962316870689392,False,False
+9764,Clean,2,bird,2,bird,0.33462756872177124,True,True
+5770,Clean,8,ship,8,ship,0.8054993748664856,True,True
+9307,Clean,7,horse,7,horse,0.5342090725898743,True,True
+1168,Clean,3,cat,2,bird,0.3491075038909912,False,True
+2760,Clean,2,bird,5,dog,0.3807642161846161,False,True
+2507,Clean,0,airplane,0,airplane,0.2404995560646057,True,False
+9601,Clean,1,automobile,5,dog,0.9632778763771057,False,True
+2921,Clean,8,ship,8,ship,0.9832344055175781,True,True
+2459,Clean,5,dog,5,dog,0.9119518995285034,True,True
+9368,Clean,1,automobile,1,automobile,0.8622249364852905,True,True
+9957,Clean,0,airplane,1,automobile,0.649074137210846,False,True
+3890,Clean,7,horse,6,frog,0.34274011850357056,False,True
+1997,Clean,9,truck,0,airplane,0.6073142886161804,False,True
+8284,Clean,2,bird,6,frog,0.6246545314788818,False,True
+721,Clean,8,ship,8,ship,0.9187767505645752,True,True
+323,Clean,3,cat,5,dog,0.2676819860935211,False,False
+2804,Clean,3,cat,2,bird,0.3015325963497162,False,False
+9469,Clean,0,airplane,0,airplane,0.6606310606002808,True,True
+3878,Clean,5,dog,5,dog,0.6486902236938477,True,True
+6591,Clean,5,dog,5,dog,0.4578866958618164,True,True
+2855,Clean,3,cat,5,dog,0.9397928714752197,False,True
+9598,Clean,9,truck,9,truck,0.5504364967346191,True,True
+2861,Clean,5,dog,5,dog,0.6291515827178955,True,True
+7372,Clean,5,dog,5,dog,0.900033175945282,True,True
+2657,Clean,7,horse,7,horse,0.5491098165512085,True,True
+1589,Clean,6,frog,6,frog,0.9450643062591553,True,True
+5165,Clean,2,bird,2,bird,0.7284913659095764,True,True
+5564,Clean,6,frog,8,ship,0.3880683481693268,False,True
+3846,Clean,9,truck,9,truck,0.48451417684555054,True,True
+9386,Clean,4,deer,2,bird,0.4742470979690552,False,True
+8603,Clean,1,automobile,1,automobile,0.853236734867096,True,True
+1568,Clean,0,airplane,0,airplane,0.47213035821914673,True,True
+2642,Clean,7,horse,2,bird,0.460688978433609,False,True
+5336,Clean,3,cat,3,cat,0.5583494305610657,True,True
+9041,Clean,5,dog,3,cat,0.5114781856536865,False,True
+1311,Clean,8,ship,8,ship,0.9815293550491333,True,True
+1369,Clean,8,ship,8,ship,0.8342222571372986,True,True
+2401,Clean,3,cat,5,dog,0.5863062143325806,False,True
+7573,Clean,1,automobile,0,airplane,0.32767346501350403,False,True
+6512,Clean,2,bird,5,dog,0.3488825559616089,False,True
+9243,Clean,3,cat,5,dog,0.5128538608551025,False,True
+2646,Clean,3,cat,3,cat,0.36628273129463196,True,True
+1301,Clean,1,automobile,1,automobile,0.9063982367515564,True,True
+1881,Clean,9,truck,9,truck,0.6543211340904236,True,True
+4028,Clean,0,airplane,0,airplane,0.7433747053146362,True,True
+8875,Clean,8,ship,1,automobile,0.8269215226173401,False,True
+2247,Clean,5,dog,2,bird,0.5181905627250671,False,True
+5210,Clean,5,dog,5,dog,0.5307087898254395,True,True
+2927,Clean,8,ship,0,airplane,0.9265925288200378,False,True
+6435,Clean,9,truck,8,ship,0.5887580513954163,False,True
+1169,Clean,7,horse,4,deer,0.2955161929130554,False,False
+3340,Clean,6,frog,6,frog,0.8402718901634216,True,True
+8413,Clean,9,truck,9,truck,0.47324636578559875,True,True
+3365,Clean,9,truck,9,truck,0.7038544416427612,True,True
+1148,Clean,2,bird,6,frog,0.3142608106136322,False,False
+9349,Clean,9,truck,8,ship,0.7695903778076172,False,True
+2856,Clean,2,bird,5,dog,0.5148462057113647,False,True
+9464,Clean,4,deer,4,deer,0.6429879665374756,True,True
+9835,Clean,7,horse,7,horse,0.28857100009918213,True,False
+8271,Clean,3,cat,5,dog,0.5827007293701172,False,True
+3562,Clean,8,ship,8,ship,0.8997877836227417,True,True
+9365,Clean,6,frog,6,frog,0.7920203804969788,True,True
+5313,Clean,3,cat,3,cat,0.28209689259529114,True,False
+5994,Clean,4,deer,3,cat,0.3752360939979553,False,True
+8943,Clean,7,horse,5,dog,0.4116441011428833,False,True
+9461,Clean,4,deer,6,frog,0.4974645972251892,False,True
+7044,Clean,4,deer,5,dog,0.7399532198905945,False,True
+9472,Clean,8,ship,8,ship,0.5672096610069275,True,True
+1119,Clean,7,horse,7,horse,0.9700418710708618,True,True
+6317,Clean,9,truck,9,truck,0.25898244976997375,True,False
+3987,Clean,1,automobile,1,automobile,0.5826432704925537,True,True
+9621,Clean,6,frog,6,frog,0.8817515969276428,True,True
+6043,Clean,5,dog,5,dog,0.46039754152297974,True,True
+9894,Clean,1,automobile,8,ship,0.538242518901825,False,True
+9190,Clean,3,cat,5,dog,0.510610818862915,False,True
+8648,Clean,1,automobile,1,automobile,0.49239450693130493,True,True
+6861,Clean,8,ship,1,automobile,0.7163780927658081,False,True
+654,Clean,9,truck,3,cat,0.6235190033912659,False,True
+9813,Clean,1,automobile,1,automobile,0.9035236239433289,True,True
+1187,Clean,1,automobile,1,automobile,0.8504189252853394,True,True
+9234,Clean,2,bird,2,bird,0.3949986398220062,True,True
+7033,Clean,8,ship,8,ship,0.8039213418960571,True,True
+5082,Clean,6,frog,6,frog,0.3402113616466522,True,True
+7758,Clean,7,horse,7,horse,0.8579651117324829,True,True
+9285,Clean,8,ship,8,ship,0.9559652209281921,True,True
+8421,Clean,2,bird,3,cat,0.3221452534198761,False,True
+5276,Clean,9,truck,9,truck,0.49764731526374817,True,True
+3074,Clean,1,automobile,1,automobile,0.9758388996124268,True,True
+8415,Clean,0,airplane,0,airplane,0.6139746904373169,True,True
+1164,Clean,8,ship,8,ship,0.8966279625892639,True,True
+5759,Clean,9,truck,9,truck,0.8914957046508789,True,True
+4656,Clean,9,truck,9,truck,0.6733476519584656,True,True
+2765,Clean,9,truck,9,truck,0.7217382192611694,True,True
+9841,Clean,0,airplane,0,airplane,0.5648475289344788,True,True
+3174,Clean,2,bird,1,automobile,0.675493061542511,False,True
+5349,Clean,3,cat,5,dog,0.41858455538749695,False,True
+1063,Clean,4,deer,6,frog,0.7520898580551147,False,True
+8689,Clean,6,frog,6,frog,0.8719739317893982,True,True
+7962,Clean,3,cat,5,dog,0.6819368004798889,False,True
+925,Clean,5,dog,5,dog,0.8470194339752197,True,True
+9854,Clean,9,truck,9,truck,0.8382696509361267,True,True
+2198,Clean,8,ship,8,ship,0.7943198680877686,True,True
+4586,Clean,0,airplane,2,bird,0.6704990863800049,False,True
+1044,Clean,8,ship,8,ship,0.9237720966339111,True,True
+3483,Clean,0,airplane,0,airplane,0.6771787405014038,True,True
+2875,Clean,1,automobile,1,automobile,0.5782743692398071,True,True
+7733,Clean,0,airplane,0,airplane,0.8417457938194275,True,True
+1566,Clean,7,horse,7,horse,0.7650412917137146,True,True
+2415,Clean,6,frog,3,cat,0.2522982358932495,False,False
+3265,Clean,8,ship,8,ship,0.5679242014884949,True,True
+4198,Clean,8,ship,0,airplane,0.5247659087181091,False,True
+8026,Clean,0,airplane,8,ship,0.8781917691230774,False,True
+2847,Clean,8,ship,0,airplane,0.30665403604507446,False,False
+7072,Clean,8,ship,8,ship,0.6327784061431885,True,True
+2321,Clean,2,bird,9,truck,0.388207346200943,False,True
+1562,Clean,6,frog,6,frog,0.9982479810714722,True,True
+9322,Clean,2,bird,5,dog,0.24414508044719696,False,False
+9891,Clean,2,bird,5,dog,0.3877105712890625,False,True
+49,Clean,6,frog,6,frog,0.4354283809661865,True,True
+8227,Clean,7,horse,4,deer,0.2483123242855072,False,False
+7803,Clean,0,airplane,8,ship,0.7839301824569702,False,True
+9195,Clean,6,frog,6,frog,0.9313713312149048,True,True
+7720,Clean,5,dog,5,dog,0.7858673930168152,True,True
+5380,Clean,1,automobile,9,truck,0.6583565473556519,False,True
+2519,Clean,4,deer,5,dog,0.5481972098350525,False,True
+2630,Clean,2,bird,2,bird,0.4526376724243164,True,True
+748,Clean,2,bird,7,horse,0.5544809699058533,False,True
+7757,Clean,6,frog,5,dog,0.43794894218444824,False,True
+1038,Clean,2,bird,2,bird,0.8236059546470642,True,True
+6707,Clean,2,bird,2,bird,0.7244056463241577,True,True
+4181,Clean,0,airplane,2,bird,0.31841111183166504,False,False
+3394,Clean,1,automobile,6,frog,0.5345379710197449,False,True
+6756,Clean,5,dog,5,dog,0.81337970495224,True,True
+6525,Clean,3,cat,5,dog,0.7652245163917542,False,True
+1984,Clean,7,horse,7,horse,0.5105453133583069,True,True
+7911,Clean,2,bird,5,dog,0.57937091588974,False,True
+1359,Clean,9,truck,9,truck,0.8211728930473328,True,True
+6610,Clean,8,ship,8,ship,0.7896343469619751,True,True
+6420,Clean,7,horse,5,dog,0.7847781777381897,False,True
+858,Clean,7,horse,7,horse,0.9281026124954224,True,True
+21,Clean,0,airplane,0,airplane,0.580925703048706,True,True
+5802,Clean,6,frog,6,frog,0.5482028722763062,True,True
+9941,Clean,1,automobile,1,automobile,0.8464366793632507,True,True
+7270,Clean,9,truck,9,truck,0.46845999360084534,True,True
+5899,Clean,1,automobile,1,automobile,0.6929959058761597,True,True
+9398,Clean,8,ship,5,dog,0.44425275921821594,False,True
+1468,Clean,3,cat,5,dog,0.5205446481704712,False,True
+7166,Clean,1,automobile,1,automobile,0.8207738399505615,True,True
+4735,Clean,8,ship,8,ship,0.4494549334049225,True,True
+3662,Clean,6,frog,6,frog,0.35174936056137085,True,True
+1457,Clean,1,automobile,1,automobile,0.5540465712547302,True,True
+7710,Clean,9,truck,9,truck,0.4638122320175171,True,True
+1197,Clean,0,airplane,0,airplane,0.606086254119873,True,True
+6755,Clean,9,truck,7,horse,0.45257920026779175,False,True
+8821,Clean,7,horse,7,horse,0.428087055683136,True,True
+8553,Clean,7,horse,4,deer,0.5253210663795471,False,True
+3046,Clean,8,ship,8,ship,0.8834052085876465,True,True
+2752,Clean,3,cat,5,dog,0.8433842658996582,False,True
+4733,Clean,6,frog,6,frog,0.674811065196991,True,True
+3512,Clean,4,deer,6,frog,0.39460489153862,False,True
+3532,Clean,5,dog,5,dog,0.8920513391494751,True,True
+7007,Clean,9,truck,1,automobile,0.5106620788574219,False,True
+3893,Clean,9,truck,1,automobile,0.5862330198287964,False,True
+2348,Clean,4,deer,3,cat,0.47268572449684143,False,True
+622,Clean,1,automobile,1,automobile,0.9784038662910461,True,True
+4628,Clean,5,dog,5,dog,0.8500803112983704,True,True
+127,Clean,3,cat,3,cat,0.5946233868598938,True,True
+3504,Clean,9,truck,9,truck,0.6847212910652161,True,True
+7819,Light blur,1,automobile,8,ship,0.524337887763977,False,True
+4052,Light blur,5,dog,5,dog,0.4833272397518158,True,True
+5517,Light blur,1,automobile,5,dog,0.4546360969543457,False,True
+9653,Light blur,6,frog,2,bird,0.27823540568351746,False,False
+8540,Light blur,4,deer,4,deer,0.2834884524345398,True,False
+2049,Light blur,3,cat,4,deer,0.25981953740119934,False,False
+967,Light blur,9,truck,9,truck,0.7185854315757751,True,True
+6294,Light blur,0,airplane,0,airplane,0.5669547319412231,True,True
+9725,Light blur,8,ship,8,ship,0.3594476580619812,True,True
+5615,Light blur,5,dog,5,dog,0.35208314657211304,True,True
+7969,Light blur,6,frog,2,bird,0.4003005623817444,False,True
+2000,Light blur,1,automobile,9,truck,0.23178817331790924,False,False
+442,Light blur,9,truck,9,truck,0.4409005343914032,True,True
+5745,Light blur,5,dog,3,cat,0.25209182500839233,False,False
+4212,Light blur,1,automobile,8,ship,0.2673848271369934,False,False
+4582,Light blur,8,ship,8,ship,0.6028838157653809,True,True
+7487,Light blur,1,automobile,1,automobile,0.7054653763771057,True,True
+5625,Light blur,5,dog,5,dog,0.7171791195869446,True,True
+2230,Light blur,3,cat,5,dog,0.5219682455062866,False,True
+3567,Light blur,6,frog,3,cat,0.34899628162384033,False,True
+8059,Light blur,3,cat,5,dog,0.4863531291484833,False,True
+3229,Light blur,9,truck,1,automobile,0.2732795476913452,False,False
+2689,Light blur,5,dog,5,dog,0.29265931248664856,True,False
+517,Light blur,9,truck,8,ship,0.36433061957359314,False,True
+1092,Light blur,6,frog,7,horse,0.3178863823413849,False,False
+6229,Light blur,6,frog,2,bird,0.40698131918907166,False,True
+9676,Light blur,3,cat,5,dog,0.6410038471221924,False,True
+3809,Light blur,4,deer,4,deer,0.34467267990112305,True,True
+9481,Light blur,2,bird,5,dog,0.5238606929779053,False,True
+7049,Light blur,2,bird,2,bird,0.3761880397796631,True,True
+8886,Light blur,4,deer,5,dog,0.3317660987377167,False,True
+4309,Light blur,7,horse,2,bird,0.478401780128479,False,True
+2614,Light blur,0,airplane,0,airplane,0.6971075534820557,True,True
+1794,Light blur,3,cat,4,deer,0.47423821687698364,False,True
+9578,Light blur,3,cat,5,dog,0.5512481331825256,False,True
+4907,Light blur,5,dog,5,dog,0.6831437349319458,True,True
+8376,Light blur,7,horse,5,dog,0.7505452632904053,False,True
+1472,Light blur,7,horse,7,horse,0.43947935104370117,True,True
+7523,Light blur,0,airplane,0,airplane,0.711304247379303,True,True
+8502,Light blur,1,automobile,1,automobile,0.4498003423213959,True,True
+5288,Light blur,4,deer,4,deer,0.5703377723693848,True,True
+2757,Light blur,1,automobile,9,truck,0.6296464800834656,False,True
+3750,Light blur,9,truck,8,ship,0.6802158951759338,False,True
+5346,Light blur,7,horse,2,bird,0.30382925271987915,False,False
+6269,Light blur,7,horse,0,airplane,0.19442185759544373,False,False
+7371,Light blur,6,frog,6,frog,0.31067025661468506,True,False
+2484,Light blur,1,automobile,1,automobile,0.6256605982780457,True,True
+903,Light blur,5,dog,5,dog,0.4490443766117096,True,True
+8480,Light blur,2,bird,2,bird,0.6250741481781006,True,True
+2006,Light blur,7,horse,4,deer,0.431674063205719,False,True
+7481,Light blur,4,deer,4,deer,0.5431033372879028,True,True
+937,Light blur,5,dog,2,bird,0.32759878039360046,False,True
+5949,Light blur,6,frog,6,frog,0.8585391044616699,True,True
+6845,Light blur,2,bird,4,deer,0.3836860656738281,False,True
+8272,Light blur,9,truck,2,bird,0.27420535683631897,False,False
+5364,Light blur,7,horse,4,deer,0.35468432307243347,False,True
+6087,Light blur,4,deer,2,bird,0.2630747854709625,False,False
+3706,Light blur,4,deer,4,deer,0.5776004791259766,True,True
+4890,Light blur,1,automobile,1,automobile,0.5774628520011902,True,True
+8846,Light blur,6,frog,6,frog,0.5899401307106018,True,True
+3802,Light blur,7,horse,7,horse,0.3539183437824249,True,True
+7160,Light blur,5,dog,5,dog,0.48669004440307617,True,True
+4457,Light blur,3,cat,5,dog,0.3108398914337158,False,False
+8598,Light blur,3,cat,3,cat,0.6804870367050171,True,True
+5141,Light blur,6,frog,5,dog,0.3373429477214813,False,True
+4130,Light blur,6,frog,3,cat,0.4103325605392456,False,True
+1319,Light blur,0,airplane,0,airplane,0.5093977451324463,True,True
+6170,Light blur,2,bird,4,deer,0.4263515770435333,False,True
+8987,Light blur,2,bird,5,dog,0.4053722620010376,False,True
+1933,Light blur,3,cat,3,cat,0.7026964426040649,True,True
+644,Light blur,9,truck,8,ship,0.2600712180137634,False,False
+8626,Light blur,1,automobile,5,dog,0.6171641945838928,False,True
+415,Light blur,9,truck,8,ship,0.6988433003425598,False,True
+5516,Light blur,0,airplane,2,bird,0.6532133221626282,False,True
+6862,Light blur,5,dog,3,cat,0.3799647390842438,False,True
+2938,Light blur,2,bird,4,deer,0.4232262670993805,False,True
+5500,Light blur,8,ship,8,ship,0.49238166213035583,True,True
+2771,Light blur,7,horse,4,deer,0.3860430419445038,False,True
+8180,Light blur,4,deer,4,deer,0.5969621539115906,True,True
+4710,Light blur,3,cat,5,dog,0.6600281596183777,False,True
+7318,Light blur,4,deer,4,deer,0.3836859166622162,True,True
+496,Light blur,0,airplane,2,bird,0.19089074432849884,False,False
+7117,Light blur,6,frog,2,bird,0.5200658440589905,False,True
+1100,Light blur,7,horse,8,ship,0.528316855430603,False,True
+9684,Light blur,7,horse,2,bird,0.3228144943714142,False,True
+4580,Light blur,6,frog,2,bird,0.3302443325519562,False,True
+533,Light blur,5,dog,5,dog,0.5864987969398499,True,True
+1089,Light blur,6,frog,6,frog,0.4818130433559418,True,True
+5078,Light blur,8,ship,8,ship,0.6320126056671143,True,True
+7539,Light blur,5,dog,5,dog,0.24312037229537964,True,False
+2388,Light blur,0,airplane,0,airplane,0.8347147703170776,True,True
+1202,Light blur,2,bird,5,dog,0.43128177523612976,False,True
+6140,Light blur,9,truck,9,truck,0.8504596948623657,True,True
+6055,Light blur,0,airplane,8,ship,0.3916364312171936,False,True
+9205,Light blur,4,deer,4,deer,0.6392289400100708,True,True
+6029,Light blur,0,airplane,0,airplane,0.5290359854698181,True,True
+5023,Light blur,2,bird,4,deer,0.7873706221580505,False,True
+9686,Light blur,2,bird,9,truck,0.37281134724617004,False,True
+3842,Light blur,8,ship,8,ship,0.592537522315979,True,True
+6139,Light blur,9,truck,9,truck,0.6823093295097351,True,True
+1619,Light blur,4,deer,2,bird,0.2990556061267853,False,False
+7609,Light blur,0,airplane,5,dog,0.40376701951026917,False,True
+436,Light blur,2,bird,2,bird,0.3593255877494812,True,True
+1070,Light blur,3,cat,5,dog,0.47960564494132996,False,True
+4313,Light blur,0,airplane,2,bird,0.36618879437446594,False,True
+3558,Light blur,5,dog,5,dog,0.8556976914405823,True,True
+1275,Light blur,3,cat,4,deer,0.26180025935173035,False,False
+471,Light blur,7,horse,3,cat,0.2934121787548065,False,False
+3791,Light blur,2,bird,5,dog,0.5209579467773438,False,True
+5102,Light blur,5,dog,4,deer,0.4301348626613617,False,True
+4105,Light blur,7,horse,7,horse,0.35366955399513245,True,True
+9763,Light blur,1,automobile,1,automobile,0.7079506516456604,True,True
+589,Light blur,9,truck,8,ship,0.30338338017463684,False,False
+8926,Light blur,4,deer,4,deer,0.8659614324569702,True,True
+1174,Light blur,1,automobile,0,airplane,0.24984797835350037,False,False
+331,Light blur,9,truck,9,truck,0.335355669260025,True,True
+3144,Light blur,1,automobile,8,ship,0.27380967140197754,False,False
+1086,Light blur,4,deer,2,bird,0.33716681599617004,False,True
+7675,Light blur,8,ship,5,dog,0.5154376029968262,False,True
+5094,Light blur,9,truck,0,airplane,0.47025540471076965,False,True
+6013,Light blur,6,frog,4,deer,0.46258047223091125,False,True
+1206,Light blur,1,automobile,1,automobile,0.48858320713043213,True,True
+6097,Light blur,5,dog,5,dog,0.788772463798523,True,True
+9439,Light blur,0,airplane,4,deer,0.32565414905548096,False,True
+3862,Light blur,4,deer,4,deer,0.36796462535858154,True,True
+3505,Light blur,4,deer,2,bird,0.31724807620048523,False,False
+2303,Light blur,2,bird,6,frog,0.2909393012523651,False,False
+7699,Light blur,9,truck,9,truck,0.4958551228046417,True,True
+9782,Light blur,2,bird,2,bird,0.37832844257354736,True,True
+1681,Light blur,5,dog,4,deer,0.2915216088294983,False,False
+6128,Light blur,0,airplane,0,airplane,0.3552030324935913,True,True
+5200,Light blur,3,cat,3,cat,0.6776660084724426,True,True
+3428,Light blur,2,bird,2,bird,0.5642459392547607,True,True
+8537,Light blur,0,airplane,0,airplane,0.783234179019928,True,True
+6307,Light blur,4,deer,5,dog,0.33941781520843506,False,True
+5525,Light blur,3,cat,0,airplane,0.4669877290725708,False,True
+4933,Light blur,3,cat,5,dog,0.9140737056732178,False,True
+6000,Light blur,8,ship,8,ship,0.5950452089309692,True,True
+9121,Light blur,3,cat,3,cat,0.42549529671669006,True,True
+7184,Light blur,5,dog,4,deer,0.3327113091945648,False,True
+6497,Light blur,4,deer,4,deer,0.4534006714820862,True,True
+8702,Light blur,0,airplane,8,ship,0.8579018712043762,False,True
+4413,Light blur,6,frog,4,deer,0.37455862760543823,False,True
+3670,Light blur,9,truck,9,truck,0.6668198108673096,True,True
+2467,Light blur,9,truck,8,ship,0.6710307598114014,False,True
+2207,Light blur,3,cat,3,cat,0.28499746322631836,True,False
+3573,Light blur,2,bird,2,bird,0.29414209723472595,True,False
+8637,Light blur,4,deer,4,deer,0.4781535267829895,True,True
+3627,Light blur,4,deer,1,automobile,0.4211600124835968,False,True
+9393,Light blur,4,deer,4,deer,0.28764280676841736,True,False
+9488,Light blur,6,frog,3,cat,0.3934828042984009,False,True
+8243,Light blur,4,deer,4,deer,0.5751165151596069,True,True
+3948,Light blur,1,automobile,5,dog,0.3491697907447815,False,True
+6240,Light blur,2,bird,2,bird,0.38894250988960266,True,True
+1071,Light blur,6,frog,6,frog,0.6599216461181641,True,True
+7885,Light blur,3,cat,5,dog,0.4347899258136749,False,True
+8610,Light blur,2,bird,2,bird,0.2580106854438782,True,False
+8635,Light blur,6,frog,4,deer,0.3602536916732788,False,True
+6489,Light blur,8,ship,8,ship,0.7203189134597778,True,True
+1507,Light blur,2,bird,8,ship,0.7086640000343323,False,True
+2997,Light blur,2,bird,5,dog,0.6844286918640137,False,True
+6221,Light blur,0,airplane,8,ship,0.8553916811943054,False,True
+2667,Light blur,1,automobile,1,automobile,0.7130890488624573,True,True
+5219,Light blur,2,bird,6,frog,0.5178311467170715,False,True
+2428,Light blur,6,frog,5,dog,0.47588446736335754,False,True
+2874,Light blur,8,ship,8,ship,0.4573994576931,True,True
+3308,Light blur,7,horse,5,dog,0.37567973136901855,False,True
+4120,Light blur,4,deer,2,bird,0.7184027433395386,False,True
+5030,Light blur,4,deer,4,deer,0.6855312585830688,True,True
+6867,Light blur,6,frog,6,frog,0.39285436272621155,True,True
+7635,Light blur,9,truck,8,ship,0.4760400950908661,False,True
+126,Light blur,8,ship,0,airplane,0.5092309713363647,False,True
+4243,Light blur,6,frog,6,frog,0.5790488123893738,True,True
+1377,Light blur,3,cat,5,dog,0.3220556974411011,False,True
+406,Light blur,0,airplane,0,airplane,0.9384439587593079,True,True
+5832,Light blur,9,truck,6,frog,0.27691808342933655,False,False
+7089,Light blur,7,horse,7,horse,0.47026869654655457,True,True
+3261,Light blur,0,airplane,0,airplane,0.5136162638664246,True,True
+9961,Light blur,3,cat,5,dog,0.5258415937423706,False,True
+6696,Light blur,0,airplane,4,deer,0.4034271836280823,False,True
+5114,Light blur,7,horse,7,horse,0.5396878123283386,True,True
+6964,Light blur,5,dog,5,dog,0.6866991519927979,True,True
+5446,Light blur,6,frog,5,dog,0.4099869728088379,False,True
+5649,Light blur,0,airplane,3,cat,0.29106107354164124,False,False
+5636,Light blur,4,deer,2,bird,0.25019946694374084,False,False
+8837,Light blur,1,automobile,1,automobile,0.9301673173904419,True,True
+1149,Light blur,7,horse,5,dog,0.31305941939353943,False,False
+8389,Light blur,1,automobile,2,bird,0.331473708152771,False,True
+4073,Light blur,6,frog,5,dog,0.313978374004364,False,False
+5379,Light blur,4,deer,4,deer,0.49203020334243774,True,True
+7981,Light blur,5,dog,5,dog,0.6154227256774902,True,True
+3395,Light blur,9,truck,8,ship,0.45348313450813293,False,True
+9208,Light blur,0,airplane,0,airplane,0.45507633686065674,True,True
+1478,Light blur,7,horse,7,horse,0.7359042167663574,True,True
+3232,Light blur,7,horse,2,bird,0.41000595688819885,False,True
+5592,Light blur,3,cat,3,cat,0.4416562616825104,True,True
+4298,Light blur,9,truck,9,truck,0.4132884442806244,True,True
+525,Light blur,5,dog,5,dog,0.47913241386413574,True,True
+6196,Light blur,3,cat,3,cat,0.34397339820861816,True,True
+5521,Light blur,9,truck,1,automobile,0.8020097613334656,False,True
+7386,Light blur,5,dog,5,dog,0.5798413157463074,True,True
+901,Light blur,6,frog,5,dog,0.26652708649635315,False,False
+2293,Light blur,8,ship,2,bird,0.27844515442848206,False,False
+9313,Light blur,7,horse,5,dog,0.34050971269607544,False,True
+2682,Light blur,7,horse,4,deer,0.29122576117515564,False,False
+5885,Light blur,4,deer,4,deer,0.460733562707901,True,True
+8273,Light blur,6,frog,6,frog,0.42641565203666687,True,True
+6692,Light blur,6,frog,6,frog,0.4006946086883545,True,True
+975,Light blur,0,airplane,0,airplane,0.4604364037513733,True,True
+1662,Light blur,3,cat,2,bird,0.30150777101516724,False,False
+2782,Light blur,0,airplane,4,deer,0.33578312397003174,False,True
+9271,Light blur,0,airplane,0,airplane,0.6055288314819336,True,True
+1078,Light blur,0,airplane,0,airplane,0.8929815292358398,True,True
+9832,Light blur,2,bird,4,deer,0.3272988796234131,False,True
+3813,Light blur,8,ship,8,ship,0.9124266505241394,True,True
+1985,Light blur,6,frog,4,deer,0.41456615924835205,False,True
+9519,Light blur,9,truck,9,truck,0.5250425338745117,True,True
+4866,Light blur,9,truck,5,dog,0.4526841640472412,False,True
+5558,Light blur,7,horse,2,bird,0.30622240900993347,False,False
+8625,Light blur,5,dog,5,dog,0.7457854151725769,True,True
+5095,Light blur,8,ship,8,ship,0.6450830101966858,True,True
+6887,Light blur,4,deer,4,deer,0.2612687051296234,True,False
+7887,Light blur,5,dog,5,dog,0.6462674140930176,True,True
+1708,Light blur,7,horse,2,bird,0.4949735105037689,False,True
+3020,Light blur,1,automobile,1,automobile,0.2975040078163147,True,False
+4466,Light blur,1,automobile,8,ship,0.7100797295570374,False,True
+3251,Light blur,5,dog,4,deer,0.38380181789398193,False,True
+1240,Light blur,2,bird,6,frog,0.24024967849254608,False,False
+1666,Light blur,6,frog,6,frog,0.3932662010192871,True,True
+3800,Light blur,9,truck,8,ship,0.26501449942588806,False,False
+88,Light blur,8,ship,8,ship,0.49891138076782227,True,True
+5567,Light blur,6,frog,6,frog,0.22962328791618347,True,False
+7370,Light blur,3,cat,8,ship,0.399147093296051,False,True
+1907,Light blur,1,automobile,5,dog,0.5242417454719543,False,True
+9096,Light blur,9,truck,9,truck,0.5744372606277466,True,True
+6062,Light blur,3,cat,4,deer,0.4074566066265106,False,True
+1425,Light blur,4,deer,3,cat,0.3288496434688568,False,True
+8581,Light blur,8,ship,8,ship,0.6199511885643005,True,True
+9973,Light blur,0,airplane,2,bird,0.36211034655570984,False,True
+9253,Light blur,2,bird,0,airplane,0.5978506803512573,False,True
+9231,Light blur,7,horse,5,dog,0.2177518755197525,False,False
+4435,Light blur,3,cat,5,dog,0.5528426170349121,False,True
+7895,Light blur,4,deer,2,bird,0.28933632373809814,False,False
+5053,Light blur,7,horse,5,dog,0.2852330505847931,False,False
+1935,Light blur,6,frog,5,dog,0.34036269783973694,False,True
+8334,Light blur,6,frog,5,dog,0.21563713252544403,False,False
+1502,Light blur,2,bird,4,deer,0.35724973678588867,False,True
+7565,Light blur,1,automobile,8,ship,0.48736056685447693,False,True
+3565,Light blur,1,automobile,1,automobile,0.3750092685222626,True,True
+2269,Light blur,3,cat,4,deer,0.5011888742446899,False,True
+6834,Light blur,1,automobile,8,ship,0.3844952881336212,False,True
+8628,Light blur,7,horse,5,dog,0.42743441462516785,False,True
+393,Light blur,2,bird,5,dog,0.6072113513946533,False,True
+3076,Light blur,2,bird,2,bird,0.33181750774383545,True,True
+9744,Light blur,1,automobile,9,truck,0.5451593399047852,False,True
+8735,Light blur,3,cat,5,dog,0.3648945689201355,False,True
+3788,Light blur,7,horse,4,deer,0.3139546811580658,False,False
+3757,Light blur,4,deer,8,ship,0.5599427223205566,False,True
+4387,Light blur,0,airplane,0,airplane,0.5637581944465637,True,True
+8045,Light blur,5,dog,2,bird,0.5395537614822388,False,True
+174,Light blur,9,truck,9,truck,0.2671806812286377,True,False
+3626,Light blur,9,truck,9,truck,0.44725465774536133,True,True
+8149,Light blur,9,truck,9,truck,0.575628936290741,True,True
+8266,Light blur,5,dog,3,cat,0.2705906927585602,False,False
+4489,Light blur,7,horse,7,horse,0.526599645614624,True,True
+1603,Light blur,3,cat,2,bird,0.2715534269809723,False,False
+63,Light blur,3,cat,1,automobile,0.377295583486557,False,True
+1162,Light blur,7,horse,7,horse,0.6972736120223999,True,True
+4302,Light blur,2,bird,5,dog,0.4446238875389099,False,True
+8172,Light blur,5,dog,5,dog,0.30654868483543396,True,False
+6590,Light blur,5,dog,5,dog,0.8525094985961914,True,True
+8704,Light blur,8,ship,8,ship,0.4596317708492279,True,True
+6021,Light blur,3,cat,5,dog,0.5716315507888794,False,True
+1166,Light blur,3,cat,6,frog,0.224958598613739,False,False
+2971,Light blur,4,deer,4,deer,0.6677299737930298,True,True
+2026,Light blur,5,dog,5,dog,0.3441082537174225,True,True
+7836,Light blur,0,airplane,0,airplane,0.6076285243034363,True,True
+4941,Light blur,6,frog,3,cat,0.4552711248397827,False,True
+7423,Light blur,6,frog,6,frog,0.4113590121269226,True,True
+8806,Light blur,3,cat,5,dog,0.3616727888584137,False,True
+3658,Light blur,2,bird,4,deer,0.25945165753364563,False,False
+5062,Light blur,5,dog,2,bird,0.6257204413414001,False,True
+6209,Light blur,7,horse,7,horse,0.5116519927978516,True,True
+364,Light blur,9,truck,9,truck,0.8715503811836243,True,True
+3331,Light blur,8,ship,8,ship,0.7423561811447144,True,True
+8650,Light blur,2,bird,5,dog,0.8503881692886353,False,True
+6670,Light blur,3,cat,5,dog,0.2709200084209442,False,False
+2767,Light blur,5,dog,2,bird,0.4444781541824341,False,True
+1853,Light blur,9,truck,9,truck,0.4919963777065277,True,True
+7787,Light blur,5,dog,5,dog,0.6003571152687073,True,True
+6940,Light blur,1,automobile,1,automobile,0.3652210533618927,True,True
+484,Light blur,5,dog,5,dog,0.4654652774333954,True,True
+474,Light blur,5,dog,5,dog,0.6528438925743103,True,True
+2023,Light blur,5,dog,5,dog,0.4567740559577942,True,True
+253,Light blur,9,truck,5,dog,0.52458256483078,False,True
+6908,Light blur,6,frog,2,bird,0.2990837097167969,False,False
+7239,Light blur,4,deer,8,ship,0.2950212359428406,False,False
+6295,Light blur,8,ship,8,ship,0.6328993439674377,True,True
+1453,Light blur,5,dog,4,deer,0.416495680809021,False,True
+5563,Light blur,1,automobile,2,bird,0.4905203878879547,False,True
+4494,Light blur,8,ship,8,ship,0.7985676527023315,True,True
+7567,Light blur,7,horse,5,dog,0.5430809259414673,False,True
+4916,Light blur,6,frog,6,frog,0.3341790735721588,True,True
+6176,Light blur,9,truck,4,deer,0.23068705201148987,False,False
+3841,Light blur,9,truck,9,truck,0.7788261771202087,True,True
+1803,Light blur,2,bird,5,dog,0.4621385633945465,False,True
+2371,Light blur,4,deer,8,ship,0.7494574189186096,False,True
+1919,Light blur,4,deer,2,bird,0.47750455141067505,False,True
+3025,Light blur,2,bird,4,deer,0.3064936399459839,False,False
+1016,Light blur,1,automobile,1,automobile,0.7358026504516602,True,True
+1177,Light blur,9,truck,9,truck,0.6121599674224854,True,True
+2384,Light blur,5,dog,4,deer,0.5248072147369385,False,True
+452,Light blur,7,horse,5,dog,0.41229939460754395,False,True
+1463,Light blur,0,airplane,0,airplane,0.666236162185669,True,True
+4677,Light blur,4,deer,4,deer,0.33896034955978394,True,True
+7108,Light blur,2,bird,5,dog,0.5585250854492188,False,True
+5960,Light blur,2,bird,2,bird,0.3596375584602356,True,True
+8712,Light blur,1,automobile,8,ship,0.3505479097366333,False,True
+5683,Light blur,6,frog,2,bird,0.3874967098236084,False,True
+6828,Light blur,3,cat,5,dog,0.39390817284584045,False,True
+1889,Light blur,9,truck,8,ship,0.5142093300819397,False,True
+5163,Light blur,5,dog,5,dog,0.5979903340339661,True,True
+4254,Light blur,8,ship,8,ship,0.9462562203407288,True,True
+3625,Light blur,8,ship,0,airplane,0.43430113792419434,False,True
+7143,Light blur,4,deer,2,bird,0.3183514177799225,False,False
+700,Light blur,7,horse,7,horse,0.4448246359825134,True,True
+4619,Light blur,9,truck,8,ship,0.5893759727478027,False,True
+9830,Light blur,1,automobile,1,automobile,0.280460000038147,True,False
+1186,Light blur,4,deer,4,deer,0.5531902313232422,True,True
+5499,Light blur,6,frog,5,dog,0.23439405858516693,False,False
+6249,Light blur,5,dog,2,bird,0.5118304491043091,False,True
+62,Light blur,6,frog,5,dog,0.3537139296531677,False,True
+5376,Light blur,5,dog,5,dog,0.7021784782409668,True,True
+7904,Light blur,1,automobile,8,ship,0.3708469569683075,False,True
+6633,Light blur,0,airplane,2,bird,0.37948107719421387,False,True
+3127,Light blur,4,deer,2,bird,0.3087967038154602,False,False
+4598,Light blur,1,automobile,2,bird,0.2972749173641205,False,False
+8281,Light blur,3,cat,5,dog,0.7889813184738159,False,True
+8086,Light blur,4,deer,2,bird,0.26981139183044434,False,False
+4780,Light blur,0,airplane,0,airplane,0.5880127549171448,True,True
+6066,Light blur,2,bird,5,dog,0.34765198826789856,False,True
+4444,Light blur,8,ship,8,ship,0.9046063423156738,True,True
+6270,Light blur,2,bird,6,frog,0.3067953884601593,False,False
+781,Light blur,1,automobile,8,ship,0.24146519601345062,False,False
+3266,Light blur,7,horse,5,dog,0.23875010013580322,False,False
+8512,Light blur,9,truck,9,truck,0.43092453479766846,True,True
+6130,Light blur,1,automobile,1,automobile,0.4140799045562744,True,True
+4528,Light blur,5,dog,5,dog,0.40605175495147705,True,True
+7053,Light blur,1,automobile,8,ship,0.5883827209472656,False,True
+3309,Light blur,4,deer,2,bird,0.3824460804462433,False,True
+7408,Light blur,4,deer,5,dog,0.33143001794815063,False,True
+6306,Light blur,0,airplane,9,truck,0.4772662818431854,False,True
+313,Light blur,0,airplane,0,airplane,0.26667410135269165,True,False
+8669,Light blur,4,deer,5,dog,0.38930365443229675,False,True
+9858,Light blur,4,deer,2,bird,0.33461859822273254,False,True
+4908,Light blur,6,frog,2,bird,0.2650873064994812,False,False
+2309,Light blur,6,frog,5,dog,0.5942829251289368,False,True
+8433,Light blur,3,cat,5,dog,0.47602421045303345,False,True
+5881,Light blur,3,cat,5,dog,0.5101736783981323,False,True
+4268,Light blur,4,deer,5,dog,0.3383444845676422,False,True
+7594,Light blur,0,airplane,7,horse,0.3298051953315735,False,True
+779,Light blur,5,dog,6,frog,0.4078350067138672,False,True
+9358,Light blur,2,bird,8,ship,0.46398183703422546,False,True
+4959,Light blur,7,horse,7,horse,0.6724777817726135,True,True
+5469,Light blur,5,dog,2,bird,0.2786027789115906,False,False
+9282,Light blur,7,horse,2,bird,0.39264142513275146,False,True
+9818,Light blur,0,airplane,8,ship,0.427645206451416,False,True
+7169,Light blur,1,automobile,1,automobile,0.4493580460548401,True,True
+8569,Light blur,6,frog,2,bird,0.4468165934085846,False,True
+4501,Light blur,5,dog,5,dog,0.647335946559906,True,True
+5927,Light blur,6,frog,2,bird,0.4270210266113281,False,True
+8832,Light blur,6,frog,5,dog,0.4647427797317505,False,True
+8393,Light blur,8,ship,8,ship,0.6954218745231628,True,True
+1691,Light blur,8,ship,8,ship,0.8882738947868347,True,True
+2654,Light blur,5,dog,5,dog,0.33349767327308655,True,True
+3805,Light blur,9,truck,9,truck,0.39671123027801514,True,True
+218,Light blur,8,ship,0,airplane,0.3411139249801636,False,True
+3136,Light blur,4,deer,4,deer,0.5340349078178406,True,True
+7642,Light blur,9,truck,9,truck,0.3511568009853363,True,True
+2943,Light blur,1,automobile,8,ship,0.43063023686408997,False,True
+1534,Light blur,4,deer,2,bird,0.37595799565315247,False,True
+121,Light blur,3,cat,4,deer,0.2631942629814148,False,False
+7856,Light blur,6,frog,4,deer,0.4062059223651886,False,True
+1280,Light blur,3,cat,5,dog,0.6755848526954651,False,True
+2168,Light blur,5,dog,3,cat,0.32448339462280273,False,True
+2818,Light blur,5,dog,5,dog,0.6225157380104065,True,True
+7114,Light blur,1,automobile,8,ship,0.6106496453285217,False,True
+223,Light blur,4,deer,5,dog,0.5056955218315125,False,True
+795,Light blur,7,horse,5,dog,0.3140381872653961,False,False
+5799,Light blur,1,automobile,2,bird,0.531523585319519,False,True
+950,Light blur,3,cat,5,dog,0.2635370194911957,False,False
+5632,Light blur,3,cat,3,cat,0.4131321609020233,True,True
+653,Light blur,6,frog,6,frog,0.5479321479797363,True,True
+8136,Light blur,3,cat,2,bird,0.20632041990756989,False,False
+3333,Light blur,2,bird,2,bird,0.517428457736969,True,True
+921,Light blur,9,truck,9,truck,0.3867965340614319,True,True
+7502,Light blur,8,ship,5,dog,0.30704399943351746,False,False
+8968,Light blur,8,ship,8,ship,0.4657211899757385,True,True
+5497,Light blur,3,cat,5,dog,0.3630087375640869,False,True
+2379,Light blur,0,airplane,0,airplane,0.42799532413482666,True,True
+2786,Light blur,4,deer,4,deer,0.5201467871665955,True,True
+692,Light blur,2,bird,2,bird,0.753748893737793,True,True
+3112,Light blur,0,airplane,0,airplane,0.46933087706565857,True,True
+6394,Light blur,0,airplane,8,ship,0.6462647318840027,False,True
+3574,Light blur,5,dog,5,dog,0.32186955213546753,True,True
+4365,Light blur,9,truck,8,ship,0.499176025390625,False,True
+8240,Light blur,7,horse,7,horse,0.5757791996002197,True,True
+953,Light blur,1,automobile,0,airplane,0.41291797161102295,False,True
+4843,Light blur,1,automobile,1,automobile,0.3287622332572937,True,True
+9092,Light blur,6,frog,6,frog,0.5471210479736328,True,True
+6526,Light blur,8,ship,8,ship,0.8470237255096436,True,True
+1049,Light blur,4,deer,2,bird,0.3170788884162903,False,False
+2879,Light blur,0,airplane,2,bird,0.47024887800216675,False,True
+7271,Light blur,7,horse,7,horse,0.26705223321914673,True,False
+8666,Light blur,0,airplane,8,ship,0.7819148302078247,False,True
+9086,Light blur,0,airplane,0,airplane,0.4334728717803955,True,True
+7283,Light blur,3,cat,5,dog,0.32120004296302795,False,False
+9206,Light blur,8,ship,8,ship,0.5644347667694092,True,True
+1189,Light blur,0,airplane,2,bird,0.4904627501964569,False,True
+5381,Light blur,3,cat,3,cat,0.4443472623825073,True,True
+7128,Light blur,7,horse,3,cat,0.5482292771339417,False,True
+4577,Light blur,6,frog,6,frog,0.6086483597755432,True,True
+7413,Light blur,1,automobile,5,dog,0.27970829606056213,False,False
+8486,Light blur,4,deer,4,deer,0.4232873022556305,True,True
+5043,Light blur,0,airplane,0,airplane,0.24099981784820557,True,False
+5157,Light blur,6,frog,6,frog,0.31115394830703735,True,False
+1672,Light blur,6,frog,4,deer,0.273015558719635,False,False
+9113,Light blur,1,automobile,2,bird,0.23630432784557343,False,False
+2533,Light blur,8,ship,3,cat,0.588084876537323,False,True
+5990,Light blur,8,ship,8,ship,0.6323330998420715,True,True
+8642,Light blur,3,cat,6,frog,0.4320201277732849,False,True
+7979,Light blur,3,cat,3,cat,0.5210006237030029,True,True
+1767,Light blur,2,bird,2,bird,0.5733559727668762,True,True
+2901,Light blur,2,bird,2,bird,0.42299383878707886,True,True
+351,Light blur,1,automobile,1,automobile,0.56342613697052,True,True
+6789,Light blur,1,automobile,1,automobile,0.40362074971199036,True,True
+2712,Light blur,1,automobile,8,ship,0.6546574234962463,False,True
+7460,Light blur,5,dog,5,dog,0.5978958010673523,True,True
+60,Light blur,7,horse,2,bird,0.30270856618881226,False,False
+8142,Light blur,7,horse,3,cat,0.18336603045463562,False,False
+946,Light blur,0,airplane,4,deer,0.3386138379573822,False,True
+193,Light blur,1,automobile,5,dog,0.5519850850105286,False,True
+8842,Light blur,4,deer,4,deer,0.31351783871650696,True,False
+1577,Light blur,5,dog,5,dog,0.39489540457725525,True,True
+1334,Light blur,3,cat,2,bird,0.6158297657966614,False,True
+2723,Light blur,2,bird,8,ship,0.4388386607170105,False,True
+4672,Light blur,6,frog,5,dog,0.29110321402549744,False,False
+5091,Light blur,0,airplane,0,airplane,0.32177242636680603,True,True
+5772,Light blur,9,truck,8,ship,0.33787137269973755,False,True
+1124,Light blur,3,cat,2,bird,0.6830089092254639,False,True
+6607,Light blur,7,horse,7,horse,0.41532495617866516,True,True
+3569,Light blur,9,truck,6,frog,0.5206616520881653,False,True
+8359,Light blur,2,bird,2,bird,0.7542099952697754,True,True
+54,Light blur,8,ship,8,ship,0.9548600912094116,True,True
+6801,Light blur,6,frog,6,frog,0.43655359745025635,True,True
+5132,Light blur,1,automobile,2,bird,0.2964242398738861,False,False
+6092,Light blur,5,dog,5,dog,0.4804360866546631,True,True
+8577,Light blur,3,cat,4,deer,0.3767601251602173,False,True
+6402,Light blur,8,ship,8,ship,0.51957768201828,True,True
+31,Light blur,5,dog,2,bird,0.2882523536682129,False,False
+160,Light blur,2,bird,2,bird,0.4885562062263489,True,True
+3691,Light blur,1,automobile,1,automobile,0.7523309588432312,True,True
+7291,Light blur,3,cat,5,dog,0.5927938222885132,False,True
+5729,Light blur,8,ship,8,ship,0.7649007439613342,True,True
+7237,Light blur,7,horse,2,bird,0.5152919292449951,False,True
+7415,Light blur,3,cat,4,deer,0.4244353771209717,False,True
+6734,Light blur,8,ship,8,ship,0.7532251477241516,True,True
+1637,Light blur,5,dog,4,deer,0.30395063757896423,False,False
+1634,Light blur,6,frog,6,frog,0.35227158665657043,True,True
+5967,Light blur,9,truck,9,truck,0.797870397567749,True,True
+7017,Light blur,1,automobile,2,bird,0.3885999917984009,False,True
+799,Light blur,2,bird,2,bird,0.2962034344673157,True,False
+6630,Light blur,7,horse,5,dog,0.29084357619285583,False,False
+6398,Light blur,6,frog,5,dog,0.24987339973449707,False,False
+6064,Light blur,5,dog,2,bird,0.31554505228996277,False,False
+231,Light blur,1,automobile,1,automobile,0.6055572032928467,True,True
+4500,Light blur,3,cat,3,cat,0.2716596722602844,True,False
+6070,Light blur,8,ship,9,truck,0.41943132877349854,False,True
+6644,Light blur,0,airplane,0,airplane,0.4807378947734833,True,True
+8548,Light blur,3,cat,5,dog,0.49136582016944885,False,True
+9242,Light blur,7,horse,3,cat,0.2542119324207306,False,False
+1331,Light blur,8,ship,8,ship,0.5363717079162598,True,True
+841,Light blur,0,airplane,0,airplane,0.5514596700668335,True,True
+556,Light blur,6,frog,6,frog,0.34766292572021484,True,True
+3634,Light blur,3,cat,2,bird,0.6154003143310547,False,True
+4099,Light blur,4,deer,6,frog,0.2673789858818054,False,False
+7920,Light blur,9,truck,8,ship,0.34008678793907166,False,True
+6623,Light blur,0,airplane,0,airplane,0.40094810724258423,True,True
+8681,Light blur,2,bird,4,deer,0.2267642468214035,False,False
+9075,Light blur,0,airplane,0,airplane,0.6354817152023315,True,True
+7110,Light blur,3,cat,5,dog,0.27927106618881226,False,False
+7220,Light blur,9,truck,2,bird,0.2816552221775055,False,False
+4919,Light blur,8,ship,8,ship,0.8981289863586426,True,True
+8269,Light blur,8,ship,8,ship,0.4485853910446167,True,True
+6645,Light blur,6,frog,5,dog,0.31896376609802246,False,False
+2873,Light blur,9,truck,9,truck,0.736337423324585,True,True
+6044,Light blur,7,horse,2,bird,0.35387662053108215,False,True
+9230,Light blur,2,bird,8,ship,0.22756792604923248,False,False
+9213,Light blur,2,bird,7,horse,0.4439600706100464,False,True
+5236,Light blur,0,airplane,8,ship,0.6445537209510803,False,True
+4024,Light blur,8,ship,2,bird,0.35659852623939514,False,True
+3115,Light blur,5,dog,2,bird,0.602292537689209,False,True
+8417,Light blur,1,automobile,1,automobile,0.4896075129508972,True,True
+3643,Light blur,8,ship,8,ship,0.8606506586074829,True,True
+4149,Light blur,9,truck,9,truck,0.3590094745159149,True,True
+8868,Light blur,4,deer,3,cat,0.22728881239891052,False,False
+7520,Light blur,4,deer,2,bird,0.376803457736969,False,True
+6312,Light blur,2,bird,2,bird,0.5275256037712097,True,True
+706,Light blur,2,bird,4,deer,0.2840847671031952,False,False
+1971,Light blur,4,deer,5,dog,0.4250355660915375,False,True
+4143,Light blur,5,dog,5,dog,0.7470107078552246,True,True
+6119,Light blur,1,automobile,1,automobile,0.6238343119621277,True,True
+2331,Light blur,2,bird,3,cat,0.2842719852924347,False,False
+9735,Light blur,6,frog,8,ship,0.6030945181846619,False,True
+9033,Light blur,2,bird,5,dog,0.43825533986091614,False,True
+9587,Light blur,7,horse,8,ship,0.34499841928482056,False,True
+4792,Light blur,0,airplane,2,bird,0.3414357006549835,False,True
+8239,Light blur,8,ship,8,ship,0.5400786399841309,True,True
+679,Light blur,5,dog,2,bird,0.5861040949821472,False,True
+4615,Light blur,5,dog,4,deer,0.3551221191883087,False,True
+2341,Light blur,0,airplane,0,airplane,0.5893457531929016,True,True
+9824,Light blur,1,automobile,8,ship,0.48424023389816284,False,True
+1030,Light blur,3,cat,9,truck,0.4291735887527466,False,True
+4624,Light blur,5,dog,5,dog,0.4414040744304657,True,True
+7380,Light blur,7,horse,2,bird,0.44029417634010315,False,True
+2380,Light blur,8,ship,8,ship,0.8954021334648132,True,True
+6325,Light blur,7,horse,7,horse,0.7625352740287781,True,True
+2029,Light blur,3,cat,5,dog,0.27112042903900146,False,False
+750,Light blur,9,truck,9,truck,0.7183602452278137,True,True
+2535,Light blur,0,airplane,5,dog,0.2880372703075409,False,False
+3502,Light blur,8,ship,5,dog,0.42562076449394226,False,True
+4771,Light blur,0,airplane,0,airplane,0.29618415236473083,True,False
+2509,Light blur,2,bird,5,dog,0.3005107343196869,False,False
+4401,Light blur,1,automobile,1,automobile,0.2158203274011612,True,False
+2147,Light blur,7,horse,5,dog,0.43822696805000305,False,True
+3085,Light blur,2,bird,2,bird,0.3580024838447571,True,True
+2693,Light blur,9,truck,1,automobile,0.26634126901626587,False,False
+3138,Light blur,8,ship,8,ship,0.8058466911315918,True,True
+3066,Light blur,1,automobile,9,truck,0.6452524065971375,False,True
+9846,Light blur,8,ship,8,ship,0.7214714884757996,True,True
+473,Light blur,0,airplane,2,bird,0.5065486431121826,False,True
+734,Light blur,9,truck,2,bird,0.40476784110069275,False,True
+9050,Light blur,5,dog,2,bird,0.4241181015968323,False,True
+8640,Light blur,1,automobile,1,automobile,0.8828648328781128,True,True
+4146,Light blur,2,bird,2,bird,0.4981384575366974,True,True
+9889,Light blur,8,ship,8,ship,0.4390439987182617,True,True
+2277,Light blur,5,dog,5,dog,0.7692652344703674,True,True
+8838,Light blur,8,ship,8,ship,0.9171294569969177,True,True
+1675,Light blur,5,dog,5,dog,0.5994880795478821,True,True
+2954,Light blur,9,truck,9,truck,0.3439085781574249,True,True
+5168,Light blur,7,horse,7,horse,0.36346152424812317,True,True
+5732,Light blur,3,cat,5,dog,0.37615740299224854,False,True
+414,Light blur,1,automobile,1,automobile,0.49546095728874207,True,True
+1779,Light blur,3,cat,2,bird,0.41311660408973694,False,True
+9155,Light blur,5,dog,5,dog,0.44914886355400085,True,True
+8442,Light blur,6,frog,6,frog,0.385185569524765,True,True
+9366,Light blur,2,bird,2,bird,0.24110417068004608,True,False
+9533,Light blur,0,airplane,2,bird,0.4802791178226471,False,True
+4492,Light blur,8,ship,8,ship,0.99210524559021,True,True
+7773,Light blur,4,deer,8,ship,0.392306923866272,False,True
+2036,Light blur,5,dog,5,dog,0.3848218321800232,True,True
+4060,Light blur,6,frog,6,frog,0.5260149240493774,True,True
+8538,Light blur,7,horse,2,bird,0.6441781520843506,False,True
+2835,Light blur,4,deer,8,ship,0.438032329082489,False,True
+4446,Light blur,0,airplane,1,automobile,0.4687134623527527,False,True
+9127,Light blur,8,ship,8,ship,0.5671133995056152,True,True
+2394,Light blur,6,frog,6,frog,0.3648337721824646,True,True
+3554,Light blur,1,automobile,1,automobile,0.5871591567993164,True,True
+2815,Light blur,3,cat,5,dog,0.33725738525390625,False,True
+1389,Light blur,5,dog,4,deer,0.5358536839485168,False,True
+3260,Light blur,7,horse,7,horse,0.41049081087112427,True,True
+9554,Light blur,7,horse,7,horse,0.8059757947921753,True,True
+6509,Light blur,9,truck,1,automobile,0.8619839549064636,False,True
+5970,Light blur,1,automobile,8,ship,0.3452116847038269,False,True
+1260,Light blur,1,automobile,9,truck,0.4693422317504883,False,True
+916,Light blur,3,cat,5,dog,0.21507610380649567,False,False
+4633,Light blur,1,automobile,1,automobile,0.6458232402801514,True,True
+531,Light blur,0,airplane,5,dog,0.4651466906070709,False,True
+6544,Light blur,0,airplane,8,ship,0.469298779964447,False,True
+5433,Light blur,3,cat,5,dog,0.6047433018684387,False,True
+6694,Light blur,3,cat,5,dog,0.4620063006877899,False,True
+5159,Light blur,6,frog,4,deer,0.33684107661247253,False,True
+2252,Light blur,3,cat,3,cat,0.4498330056667328,True,True
+3458,Light blur,5,dog,5,dog,0.427266389131546,True,True
+2209,Light blur,4,deer,4,deer,0.5538443326950073,True,True
+8847,Light blur,5,dog,4,deer,0.6314515471458435,False,True
+7505,Light blur,7,horse,5,dog,0.7349007725715637,False,True
+7201,Light blur,4,deer,5,dog,0.30331578850746155,False,False
+5587,Light blur,0,airplane,8,ship,0.5060201287269592,False,True
+1497,Light blur,8,ship,8,ship,0.3082389533519745,True,False
+5161,Light blur,3,cat,3,cat,0.6155213713645935,True,True
+7175,Light blur,7,horse,7,horse,0.39361146092414856,True,True
+9873,Light blur,2,bird,2,bird,0.2244011014699936,True,False
+110,Light blur,4,deer,4,deer,0.5792592763900757,True,True
+449,Light blur,2,bird,2,bird,0.6562073230743408,True,True
+9641,Light blur,6,frog,2,bird,0.5036966800689697,False,True
+155,Light blur,5,dog,5,dog,0.744552493095398,True,True
+2737,Light blur,8,ship,8,ship,0.6351756453514099,True,True
+7127,Light blur,5,dog,5,dog,0.5780530571937561,True,True
+2810,Light blur,9,truck,5,dog,0.46341490745544434,False,True
+8911,Light blur,4,deer,8,ship,0.3725031316280365,False,True
+7042,Light blur,8,ship,8,ship,0.8752229809761047,True,True
+8257,Light blur,3,cat,5,dog,0.38659098744392395,False,True
+6577,Light blur,1,automobile,9,truck,0.3681304156780243,False,True
+6659,Light blur,1,automobile,9,truck,0.2783474028110504,False,False
+1768,Light blur,2,bird,8,ship,0.35770249366760254,False,True
+9342,Light blur,6,frog,4,deer,0.448207288980484,False,True
+7418,Light blur,8,ship,4,deer,0.3747282028198242,False,True
+4245,Light blur,1,automobile,1,automobile,0.37724605202674866,True,True
+1079,Light blur,6,frog,3,cat,0.3406030237674713,False,True
+9883,Light blur,7,horse,5,dog,0.34683239459991455,False,True
+3896,Light blur,7,horse,5,dog,0.6397537589073181,False,True
+3897,Light blur,0,airplane,7,horse,0.30452388525009155,False,False
+242,Light blur,8,ship,2,bird,0.2767423391342163,False,False
+8995,Light blur,9,truck,3,cat,0.22756947576999664,False,False
+6818,Light blur,7,horse,7,horse,0.42336228489875793,True,True
+5969,Light blur,5,dog,2,bird,0.6997269988059998,False,True
+3639,Light blur,7,horse,2,bird,0.593880295753479,False,True
+3523,Light blur,4,deer,2,bird,0.2513081729412079,False,False
+6155,Light blur,8,ship,8,ship,0.5932883620262146,True,True
+1782,Light blur,3,cat,5,dog,0.5932126641273499,False,True
+5399,Light blur,6,frog,8,ship,0.32615041732788086,False,True
+107,Light blur,6,frog,6,frog,0.3659211993217468,True,True
+2852,Light blur,2,bird,2,bird,0.4335178732872009,True,True
+2994,Light blur,8,ship,8,ship,0.7975026369094849,True,True
+4207,Light blur,1,automobile,8,ship,0.5718762278556824,False,True
+610,Light blur,6,frog,6,frog,0.5098262429237366,True,True
+8643,Light blur,0,airplane,0,airplane,0.4881666600704193,True,True
+534,Light blur,6,frog,6,frog,0.2865760922431946,True,False
+3571,Light blur,5,dog,5,dog,0.3286484181880951,True,True
+2045,Light blur,1,automobile,1,automobile,0.43208998441696167,True,True
+9030,Light blur,2,bird,2,bird,0.5421768426895142,True,True
+4354,Light blur,7,horse,5,dog,0.32818472385406494,False,True
+4020,Light blur,8,ship,8,ship,0.715417742729187,True,True
+4328,Light blur,0,airplane,0,airplane,0.4971329867839813,True,True
+9915,Light blur,2,bird,2,bird,0.731561005115509,True,True
+1735,Light blur,0,airplane,0,airplane,0.2930591106414795,True,False
+172,Light blur,9,truck,1,automobile,0.2839840352535248,False,False
+9573,Light blur,2,bird,5,dog,0.3755694031715393,False,True
+881,Light blur,4,deer,5,dog,0.2893589437007904,False,False
+9839,Light blur,3,cat,5,dog,0.32750871777534485,False,True
+77,Light blur,3,cat,5,dog,0.48434537649154663,False,True
+7081,Light blur,4,deer,2,bird,0.30404776334762573,False,False
+2157,Light blur,3,cat,5,dog,0.3509846329689026,False,True
+2333,Light blur,6,frog,6,frog,0.5497277975082397,True,True
+7831,Light blur,2,bird,4,deer,0.37087488174438477,False,True
+6286,Light blur,8,ship,2,bird,0.4088163673877716,False,True
+275,Light blur,5,dog,5,dog,0.4779928922653198,True,True
+3837,Light blur,9,truck,4,deer,0.35699984431266785,False,True
+6856,Light blur,6,frog,3,cat,0.4994872808456421,False,True
+9737,Light blur,5,dog,5,dog,0.3135129511356354,True,False
+7870,Light blur,6,frog,4,deer,0.29606014490127563,False,False
+6507,Light blur,4,deer,2,bird,0.4464360177516937,False,True
+9582,Light blur,5,dog,5,dog,0.5076891779899597,True,True
+6263,Light blur,2,bird,2,bird,0.4144357442855835,True,True
+420,Light blur,4,deer,4,deer,0.373098760843277,True,True
+6822,Light blur,4,deer,5,dog,0.3921746611595154,False,True
+6977,Light blur,7,horse,5,dog,0.5365411639213562,False,True
+6662,Light blur,6,frog,4,deer,0.35673192143440247,False,True
+7731,Light blur,1,automobile,1,automobile,0.44882526993751526,True,True
+580,Light blur,4,deer,4,deer,0.37910136580467224,True,True
+4749,Light blur,2,bird,2,bird,0.33666276931762695,True,True
+6331,Light blur,0,airplane,0,airplane,0.6818832755088806,True,True
+9807,Light blur,1,automobile,2,bird,0.4653143584728241,False,True
+3877,Light blur,4,deer,4,deer,0.39201903343200684,True,True
+9423,Light blur,2,bird,4,deer,0.3728460371494293,False,True
+5947,Light blur,5,dog,5,dog,0.8423718810081482,True,True
+7004,Light blur,3,cat,4,deer,0.6236940026283264,False,True
+202,Light blur,8,ship,8,ship,0.53914475440979,True,True
+7633,Light blur,7,horse,2,bird,0.40064114332199097,False,True
+1462,Light blur,4,deer,4,deer,0.362122118473053,True,True
+1584,Light blur,7,horse,4,deer,0.6341970562934875,False,True
+8427,Light blur,2,bird,4,deer,0.5181237459182739,False,True
+4048,Light blur,5,dog,7,horse,0.4614291191101074,False,True
+2919,Light blur,8,ship,8,ship,0.8834199905395508,True,True
+4071,Light blur,3,cat,6,frog,0.534956157207489,False,True
+2751,Light blur,2,bird,2,bird,0.47665518522262573,True,True
+255,Light blur,0,airplane,2,bird,0.20950636267662048,False,False
+7119,Light blur,5,dog,8,ship,0.6989079713821411,False,True
+7944,Light blur,2,bird,2,bird,0.8270946145057678,True,True
+7537,Light blur,4,deer,2,bird,0.38221031427383423,False,True
+5716,Light blur,0,airplane,0,airplane,0.5967487096786499,True,True
+7362,Light blur,9,truck,5,dog,0.3055083751678467,False,False
+4088,Light blur,7,horse,7,horse,0.3842158615589142,True,True
+1480,Light blur,1,automobile,8,ship,0.3053635358810425,False,False
+5512,Light blur,9,truck,8,ship,0.4262227416038513,False,True
+7463,Light blur,2,bird,2,bird,0.613442063331604,True,True
+2501,Light blur,4,deer,4,deer,0.3127821087837219,True,False
+7554,Light blur,7,horse,5,dog,0.5373866558074951,False,True
+9209,Light blur,9,truck,1,automobile,0.3966708183288574,False,True
+8778,Light blur,3,cat,2,bird,0.4094955027103424,False,True
+8189,Light blur,8,ship,4,deer,0.39285778999328613,False,True
+5921,Light blur,7,horse,2,bird,0.3092033863067627,False,False
+1432,Light blur,9,truck,8,ship,0.5119149684906006,False,True
+9054,Light blur,8,ship,0,airplane,0.2799932658672333,False,False
+1253,Light blur,8,ship,8,ship,0.698844850063324,True,True
+4189,Light blur,1,automobile,8,ship,0.43027451634407043,False,True
+7452,Light blur,4,deer,4,deer,0.6531720757484436,True,True
+2729,Light blur,5,dog,3,cat,0.39551350474357605,False,True
+3832,Light blur,7,horse,5,dog,0.262439489364624,False,False
+3879,Light blur,7,horse,7,horse,0.4844335913658142,True,True
+3521,Light blur,8,ship,8,ship,0.38782235980033875,True,True
+2283,Light blur,4,deer,6,frog,0.3545674979686737,False,True
+9107,Light blur,5,dog,2,bird,0.24686115980148315,False,False
+1869,Light blur,8,ship,8,ship,0.7844139337539673,True,True
+5345,Light blur,4,deer,4,deer,0.25589996576309204,True,False
+9594,Light blur,9,truck,4,deer,0.4379236102104187,False,True
+9569,Light blur,6,frog,3,cat,0.38127601146698,False,True
+8443,Light blur,2,bird,2,bird,0.24116931855678558,True,False
+4195,Light blur,3,cat,2,bird,0.29041823744773865,False,False
+2862,Light blur,6,frog,5,dog,0.4966323971748352,False,True
+3445,Light blur,0,airplane,0,airplane,0.26660722494125366,True,False
+1310,Light blur,0,airplane,8,ship,0.7006048560142517,False,True
+1631,Light blur,1,automobile,1,automobile,0.44466760754585266,True,True
+9774,Light blur,5,dog,2,bird,0.2678734064102173,False,False
+417,Light blur,7,horse,5,dog,0.5808299779891968,False,True
+9451,Light blur,8,ship,8,ship,0.4691452980041504,True,True
+1972,Light blur,6,frog,5,dog,0.42409008741378784,False,True
+2127,Light blur,2,bird,7,horse,0.24722403287887573,False,False
+5242,Light blur,0,airplane,0,airplane,0.4959300458431244,True,True
+865,Light blur,1,automobile,8,ship,0.5000137090682983,False,True
+8465,Light blur,9,truck,1,automobile,0.26176971197128296,False,False
+9917,Light blur,2,bird,5,dog,0.33326423168182373,False,True
+7769,Light blur,4,deer,4,deer,0.37892189621925354,True,True
+7242,Light blur,7,horse,4,deer,0.28499114513397217,False,False
+7057,Light blur,6,frog,6,frog,0.7197479605674744,True,True
+7933,Light blur,3,cat,2,bird,0.3449784517288208,False,True
+2454,Light blur,1,automobile,8,ship,0.5432677268981934,False,True
+1267,Light blur,4,deer,4,deer,0.3828420341014862,True,True
+2616,Light blur,1,automobile,8,ship,0.5325812697410583,False,True
+7541,Light blur,0,airplane,2,bird,0.5767197608947754,False,True
+7037,Light blur,7,horse,8,ship,0.37950730323791504,False,True
+7336,Light blur,5,dog,4,deer,0.2537303864955902,False,False
+9476,Light blur,8,ship,8,ship,0.922317624092102,True,True
+2999,Light blur,6,frog,6,frog,0.4003211259841919,True,True
+9727,Light blur,6,frog,4,deer,0.32266467809677124,False,True
+2131,Light blur,7,horse,7,horse,0.41973409056663513,True,True
+1836,Light blur,4,deer,4,deer,0.3895029127597809,True,True
+4420,Light blur,5,dog,3,cat,0.3592742383480072,False,True
+7038,Light blur,0,airplane,8,ship,0.3897562325000763,False,True
+4688,Light blur,7,horse,7,horse,0.41419678926467896,True,True
+7538,Light blur,5,dog,4,deer,0.38430172204971313,False,True
+9584,Light blur,3,cat,3,cat,0.33775120973587036,True,True
+922,Light blur,9,truck,9,truck,0.5245164632797241,True,True
+874,Light blur,3,cat,5,dog,0.6353344917297363,False,True
+5131,Light blur,6,frog,4,deer,0.39774009585380554,False,True
+9524,Light blur,4,deer,4,deer,0.5664283037185669,True,True
+8514,Light blur,7,horse,2,bird,0.2877752482891083,False,False
+2858,Light blur,4,deer,4,deer,0.6301621794700623,True,True
+6925,Light blur,2,bird,2,bird,0.47846415638923645,True,True
+4800,Light blur,9,truck,9,truck,0.7299195528030396,True,True
+8233,Light blur,4,deer,4,deer,0.35988274216651917,True,True
+90,Light blur,0,airplane,0,airplane,0.4865362048149109,True,True
+807,Light blur,4,deer,6,frog,0.41486161947250366,False,True
+7405,Light blur,7,horse,7,horse,0.45613718032836914,True,True
+4731,Light blur,4,deer,4,deer,0.43703195452690125,True,True
+4222,Light blur,8,ship,2,bird,0.36046406626701355,False,True
+9057,Light blur,8,ship,3,cat,0.46235379576683044,False,True
+3702,Light blur,1,automobile,4,deer,0.4460240602493286,False,True
+8052,Light blur,7,horse,7,horse,0.42612308263778687,True,True
+4603,Light blur,6,frog,6,frog,0.3207588195800781,True,False
+9956,Light blur,0,airplane,2,bird,0.44987350702285767,False,True
+9849,Light blur,0,airplane,2,bird,0.493100106716156,False,True
+7173,Light blur,1,automobile,6,frog,0.3274171054363251,False,True
+1943,Light blur,8,ship,8,ship,0.6626784205436707,True,True
+8845,Light blur,2,bird,2,bird,0.5285954475402832,True,True
+5835,Light blur,3,cat,4,deer,0.3296451270580292,False,True
+7043,Light blur,6,frog,6,frog,0.30151453614234924,True,False
+7910,Light blur,3,cat,5,dog,0.4883842468261719,False,True
+6857,Light blur,2,bird,3,cat,0.2659543454647064,False,False
+9857,Light blur,0,airplane,1,automobile,0.6516295075416565,False,True
+6665,Light blur,4,deer,5,dog,0.29991599917411804,False,False
+5479,Light blur,2,bird,2,bird,0.25780928134918213,True,False
+9013,Light blur,7,horse,7,horse,0.40013232827186584,True,True
+6689,Light blur,8,ship,4,deer,0.5069065690040588,False,True
+7448,Light blur,9,truck,1,automobile,0.4774073660373688,False,True
+9517,Light blur,9,truck,5,dog,0.27940472960472107,False,False
+4806,Light blur,1,automobile,1,automobile,0.3618648648262024,True,True
+1222,Light blur,9,truck,5,dog,0.2507208585739136,False,False
+9463,Light blur,9,truck,8,ship,0.44729742407798767,False,True
+8219,Light blur,3,cat,3,cat,0.35933396220207214,True,True
+8975,Light blur,8,ship,8,ship,0.9696919322013855,True,True
+5150,Light blur,4,deer,4,deer,0.374708354473114,True,True
+3108,Light blur,8,ship,4,deer,0.22486968338489532,False,False
+6157,Light blur,0,airplane,4,deer,0.3355313837528229,False,True
+9507,Light blur,0,airplane,0,airplane,0.5536602139472961,True,True
+8578,Light blur,2,bird,5,dog,0.8146111369132996,False,True
+8916,Light blur,6,frog,4,deer,0.3385853171348572,False,True
+175,Light blur,9,truck,9,truck,0.4898516833782196,True,True
+1874,Light blur,8,ship,0,airplane,0.5915567874908447,False,True
+8348,Light blur,6,frog,5,dog,0.3122793734073639,False,False
+4177,Light blur,6,frog,6,frog,0.24882103502750397,True,False
+1427,Light blur,9,truck,2,bird,0.2196652889251709,False,False
+8007,Light blur,0,airplane,5,dog,0.2801325023174286,False,False
+6204,Light blur,4,deer,5,dog,0.26822784543037415,False,False
+9938,Light blur,9,truck,9,truck,0.44863322377204895,True,True
+6582,Light blur,4,deer,4,deer,0.5890610814094543,True,True
+6274,Light blur,9,truck,5,dog,0.3450646698474884,False,True
+5718,Light blur,1,automobile,1,automobile,0.3410637676715851,True,True
+8286,Light blur,7,horse,2,bird,0.36050769686698914,False,True
+9135,Light blur,7,horse,2,bird,0.349945604801178,False,True
+6549,Light blur,0,airplane,8,ship,0.6291313171386719,False,True
+8343,Light blur,3,cat,3,cat,0.33588704466819763,True,True
+1956,Light blur,7,horse,7,horse,0.5511271357536316,True,True
+2189,Light blur,2,bird,2,bird,0.7349061369895935,True,True
+9442,Light blur,4,deer,4,deer,0.2499927580356598,True,False
+6194,Light blur,1,automobile,2,bird,0.4307026267051697,False,True
+9403,Light blur,9,truck,5,dog,0.4641302824020386,False,True
+2734,Light blur,7,horse,5,dog,0.37201857566833496,False,True
+3935,Light blur,4,deer,7,horse,0.414239764213562,False,True
+6980,Light blur,0,airplane,9,truck,0.33989909291267395,False,True
+2177,Light blur,9,truck,5,dog,0.5496628880500793,False,True
+6036,Light blur,0,airplane,0,airplane,0.5931967496871948,True,True
+4946,Light blur,4,deer,2,bird,0.3344034254550934,False,True
+4386,Light blur,6,frog,2,bird,0.261436402797699,False,False
+2187,Light blur,5,dog,5,dog,0.2862158715724945,True,False
+9040,Light blur,2,bird,5,dog,0.3722597658634186,False,True
+1752,Light blur,5,dog,5,dog,0.40955501794815063,True,True
+7012,Light blur,7,horse,7,horse,0.6098302006721497,True,True
+7433,Light blur,5,dog,5,dog,0.6844594478607178,True,True
+3827,Light blur,4,deer,4,deer,0.36107924580574036,True,True
+1895,Light blur,8,ship,8,ship,0.4101221561431885,True,True
+4340,Light blur,0,airplane,0,airplane,0.7161674499511719,True,True
+8936,Light blur,9,truck,3,cat,0.2650035619735718,False,False
+8294,Light blur,8,ship,8,ship,0.9862787127494812,True,True
+663,Light blur,6,frog,6,frog,0.4825620651245117,True,True
+2944,Light blur,9,truck,2,bird,0.45108646154403687,False,True
+7875,Light blur,2,bird,2,bird,0.5335394144058228,True,True
+7595,Light blur,1,automobile,9,truck,0.19430877268314362,False,False
+6349,Light blur,0,airplane,2,bird,0.5051641464233398,False,True
+443,Light blur,9,truck,8,ship,0.6478021740913391,False,True
+4639,Light blur,0,airplane,2,bird,0.27810022234916687,False,False
+9764,Light blur,2,bird,2,bird,0.3409293591976166,True,True
+5770,Light blur,8,ship,8,ship,0.748033344745636,True,True
+9307,Light blur,7,horse,7,horse,0.32020336389541626,True,False
+1168,Light blur,3,cat,4,deer,0.3210485279560089,False,False
+2760,Light blur,2,bird,2,bird,0.34966933727264404,True,True
+2507,Light blur,0,airplane,2,bird,0.19744592905044556,False,False
+9601,Light blur,1,automobile,5,dog,0.8543145060539246,False,True
+2921,Light blur,8,ship,8,ship,0.9681543111801147,True,True
+2459,Light blur,5,dog,5,dog,0.7300527095794678,True,True
+9368,Light blur,1,automobile,8,ship,0.33019158244132996,False,True
+9957,Light blur,0,airplane,8,ship,0.3566727042198181,False,True
+3890,Light blur,7,horse,4,deer,0.3690386116504669,False,True
+1997,Light blur,9,truck,0,airplane,0.5098340511322021,False,True
+8284,Light blur,2,bird,6,frog,0.3432704210281372,False,True
+721,Light blur,8,ship,8,ship,0.7277664542198181,True,True
+323,Light blur,3,cat,5,dog,0.24090702831745148,False,False
+2804,Light blur,3,cat,3,cat,0.23627394437789917,True,False
+9469,Light blur,0,airplane,0,airplane,0.3922064006328583,True,True
+3878,Light blur,5,dog,5,dog,0.5514597296714783,True,True
+6591,Light blur,5,dog,5,dog,0.3379669189453125,True,True
+2855,Light blur,3,cat,5,dog,0.8636903166770935,False,True
+9598,Light blur,9,truck,1,automobile,0.41875067353248596,False,True
+2861,Light blur,5,dog,5,dog,0.6074427366256714,True,True
+7372,Light blur,5,dog,5,dog,0.6793645024299622,True,True
+2657,Light blur,7,horse,5,dog,0.2575720250606537,False,False
+1589,Light blur,6,frog,6,frog,0.5530527830123901,True,True
+5165,Light blur,2,bird,2,bird,0.6815312504768372,True,True
+5564,Light blur,6,frog,8,ship,0.4144105315208435,False,True
+3846,Light blur,9,truck,5,dog,0.3409099280834198,False,True
+9386,Light blur,4,deer,4,deer,0.4193158447742462,True,True
+8603,Light blur,1,automobile,1,automobile,0.49916353821754456,True,True
+1568,Light blur,0,airplane,0,airplane,0.3005618453025818,True,False
+2642,Light blur,7,horse,2,bird,0.3878258764743805,False,True
+5336,Light blur,3,cat,3,cat,0.6105596423149109,True,True
+9041,Light blur,5,dog,3,cat,0.4354310631752014,False,True
+1311,Light blur,8,ship,8,ship,0.9468525648117065,True,True
+1369,Light blur,8,ship,8,ship,0.8897193074226379,True,True
+2401,Light blur,3,cat,5,dog,0.5638469457626343,False,True
+7573,Light blur,1,automobile,8,ship,0.45440343022346497,False,True
+6512,Light blur,2,bird,5,dog,0.33210867643356323,False,True
+9243,Light blur,3,cat,5,dog,0.41165250539779663,False,True
+2646,Light blur,3,cat,3,cat,0.4288684129714966,True,True
+1301,Light blur,1,automobile,1,automobile,0.8488208055496216,True,True
+1881,Light blur,9,truck,9,truck,0.37867629528045654,True,True
+4028,Light blur,0,airplane,0,airplane,0.4989340305328369,True,True
+8875,Light blur,8,ship,2,bird,0.25781697034835815,False,False
+2247,Light blur,5,dog,2,bird,0.4674470126628876,False,True
+5210,Light blur,5,dog,5,dog,0.43644148111343384,True,True
+2927,Light blur,8,ship,0,airplane,0.8543410301208496,False,True
+6435,Light blur,9,truck,8,ship,0.8130266070365906,False,True
+1169,Light blur,7,horse,4,deer,0.37203675508499146,False,True
+3340,Light blur,6,frog,6,frog,0.38602596521377563,True,True
+8413,Light blur,9,truck,8,ship,0.4460098147392273,False,True
+3365,Light blur,9,truck,9,truck,0.5400391221046448,True,True
+1148,Light blur,2,bird,5,dog,0.28441503643989563,False,False
+9349,Light blur,9,truck,8,ship,0.7075663805007935,False,True
+2856,Light blur,2,bird,5,dog,0.41984015703201294,False,True
+9464,Light blur,4,deer,4,deer,0.5763003826141357,True,True
+9835,Light blur,7,horse,5,dog,0.29854997992515564,False,False
+8271,Light blur,3,cat,5,dog,0.4150409400463104,False,True
+3562,Light blur,8,ship,8,ship,0.8200461268424988,True,True
+9365,Light blur,6,frog,6,frog,0.37951990962028503,True,True
+5313,Light blur,3,cat,3,cat,0.31161531805992126,True,False
+5994,Light blur,4,deer,3,cat,0.39525550603866577,False,True
+8943,Light blur,7,horse,5,dog,0.41598474979400635,False,True
+9461,Light blur,4,deer,4,deer,0.3080708682537079,True,False
+7044,Light blur,4,deer,5,dog,0.6925045251846313,False,True
+9472,Light blur,8,ship,8,ship,0.4299684464931488,True,True
+1119,Light blur,7,horse,7,horse,0.6563544869422913,True,True
+6317,Light blur,9,truck,2,bird,0.29606732726097107,False,False
+3987,Light blur,1,automobile,1,automobile,0.4249500632286072,True,True
+9621,Light blur,6,frog,6,frog,0.41857290267944336,True,True
+6043,Light blur,5,dog,2,bird,0.5782803893089294,False,True
+9894,Light blur,1,automobile,8,ship,0.33416295051574707,False,True
+9190,Light blur,3,cat,5,dog,0.39178553223609924,False,True
+8648,Light blur,1,automobile,8,ship,0.4127753973007202,False,True
+6861,Light blur,8,ship,1,automobile,0.32989317178726196,False,True
+654,Light blur,9,truck,3,cat,0.5888246297836304,False,True
+9813,Light blur,1,automobile,1,automobile,0.6493650674819946,True,True
+1187,Light blur,1,automobile,1,automobile,0.5021985173225403,True,True
+9234,Light blur,2,bird,2,bird,0.3700195848941803,True,True
+7033,Light blur,8,ship,8,ship,0.7600157856941223,True,True
+5082,Light blur,6,frog,3,cat,0.20360931754112244,False,False
+7758,Light blur,7,horse,7,horse,0.5704607367515564,True,True
+9285,Light blur,8,ship,8,ship,0.9295997023582458,True,True
+8421,Light blur,2,bird,3,cat,0.4270251393318176,False,True
+5276,Light blur,9,truck,8,ship,0.3785744905471802,False,True
+3074,Light blur,1,automobile,1,automobile,0.509958803653717,True,True
+8415,Light blur,0,airplane,0,airplane,0.42838218808174133,True,True
+1164,Light blur,8,ship,8,ship,0.650782585144043,True,True
+5759,Light blur,9,truck,9,truck,0.5531190037727356,True,True
+4656,Light blur,9,truck,9,truck,0.3017690181732178,True,False
+2765,Light blur,9,truck,9,truck,0.47606271505355835,True,True
+9841,Light blur,0,airplane,0,airplane,0.6762334704399109,True,True
+3174,Light blur,2,bird,1,automobile,0.5114230513572693,False,True
+5349,Light blur,3,cat,3,cat,0.27896860241889954,True,False
+1063,Light blur,4,deer,6,frog,0.46762916445732117,False,True
+8689,Light blur,6,frog,6,frog,0.557572603225708,True,True
+7962,Light blur,3,cat,5,dog,0.485637903213501,False,True
+925,Light blur,5,dog,5,dog,0.6721000671386719,True,True
+9854,Light blur,9,truck,9,truck,0.6543897986412048,True,True
+2198,Light blur,8,ship,8,ship,0.6057538986206055,True,True
+4586,Light blur,0,airplane,2,bird,0.6206309199333191,False,True
+1044,Light blur,8,ship,8,ship,0.9081524014472961,True,True
+3483,Light blur,0,airplane,0,airplane,0.5119460821151733,True,True
+2875,Light blur,1,automobile,8,ship,0.4533351957798004,False,True
+7733,Light blur,0,airplane,0,airplane,0.6577714085578918,True,True
+1566,Light blur,7,horse,5,dog,0.33416908979415894,False,True
+2415,Light blur,6,frog,3,cat,0.32341960072517395,False,True
+3265,Light blur,8,ship,8,ship,0.7161304950714111,True,True
+4198,Light blur,8,ship,0,airplane,0.49387726187705994,False,True
+8026,Light blur,0,airplane,8,ship,0.8765668272972107,False,True
+2847,Light blur,8,ship,5,dog,0.28028568625450134,False,False
+7072,Light blur,8,ship,8,ship,0.5152792930603027,True,True
+2321,Light blur,2,bird,8,ship,0.23983532190322876,False,False
+1562,Light blur,6,frog,6,frog,0.7955226302146912,True,True
+9322,Light blur,2,bird,2,bird,0.25108057260513306,True,False
+9891,Light blur,2,bird,2,bird,0.31922823190689087,True,False
+49,Light blur,6,frog,6,frog,0.30377617478370667,True,False
+8227,Light blur,7,horse,4,deer,0.3427097797393799,False,True
+7803,Light blur,0,airplane,8,ship,0.4932350218296051,False,True
+9195,Light blur,6,frog,6,frog,0.4443735182285309,True,True
+7720,Light blur,5,dog,5,dog,0.6651859879493713,True,True
+5380,Light blur,1,automobile,9,truck,0.6401600241661072,False,True
+2519,Light blur,4,deer,5,dog,0.38739317655563354,False,True
+2630,Light blur,2,bird,2,bird,0.5195721983909607,True,True
+748,Light blur,2,bird,7,horse,0.37047097086906433,False,True
+7757,Light blur,6,frog,5,dog,0.3710458278656006,False,True
+1038,Light blur,2,bird,2,bird,0.6385853886604309,True,True
+6707,Light blur,2,bird,2,bird,0.6015264987945557,True,True
+4181,Light blur,0,airplane,2,bird,0.2709188163280487,False,False
+3394,Light blur,1,automobile,6,frog,0.33111098408699036,False,True
+6756,Light blur,5,dog,5,dog,0.7260387539863586,True,True
+6525,Light blur,3,cat,5,dog,0.6046285033226013,False,True
+1984,Light blur,7,horse,5,dog,0.4647983908653259,False,True
+7911,Light blur,2,bird,5,dog,0.5464751720428467,False,True
+1359,Light blur,9,truck,1,automobile,0.5450484156608582,False,True
+6610,Light blur,8,ship,8,ship,0.8465866446495056,True,True
+6420,Light blur,7,horse,5,dog,0.5869925022125244,False,True
+858,Light blur,7,horse,7,horse,0.550370991230011,True,True
+21,Light blur,0,airplane,2,bird,0.6173370480537415,False,True
+5802,Light blur,6,frog,2,bird,0.3131478726863861,False,False
+9941,Light blur,1,automobile,1,automobile,0.3963223397731781,True,True
+7270,Light blur,9,truck,1,automobile,0.40817704796791077,False,True
+5899,Light blur,1,automobile,0,airplane,0.27152547240257263,False,False
+9398,Light blur,8,ship,5,dog,0.584892749786377,False,True
+1468,Light blur,3,cat,5,dog,0.48316577076911926,False,True
+7166,Light blur,1,automobile,1,automobile,0.6988575458526611,True,True
+4735,Light blur,8,ship,8,ship,0.4330301582813263,True,True
+3662,Light blur,6,frog,4,deer,0.41618403792381287,False,True
+1457,Light blur,1,automobile,8,ship,0.7211560010910034,False,True
+7710,Light blur,9,truck,3,cat,0.2649672031402588,False,False
+1197,Light blur,0,airplane,0,airplane,0.3699894845485687,True,True
+6755,Light blur,9,truck,5,dog,0.44677475094795227,False,True
+8821,Light blur,7,horse,2,bird,0.35645681619644165,False,True
+8553,Light blur,7,horse,4,deer,0.35900652408599854,False,True
+3046,Light blur,8,ship,8,ship,0.7827112674713135,True,True
+2752,Light blur,3,cat,5,dog,0.6445872187614441,False,True
+4733,Light blur,6,frog,5,dog,0.3092629015445709,False,False
+3512,Light blur,4,deer,4,deer,0.3834397494792938,True,True
+3532,Light blur,5,dog,5,dog,0.7198076248168945,True,True
+7007,Light blur,9,truck,9,truck,0.5243399143218994,True,True
+3893,Light blur,9,truck,9,truck,0.40679287910461426,True,True
+2348,Light blur,4,deer,3,cat,0.4022073447704315,False,True
+622,Light blur,1,automobile,1,automobile,0.8488178849220276,True,True
+4628,Light blur,5,dog,5,dog,0.7502217888832092,True,True
+127,Light blur,3,cat,3,cat,0.5772045254707336,True,True
+3504,Light blur,9,truck,9,truck,0.45539960265159607,True,True
+7819,Strong blur,1,automobile,8,ship,0.48423123359680176,False,True
+4052,Strong blur,5,dog,4,deer,0.38771942257881165,False,True
+5517,Strong blur,1,automobile,8,ship,0.24563704431056976,False,False
+9653,Strong blur,6,frog,4,deer,0.3212370276451111,False,False
+8540,Strong blur,4,deer,2,bird,0.3074387311935425,False,False
+2049,Strong blur,3,cat,4,deer,0.27913883328437805,False,False
+967,Strong blur,9,truck,9,truck,0.4476662278175354,True,True
+6294,Strong blur,0,airplane,0,airplane,0.3768205940723419,True,True
+9725,Strong blur,8,ship,8,ship,0.3978070318698883,True,True
+5615,Strong blur,5,dog,3,cat,0.2083359807729721,False,False
+7969,Strong blur,6,frog,2,bird,0.3411199748516083,False,True
+2000,Strong blur,1,automobile,2,bird,0.25751617550849915,False,False
+442,Strong blur,9,truck,9,truck,0.23031915724277496,True,False
+5745,Strong blur,5,dog,3,cat,0.2894558310508728,False,False
+4212,Strong blur,1,automobile,8,ship,0.2414415329694748,False,False
+4582,Strong blur,8,ship,8,ship,0.4828352630138397,True,True
+7487,Strong blur,1,automobile,0,airplane,0.2931452989578247,False,False
+5625,Strong blur,5,dog,5,dog,0.343039870262146,True,True
+2230,Strong blur,3,cat,5,dog,0.3708440661430359,False,True
+3567,Strong blur,6,frog,3,cat,0.38483864068984985,False,True
+8059,Strong blur,3,cat,5,dog,0.33592700958251953,False,True
+3229,Strong blur,9,truck,3,cat,0.19560416042804718,False,False
+2689,Strong blur,5,dog,5,dog,0.22541671991348267,True,False
+517,Strong blur,9,truck,3,cat,0.2310938835144043,False,False
+1092,Strong blur,6,frog,5,dog,0.29215213656425476,False,False
+6229,Strong blur,6,frog,2,bird,0.3451637327671051,False,True
+9676,Strong blur,3,cat,5,dog,0.5203784108161926,False,True
+3809,Strong blur,4,deer,4,deer,0.34202975034713745,True,True
+9481,Strong blur,2,bird,5,dog,0.3112853467464447,False,False
+7049,Strong blur,2,bird,2,bird,0.31279927492141724,True,False
+8886,Strong blur,4,deer,5,dog,0.29774153232574463,False,False
+4309,Strong blur,7,horse,2,bird,0.45399385690689087,False,True
+2614,Strong blur,0,airplane,0,airplane,0.5528958439826965,True,True
+1794,Strong blur,3,cat,4,deer,0.4439016878604889,False,True
+9578,Strong blur,3,cat,5,dog,0.42904236912727356,False,True
+4907,Strong blur,5,dog,5,dog,0.6020851731300354,True,True
+8376,Strong blur,7,horse,5,dog,0.4817531108856201,False,True
+1472,Strong blur,7,horse,7,horse,0.2861472964286804,True,False
+7523,Strong blur,0,airplane,0,airplane,0.5692862868309021,True,True
+8502,Strong blur,1,automobile,1,automobile,0.260986328125,True,False
+5288,Strong blur,4,deer,4,deer,0.564729630947113,True,True
+2757,Strong blur,1,automobile,9,truck,0.42981621623039246,False,True
+3750,Strong blur,9,truck,8,ship,0.6490767598152161,False,True
+5346,Strong blur,7,horse,2,bird,0.308376282453537,False,False
+6269,Strong blur,7,horse,2,bird,0.2906367778778076,False,False
+7371,Strong blur,6,frog,5,dog,0.3184063732624054,False,False
+2484,Strong blur,1,automobile,2,bird,0.19747991859912872,False,False
+903,Strong blur,5,dog,5,dog,0.45572102069854736,True,True
+8480,Strong blur,2,bird,2,bird,0.5812128782272339,True,True
+2006,Strong blur,7,horse,4,deer,0.5776285529136658,False,True
+7481,Strong blur,4,deer,4,deer,0.4633721113204956,True,True
+937,Strong blur,5,dog,2,bird,0.3543089032173157,False,True
+5949,Strong blur,6,frog,6,frog,0.6710004806518555,True,True
+6845,Strong blur,2,bird,4,deer,0.31267625093460083,False,False
+8272,Strong blur,9,truck,5,dog,0.28886207938194275,False,False
+5364,Strong blur,7,horse,4,deer,0.41838371753692627,False,True
+6087,Strong blur,4,deer,2,bird,0.2452385127544403,False,False
+3706,Strong blur,4,deer,4,deer,0.5086638927459717,True,True
+4890,Strong blur,1,automobile,8,ship,0.24952852725982666,False,False
+8846,Strong blur,6,frog,6,frog,0.3852202892303467,True,True
+3802,Strong blur,7,horse,3,cat,0.29529285430908203,False,False
+7160,Strong blur,5,dog,5,dog,0.3707132935523987,True,True
+4457,Strong blur,3,cat,3,cat,0.26329779624938965,True,False
+8598,Strong blur,3,cat,3,cat,0.46780917048454285,True,True
+5141,Strong blur,6,frog,5,dog,0.4405781030654907,False,True
+4130,Strong blur,6,frog,3,cat,0.3720645010471344,False,True
+1319,Strong blur,0,airplane,2,bird,0.35377323627471924,False,True
+6170,Strong blur,2,bird,4,deer,0.4376005232334137,False,True
+8987,Strong blur,2,bird,5,dog,0.32161158323287964,False,True
+1933,Strong blur,3,cat,3,cat,0.6443527340888977,True,True
+644,Strong blur,9,truck,2,bird,0.2115451544523239,False,False
+8626,Strong blur,1,automobile,5,dog,0.4470672905445099,False,True
+415,Strong blur,9,truck,8,ship,0.7698901295661926,False,True
+5516,Strong blur,0,airplane,2,bird,0.5570161938667297,False,True
+6862,Strong blur,5,dog,3,cat,0.3192133903503418,False,False
+2938,Strong blur,2,bird,4,deer,0.379037469625473,False,True
+5500,Strong blur,8,ship,8,ship,0.37327703833580017,True,True
+2771,Strong blur,7,horse,4,deer,0.34373316168785095,False,True
+8180,Strong blur,4,deer,4,deer,0.526060938835144,True,True
+4710,Strong blur,3,cat,5,dog,0.4797966778278351,False,True
+7318,Strong blur,4,deer,4,deer,0.37936902046203613,True,True
+496,Strong blur,0,airplane,2,bird,0.20465071499347687,False,False
+7117,Strong blur,6,frog,2,bird,0.4840673804283142,False,True
+1100,Strong blur,7,horse,8,ship,0.41653820872306824,False,True
+9684,Strong blur,7,horse,2,bird,0.3211895525455475,False,False
+4580,Strong blur,6,frog,4,deer,0.30849942564964294,False,False
+533,Strong blur,5,dog,5,dog,0.3200322091579437,True,False
+1089,Strong blur,6,frog,6,frog,0.32044604420661926,True,False
+5078,Strong blur,8,ship,8,ship,0.5412629246711731,True,True
+7539,Strong blur,5,dog,3,cat,0.22996678948402405,False,False
+2388,Strong blur,0,airplane,0,airplane,0.6900418400764465,True,True
+1202,Strong blur,2,bird,5,dog,0.4012804925441742,False,True
+6140,Strong blur,9,truck,9,truck,0.656415581703186,True,True
+6055,Strong blur,0,airplane,4,deer,0.322763055562973,False,True
+9205,Strong blur,4,deer,4,deer,0.6755183935165405,True,True
+6029,Strong blur,0,airplane,0,airplane,0.5106571912765503,True,True
+5023,Strong blur,2,bird,4,deer,0.50008225440979,False,True
+9686,Strong blur,2,bird,2,bird,0.4273570477962494,True,True
+3842,Strong blur,8,ship,8,ship,0.5830122828483582,True,True
+6139,Strong blur,9,truck,9,truck,0.5017881393432617,True,True
+1619,Strong blur,4,deer,6,frog,0.2935539484024048,False,False
+7609,Strong blur,0,airplane,4,deer,0.2961224317550659,False,False
+436,Strong blur,2,bird,2,bird,0.37935006618499756,True,True
+1070,Strong blur,3,cat,5,dog,0.4101431667804718,False,True
+4313,Strong blur,0,airplane,2,bird,0.28990867733955383,False,False
+3558,Strong blur,5,dog,5,dog,0.6759302616119385,True,True
+1275,Strong blur,3,cat,4,deer,0.35149717330932617,False,True
+471,Strong blur,7,horse,3,cat,0.33597853779792786,False,True
+3791,Strong blur,2,bird,2,bird,0.3800252377986908,True,True
+5102,Strong blur,5,dog,4,deer,0.42375510931015015,False,True
+4105,Strong blur,7,horse,4,deer,0.22922781109809875,False,False
+9763,Strong blur,1,automobile,4,deer,0.34579169750213623,False,True
+589,Strong blur,9,truck,8,ship,0.24083782732486725,False,False
+8926,Strong blur,4,deer,4,deer,0.7673145532608032,True,True
+1174,Strong blur,1,automobile,0,airplane,0.334922730922699,False,True
+331,Strong blur,9,truck,9,truck,0.2598755359649658,True,False
+3144,Strong blur,1,automobile,8,ship,0.24751316010951996,False,False
+1086,Strong blur,4,deer,2,bird,0.35894888639450073,False,True
+7675,Strong blur,8,ship,5,dog,0.34701216220855713,False,True
+5094,Strong blur,9,truck,0,airplane,0.45915722846984863,False,True
+6013,Strong blur,6,frog,4,deer,0.42454445362091064,False,True
+1206,Strong blur,1,automobile,2,bird,0.37965771555900574,False,True
+6097,Strong blur,5,dog,5,dog,0.6630492806434631,True,True
+9439,Strong blur,0,airplane,4,deer,0.30901050567626953,False,False
+3862,Strong blur,4,deer,4,deer,0.4484979212284088,True,True
+3505,Strong blur,4,deer,4,deer,0.3666396737098694,True,True
+2303,Strong blur,2,bird,6,frog,0.2947157323360443,False,False
+7699,Strong blur,9,truck,9,truck,0.24024426937103271,True,False
+9782,Strong blur,2,bird,2,bird,0.2894209623336792,True,False
+1681,Strong blur,5,dog,4,deer,0.32957103848457336,False,True
+6128,Strong blur,0,airplane,0,airplane,0.3850610554218292,True,True
+5200,Strong blur,3,cat,3,cat,0.7659205198287964,True,True
+3428,Strong blur,2,bird,2,bird,0.6175893545150757,True,True
+8537,Strong blur,0,airplane,0,airplane,0.7287625074386597,True,True
+6307,Strong blur,4,deer,2,bird,0.3005383312702179,False,False
+5525,Strong blur,3,cat,0,airplane,0.31287428736686707,False,False
+4933,Strong blur,3,cat,5,dog,0.8567270040512085,False,True
+6000,Strong blur,8,ship,8,ship,0.5591509342193604,True,True
+9121,Strong blur,3,cat,3,cat,0.3928857147693634,True,True
+7184,Strong blur,5,dog,4,deer,0.43156111240386963,False,True
+6497,Strong blur,4,deer,4,deer,0.4088374674320221,True,True
+8702,Strong blur,0,airplane,8,ship,0.6541584730148315,False,True
+4413,Strong blur,6,frog,4,deer,0.3637405335903168,False,True
+3670,Strong blur,9,truck,9,truck,0.3539179563522339,True,True
+2467,Strong blur,9,truck,8,ship,0.6683681607246399,False,True
+2207,Strong blur,3,cat,3,cat,0.3084603548049927,True,False
+3573,Strong blur,2,bird,2,bird,0.2774997055530548,True,False
+8637,Strong blur,4,deer,4,deer,0.4099313020706177,True,True
+3627,Strong blur,4,deer,2,bird,0.2971891462802887,False,False
+9393,Strong blur,4,deer,2,bird,0.26941031217575073,False,False
+9488,Strong blur,6,frog,3,cat,0.3712524473667145,False,True
+8243,Strong blur,4,deer,4,deer,0.561656653881073,True,True
+3948,Strong blur,1,automobile,5,dog,0.3318600356578827,False,True
+6240,Strong blur,2,bird,2,bird,0.332494854927063,True,True
+1071,Strong blur,6,frog,6,frog,0.5081307291984558,True,True
+7885,Strong blur,3,cat,3,cat,0.3721654415130615,True,True
+8610,Strong blur,2,bird,2,bird,0.3328016996383667,True,True
+8635,Strong blur,6,frog,4,deer,0.3705907166004181,False,True
+6489,Strong blur,8,ship,8,ship,0.6280142664909363,True,True
+1507,Strong blur,2,bird,8,ship,0.5904276967048645,False,True
+2997,Strong blur,2,bird,5,dog,0.4994330406188965,False,True
+6221,Strong blur,0,airplane,8,ship,0.7716757655143738,False,True
+2667,Strong blur,1,automobile,0,airplane,0.49633944034576416,False,True
+5219,Strong blur,2,bird,6,frog,0.4197072386741638,False,True
+2428,Strong blur,6,frog,5,dog,0.3621083199977875,False,True
+2874,Strong blur,8,ship,8,ship,0.4044465720653534,True,True
+3308,Strong blur,7,horse,5,dog,0.2515280246734619,False,False
+4120,Strong blur,4,deer,2,bird,0.6724870800971985,False,True
+5030,Strong blur,4,deer,4,deer,0.6296136975288391,True,True
+6867,Strong blur,6,frog,4,deer,0.213108092546463,False,False
+7635,Strong blur,9,truck,8,ship,0.6096237897872925,False,True
+126,Strong blur,8,ship,0,airplane,0.3287161886692047,False,True
+4243,Strong blur,6,frog,6,frog,0.4304834008216858,True,True
+1377,Strong blur,3,cat,3,cat,0.30022814869880676,True,False
+406,Strong blur,0,airplane,0,airplane,0.7662169337272644,True,True
+5832,Strong blur,9,truck,6,frog,0.2149951308965683,False,False
+7089,Strong blur,7,horse,5,dog,0.24726428091526031,False,False
+3261,Strong blur,0,airplane,4,deer,0.4077804386615753,False,True
+9961,Strong blur,3,cat,5,dog,0.4078252911567688,False,True
+6696,Strong blur,0,airplane,4,deer,0.3306264877319336,False,True
+5114,Strong blur,7,horse,7,horse,0.2796165943145752,True,False
+6964,Strong blur,5,dog,5,dog,0.573801577091217,True,True
+5446,Strong blur,6,frog,2,bird,0.5459975600242615,False,True
+5649,Strong blur,0,airplane,3,cat,0.3229341208934784,False,True
+5636,Strong blur,4,deer,4,deer,0.26987263560295105,True,False
+8837,Strong blur,1,automobile,1,automobile,0.7287970781326294,True,True
+1149,Strong blur,7,horse,5,dog,0.26006466150283813,False,False
+8389,Strong blur,1,automobile,2,bird,0.3639289438724518,False,True
+4073,Strong blur,6,frog,5,dog,0.2653936743736267,False,False
+5379,Strong blur,4,deer,4,deer,0.4656968116760254,True,True
+7981,Strong blur,5,dog,5,dog,0.3337692618370056,True,True
+3395,Strong blur,9,truck,8,ship,0.6107450127601624,False,True
+9208,Strong blur,0,airplane,0,airplane,0.4799497127532959,True,True
+1478,Strong blur,7,horse,7,horse,0.591094970703125,True,True
+3232,Strong blur,7,horse,2,bird,0.49788519740104675,False,True
+5592,Strong blur,3,cat,3,cat,0.38410305976867676,True,True
+4298,Strong blur,9,truck,2,bird,0.3510715365409851,False,True
+525,Strong blur,5,dog,5,dog,0.3961370289325714,True,True
+6196,Strong blur,3,cat,2,bird,0.35163867473602295,False,True
+5521,Strong blur,9,truck,8,ship,0.3410991132259369,False,True
+7386,Strong blur,5,dog,2,bird,0.328427791595459,False,True
+901,Strong blur,6,frog,5,dog,0.2284899652004242,False,False
+2293,Strong blur,8,ship,2,bird,0.3650800883769989,False,True
+9313,Strong blur,7,horse,4,deer,0.2755739092826843,False,False
+2682,Strong blur,7,horse,4,deer,0.31965067982673645,False,False
+5885,Strong blur,4,deer,4,deer,0.460427850484848,True,True
+8273,Strong blur,6,frog,6,frog,0.34227582812309265,True,True
+6692,Strong blur,6,frog,6,frog,0.32027682662010193,True,False
+975,Strong blur,0,airplane,4,deer,0.3488999307155609,False,True
+1662,Strong blur,3,cat,2,bird,0.3726968467235565,False,True
+2782,Strong blur,0,airplane,4,deer,0.367382675409317,False,True
+9271,Strong blur,0,airplane,0,airplane,0.36462637782096863,True,True
+1078,Strong blur,0,airplane,0,airplane,0.6120318174362183,True,True
+9832,Strong blur,2,bird,4,deer,0.3668360710144043,False,True
+3813,Strong blur,8,ship,8,ship,0.7365545630455017,True,True
+1985,Strong blur,6,frog,4,deer,0.4834272265434265,False,True
+9519,Strong blur,9,truck,1,automobile,0.2741328179836273,False,False
+4866,Strong blur,9,truck,5,dog,0.3586677312850952,False,True
+5558,Strong blur,7,horse,2,bird,0.2851395905017853,False,False
+8625,Strong blur,5,dog,5,dog,0.5744391083717346,True,True
+5095,Strong blur,8,ship,8,ship,0.48532551527023315,True,True
+6887,Strong blur,4,deer,4,deer,0.23503778874874115,True,False
+7887,Strong blur,5,dog,5,dog,0.3703072965145111,True,True
+1708,Strong blur,7,horse,2,bird,0.48524224758148193,False,True
+3020,Strong blur,1,automobile,2,bird,0.32810601592063904,False,True
+4466,Strong blur,1,automobile,8,ship,0.31273800134658813,False,False
+3251,Strong blur,5,dog,4,deer,0.4638229012489319,False,True
+1240,Strong blur,2,bird,4,deer,0.25039374828338623,False,False
+1666,Strong blur,6,frog,6,frog,0.31662389636039734,True,False
+3800,Strong blur,9,truck,4,deer,0.21688444912433624,False,False
+88,Strong blur,8,ship,8,ship,0.5679329633712769,True,True
+5567,Strong blur,6,frog,2,bird,0.21795152127742767,False,False
+7370,Strong blur,3,cat,8,ship,0.34567394852638245,False,True
+1907,Strong blur,1,automobile,5,dog,0.5803806781768799,False,True
+9096,Strong blur,9,truck,9,truck,0.26096031069755554,True,False
+6062,Strong blur,3,cat,4,deer,0.4456278383731842,False,True
+1425,Strong blur,4,deer,3,cat,0.29621827602386475,False,False
+8581,Strong blur,8,ship,8,ship,0.4499145448207855,True,True
+9973,Strong blur,0,airplane,2,bird,0.324046790599823,False,True
+9253,Strong blur,2,bird,0,airplane,0.41459980607032776,False,True
+9231,Strong blur,7,horse,4,deer,0.22501985728740692,False,False
+4435,Strong blur,3,cat,5,dog,0.4383831024169922,False,True
+7895,Strong blur,4,deer,2,bird,0.2846885025501251,False,False
+5053,Strong blur,7,horse,5,dog,0.24951133131980896,False,False
+1935,Strong blur,6,frog,2,bird,0.2813936471939087,False,False
+8334,Strong blur,6,frog,4,deer,0.19005200266838074,False,False
+1502,Strong blur,2,bird,4,deer,0.34009772539138794,False,True
+7565,Strong blur,1,automobile,8,ship,0.467843234539032,False,True
+3565,Strong blur,1,automobile,8,ship,0.22064398229122162,False,False
+2269,Strong blur,3,cat,4,deer,0.32769420742988586,False,True
+6834,Strong blur,1,automobile,8,ship,0.4640856385231018,False,True
+8628,Strong blur,7,horse,4,deer,0.2665823996067047,False,False
+393,Strong blur,2,bird,5,dog,0.5092713236808777,False,True
+3076,Strong blur,2,bird,4,deer,0.2868150472640991,False,False
+9744,Strong blur,1,automobile,9,truck,0.2967691719532013,False,False
+8735,Strong blur,3,cat,2,bird,0.31352654099464417,False,False
+3788,Strong blur,7,horse,4,deer,0.39467722177505493,False,True
+3757,Strong blur,4,deer,8,ship,0.4313092529773712,False,True
+4387,Strong blur,0,airplane,0,airplane,0.6956901550292969,True,True
+8045,Strong blur,5,dog,2,bird,0.5874793529510498,False,True
+174,Strong blur,9,truck,7,horse,0.2011580914258957,False,False
+3626,Strong blur,9,truck,8,ship,0.2770470976829529,False,False
+8149,Strong blur,9,truck,9,truck,0.40179139375686646,True,True
+8266,Strong blur,5,dog,4,deer,0.31462377309799194,False,False
+4489,Strong blur,7,horse,5,dog,0.2822858691215515,False,False
+1603,Strong blur,3,cat,2,bird,0.27995431423187256,False,False
+63,Strong blur,3,cat,1,automobile,0.1579817235469818,False,False
+1162,Strong blur,7,horse,7,horse,0.4471975266933441,True,True
+4302,Strong blur,2,bird,5,dog,0.4278649091720581,False,True
+8172,Strong blur,5,dog,2,bird,0.2912776470184326,False,False
+6590,Strong blur,5,dog,5,dog,0.6052507162094116,True,True
+8704,Strong blur,8,ship,8,ship,0.42233288288116455,True,True
+6021,Strong blur,3,cat,5,dog,0.3651893436908722,False,True
+1166,Strong blur,3,cat,3,cat,0.21105243265628815,True,False
+2971,Strong blur,4,deer,4,deer,0.5916275382041931,True,True
+2026,Strong blur,5,dog,3,cat,0.3154431879520416,False,False
+7836,Strong blur,0,airplane,0,airplane,0.5460018515586853,True,True
+4941,Strong blur,6,frog,3,cat,0.4095550775527954,False,True
+7423,Strong blur,6,frog,6,frog,0.36506274342536926,True,True
+8806,Strong blur,3,cat,2,bird,0.31248876452445984,False,False
+3658,Strong blur,2,bird,4,deer,0.26458123326301575,False,False
+5062,Strong blur,5,dog,2,bird,0.5811319947242737,False,True
+6209,Strong blur,7,horse,5,dog,0.39321404695510864,False,True
+364,Strong blur,9,truck,9,truck,0.7294252514839172,True,True
+3331,Strong blur,8,ship,8,ship,0.6848664283752441,True,True
+8650,Strong blur,2,bird,5,dog,0.6392419338226318,False,True
+6670,Strong blur,3,cat,3,cat,0.24203671514987946,True,False
+2767,Strong blur,5,dog,2,bird,0.5366228818893433,False,True
+1853,Strong blur,9,truck,8,ship,0.34311386942863464,False,True
+7787,Strong blur,5,dog,5,dog,0.4471913278102875,True,True
+6940,Strong blur,1,automobile,8,ship,0.2524854242801666,False,False
+484,Strong blur,5,dog,4,deer,0.30489498376846313,False,False
+474,Strong blur,5,dog,5,dog,0.46277186274528503,True,True
+2023,Strong blur,5,dog,5,dog,0.43621957302093506,True,True
+253,Strong blur,9,truck,5,dog,0.5285360813140869,False,True
+6908,Strong blur,6,frog,4,deer,0.31268492341041565,False,False
+7239,Strong blur,4,deer,4,deer,0.3104473948478699,True,False
+6295,Strong blur,8,ship,8,ship,0.6054374575614929,True,True
+1453,Strong blur,5,dog,4,deer,0.4574233293533325,False,True
+5563,Strong blur,1,automobile,2,bird,0.4715843200683594,False,True
+4494,Strong blur,8,ship,8,ship,0.6231404542922974,True,True
+7567,Strong blur,7,horse,5,dog,0.3819580674171448,False,True
+4916,Strong blur,6,frog,6,frog,0.3148564398288727,True,False
+6176,Strong blur,9,truck,2,bird,0.29690632224082947,False,False
+3841,Strong blur,9,truck,9,truck,0.5293920040130615,True,True
+1803,Strong blur,2,bird,5,dog,0.30994829535484314,False,False
+2371,Strong blur,4,deer,8,ship,0.7331908941268921,False,True
+1919,Strong blur,4,deer,2,bird,0.4396159052848816,False,True
+3025,Strong blur,2,bird,2,bird,0.28201428055763245,True,False
+1016,Strong blur,1,automobile,1,automobile,0.5156577229499817,True,True
+1177,Strong blur,9,truck,1,automobile,0.4282108545303345,False,True
+2384,Strong blur,5,dog,4,deer,0.5583216547966003,False,True
+452,Strong blur,7,horse,3,cat,0.28536954522132874,False,False
+1463,Strong blur,0,airplane,0,airplane,0.38397216796875,True,True
+4677,Strong blur,4,deer,4,deer,0.3710322380065918,True,True
+7108,Strong blur,2,bird,5,dog,0.4444524645805359,False,True
+5960,Strong blur,2,bird,2,bird,0.25583305954933167,True,False
+8712,Strong blur,1,automobile,8,ship,0.2783450782299042,False,False
+5683,Strong blur,6,frog,6,frog,0.32819607853889465,True,True
+6828,Strong blur,3,cat,6,frog,0.32333460450172424,False,True
+1889,Strong blur,9,truck,8,ship,0.4151499569416046,False,True
+5163,Strong blur,5,dog,5,dog,0.27395060658454895,True,False
+4254,Strong blur,8,ship,8,ship,0.8412539958953857,True,True
+3625,Strong blur,8,ship,8,ship,0.3808285892009735,True,True
+7143,Strong blur,4,deer,6,frog,0.33766302466392517,False,True
+700,Strong blur,7,horse,4,deer,0.29852399230003357,False,False
+4619,Strong blur,9,truck,8,ship,0.3965328633785248,False,True
+9830,Strong blur,1,automobile,0,airplane,0.32638630270957947,False,True
+1186,Strong blur,4,deer,4,deer,0.44692263007164,True,True
+5499,Strong blur,6,frog,5,dog,0.20645126700401306,False,False
+6249,Strong blur,5,dog,2,bird,0.5231782793998718,False,True
+62,Strong blur,6,frog,5,dog,0.2890560030937195,False,False
+5376,Strong blur,5,dog,5,dog,0.6749897003173828,True,True
+7904,Strong blur,1,automobile,8,ship,0.5767168402671814,False,True
+6633,Strong blur,0,airplane,2,bird,0.44581037759780884,False,True
+3127,Strong blur,4,deer,2,bird,0.2793092131614685,False,False
+4598,Strong blur,1,automobile,2,bird,0.3609637916088104,False,True
+8281,Strong blur,3,cat,5,dog,0.6599997878074646,False,True
+8086,Strong blur,4,deer,2,bird,0.20321440696716309,False,False
+4780,Strong blur,0,airplane,0,airplane,0.412499338388443,True,True
+6066,Strong blur,2,bird,3,cat,0.25320807099342346,False,False
+4444,Strong blur,8,ship,8,ship,0.6542211174964905,True,True
+6270,Strong blur,2,bird,4,deer,0.26403266191482544,False,False
+781,Strong blur,1,automobile,2,bird,0.2492246925830841,False,False
+3266,Strong blur,7,horse,2,bird,0.22696557641029358,False,False
+8512,Strong blur,9,truck,9,truck,0.28759410977363586,True,False
+6130,Strong blur,1,automobile,8,ship,0.3316112160682678,False,True
+4528,Strong blur,5,dog,5,dog,0.26567909121513367,True,False
+7053,Strong blur,1,automobile,8,ship,0.47436726093292236,False,True
+3309,Strong blur,4,deer,2,bird,0.27623021602630615,False,False
+7408,Strong blur,4,deer,3,cat,0.23934951424598694,False,False
+6306,Strong blur,0,airplane,8,ship,0.3134553134441376,False,False
+313,Strong blur,0,airplane,0,airplane,0.26890242099761963,True,False
+8669,Strong blur,4,deer,2,bird,0.3071752190589905,False,False
+9858,Strong blur,4,deer,2,bird,0.3504718840122223,False,True
+4908,Strong blur,6,frog,2,bird,0.23983269929885864,False,False
+2309,Strong blur,6,frog,5,dog,0.422222375869751,False,True
+8433,Strong blur,3,cat,5,dog,0.3092899024486542,False,False
+5881,Strong blur,3,cat,2,bird,0.33463254570961,False,True
+4268,Strong blur,4,deer,4,deer,0.2201632857322693,True,False
+7594,Strong blur,0,airplane,7,horse,0.3041246235370636,False,False
+779,Strong blur,5,dog,6,frog,0.2881258428096771,False,False
+9358,Strong blur,2,bird,8,ship,0.43956995010375977,False,True
+4959,Strong blur,7,horse,7,horse,0.4827454090118408,True,True
+5469,Strong blur,5,dog,2,bird,0.297404408454895,False,False
+9282,Strong blur,7,horse,2,bird,0.38021475076675415,False,True
+9818,Strong blur,0,airplane,4,deer,0.27432510256767273,False,False
+7169,Strong blur,1,automobile,2,bird,0.3708015978336334,False,True
+8569,Strong blur,6,frog,2,bird,0.33811354637145996,False,True
+4501,Strong blur,5,dog,5,dog,0.3595365285873413,True,True
+5927,Strong blur,6,frog,2,bird,0.34188371896743774,False,True
+8832,Strong blur,6,frog,5,dog,0.39608415961265564,False,True
+8393,Strong blur,8,ship,8,ship,0.7425533533096313,True,True
+1691,Strong blur,8,ship,8,ship,0.6195593476295471,True,True
+2654,Strong blur,5,dog,6,frog,0.2644933760166168,False,False
+3805,Strong blur,9,truck,4,deer,0.2760918438434601,False,False
+218,Strong blur,8,ship,0,airplane,0.38246485590934753,False,True
+3136,Strong blur,4,deer,4,deer,0.6019863486289978,True,True
+7642,Strong blur,9,truck,5,dog,0.2715453803539276,False,False
+2943,Strong blur,1,automobile,8,ship,0.47276127338409424,False,True
+1534,Strong blur,4,deer,2,bird,0.33939412236213684,False,True
+121,Strong blur,3,cat,4,deer,0.3625437617301941,False,True
+7856,Strong blur,6,frog,4,deer,0.39544737339019775,False,True
+1280,Strong blur,3,cat,5,dog,0.42018118500709534,False,True
+2168,Strong blur,5,dog,6,frog,0.2671026885509491,False,False
+2818,Strong blur,5,dog,5,dog,0.422354131937027,True,True
+7114,Strong blur,1,automobile,8,ship,0.5344165563583374,False,True
+223,Strong blur,4,deer,5,dog,0.32669252157211304,False,True
+795,Strong blur,7,horse,2,bird,0.2702813744544983,False,False
+5799,Strong blur,1,automobile,8,ship,0.48268672823905945,False,True
+950,Strong blur,3,cat,2,bird,0.26923975348472595,False,False
+5632,Strong blur,3,cat,3,cat,0.5214079022407532,True,True
+653,Strong blur,6,frog,6,frog,0.5090572237968445,True,True
+8136,Strong blur,3,cat,2,bird,0.21483029425144196,False,False
+3333,Strong blur,2,bird,2,bird,0.4423609673976898,True,True
+921,Strong blur,9,truck,8,ship,0.35161638259887695,False,True
+7502,Strong blur,8,ship,5,dog,0.3105798065662384,False,False
+8968,Strong blur,8,ship,8,ship,0.31155064702033997,True,False
+5497,Strong blur,3,cat,2,bird,0.3377934694290161,False,True
+2379,Strong blur,0,airplane,0,airplane,0.24226677417755127,True,False
+2786,Strong blur,4,deer,4,deer,0.5403406620025635,True,True
+692,Strong blur,2,bird,2,bird,0.6795580387115479,True,True
+3112,Strong blur,0,airplane,8,ship,0.41139963269233704,False,True
+6394,Strong blur,0,airplane,8,ship,0.5153600573539734,False,True
+3574,Strong blur,5,dog,5,dog,0.23071256279945374,True,False
+4365,Strong blur,9,truck,8,ship,0.5245581865310669,False,True
+8240,Strong blur,7,horse,7,horse,0.35850071907043457,True,True
+953,Strong blur,1,automobile,8,ship,0.4667675495147705,False,True
+4843,Strong blur,1,automobile,5,dog,0.31005457043647766,False,False
+9092,Strong blur,6,frog,6,frog,0.390826553106308,True,True
+6526,Strong blur,8,ship,8,ship,0.8222405910491943,True,True
+1049,Strong blur,4,deer,2,bird,0.5172871351242065,False,True
+2879,Strong blur,0,airplane,2,bird,0.4830373227596283,False,True
+7271,Strong blur,7,horse,4,deer,0.3527681231498718,False,True
+8666,Strong blur,0,airplane,8,ship,0.46463966369628906,False,True
+9086,Strong blur,0,airplane,4,deer,0.2857505679130554,False,False
+7283,Strong blur,3,cat,4,deer,0.33220186829566956,False,True
+9206,Strong blur,8,ship,8,ship,0.46551513671875,True,True
+1189,Strong blur,0,airplane,2,bird,0.39520248770713806,False,True
+5381,Strong blur,3,cat,2,bird,0.4582446813583374,False,True
+7128,Strong blur,7,horse,3,cat,0.5149666666984558,False,True
+4577,Strong blur,6,frog,6,frog,0.5061401128768921,True,True
+7413,Strong blur,1,automobile,5,dog,0.260654091835022,False,False
+8486,Strong blur,4,deer,4,deer,0.33108940720558167,True,True
+5043,Strong blur,0,airplane,0,airplane,0.24676266312599182,True,False
+5157,Strong blur,6,frog,4,deer,0.2510230243206024,False,False
+1672,Strong blur,6,frog,4,deer,0.21738943457603455,False,False
+9113,Strong blur,1,automobile,3,cat,0.28786829113960266,False,False
+2533,Strong blur,8,ship,3,cat,0.531069278717041,False,True
+5990,Strong blur,8,ship,2,bird,0.31065815687179565,False,False
+8642,Strong blur,3,cat,6,frog,0.27657803893089294,False,False
+7979,Strong blur,3,cat,3,cat,0.3949023187160492,True,True
+1767,Strong blur,2,bird,2,bird,0.5260531306266785,True,True
+2901,Strong blur,2,bird,4,deer,0.31689220666885376,False,False
+351,Strong blur,1,automobile,1,automobile,0.40170812606811523,True,True
+6789,Strong blur,1,automobile,0,airplane,0.29924580454826355,False,False
+2712,Strong blur,1,automobile,8,ship,0.368547260761261,False,True
+7460,Strong blur,5,dog,5,dog,0.48749175667762756,True,True
+60,Strong blur,7,horse,2,bird,0.3992341160774231,False,True
+8142,Strong blur,7,horse,2,bird,0.2240503430366516,False,False
+946,Strong blur,0,airplane,2,bird,0.3002524673938751,False,False
+193,Strong blur,1,automobile,5,dog,0.3777664601802826,False,True
+8842,Strong blur,4,deer,4,deer,0.278667688369751,True,False
+1577,Strong blur,5,dog,5,dog,0.28956153988838196,True,False
+1334,Strong blur,3,cat,2,bird,0.5444016456604004,False,True
+2723,Strong blur,2,bird,8,ship,0.42992427945137024,False,True
+4672,Strong blur,6,frog,4,deer,0.3164730668067932,False,False
+5091,Strong blur,0,airplane,2,bird,0.433486670255661,False,True
+5772,Strong blur,9,truck,8,ship,0.3482664227485657,False,True
+1124,Strong blur,3,cat,2,bird,0.599585235118866,False,True
+6607,Strong blur,7,horse,4,deer,0.4755721688270569,False,True
+3569,Strong blur,9,truck,6,frog,0.38363656401634216,False,True
+8359,Strong blur,2,bird,2,bird,0.7387519478797913,True,True
+54,Strong blur,8,ship,8,ship,0.9392654895782471,True,True
+6801,Strong blur,6,frog,5,dog,0.27222469449043274,False,False
+5132,Strong blur,1,automobile,2,bird,0.3528408408164978,False,True
+6092,Strong blur,5,dog,5,dog,0.3137560188770294,True,False
+8577,Strong blur,3,cat,4,deer,0.41976046562194824,False,True
+6402,Strong blur,8,ship,8,ship,0.5446507334709167,True,True
+31,Strong blur,5,dog,4,deer,0.3039000928401947,False,False
+160,Strong blur,2,bird,2,bird,0.5008390545845032,True,True
+3691,Strong blur,1,automobile,1,automobile,0.3660356104373932,True,True
+7291,Strong blur,3,cat,5,dog,0.5007506012916565,False,True
+5729,Strong blur,8,ship,8,ship,0.35676640272140503,True,True
+7237,Strong blur,7,horse,2,bird,0.5785118341445923,False,True
+7415,Strong blur,3,cat,4,deer,0.43714582920074463,False,True
+6734,Strong blur,8,ship,8,ship,0.47543254494667053,True,True
+1637,Strong blur,5,dog,4,deer,0.355459064245224,False,True
+1634,Strong blur,6,frog,6,frog,0.2771647572517395,True,False
+5967,Strong blur,9,truck,9,truck,0.5485854148864746,True,True
+7017,Strong blur,1,automobile,8,ship,0.31948378682136536,False,False
+799,Strong blur,2,bird,4,deer,0.3140795826911926,False,False
+6630,Strong blur,7,horse,4,deer,0.2828492820262909,False,False
+6398,Strong blur,6,frog,3,cat,0.23044626414775848,False,False
+6064,Strong blur,5,dog,2,bird,0.28734466433525085,False,False
+231,Strong blur,1,automobile,9,truck,0.5447254776954651,False,True
+4500,Strong blur,3,cat,3,cat,0.26952457427978516,True,False
+6070,Strong blur,8,ship,8,ship,0.48308658599853516,True,True
+6644,Strong blur,0,airplane,2,bird,0.3812927305698395,False,True
+8548,Strong blur,3,cat,5,dog,0.3228391408920288,False,True
+9242,Strong blur,7,horse,3,cat,0.2574382424354553,False,False
+1331,Strong blur,8,ship,8,ship,0.2719169855117798,True,False
+841,Strong blur,0,airplane,0,airplane,0.43535274267196655,True,True
+556,Strong blur,6,frog,6,frog,0.2894161641597748,True,False
+3634,Strong blur,3,cat,2,bird,0.5940340757369995,False,True
+4099,Strong blur,4,deer,6,frog,0.28539174795150757,False,False
+7920,Strong blur,9,truck,8,ship,0.2678798735141754,False,False
+6623,Strong blur,0,airplane,8,ship,0.3042113780975342,False,False
+8681,Strong blur,2,bird,2,bird,0.2650802731513977,True,False
+9075,Strong blur,0,airplane,0,airplane,0.5283479690551758,True,True
+7110,Strong blur,3,cat,5,dog,0.2177060842514038,False,False
+7220,Strong blur,9,truck,2,bird,0.252304345369339,False,False
+4919,Strong blur,8,ship,8,ship,0.8353800177574158,True,True
+8269,Strong blur,8,ship,2,bird,0.28847917914390564,False,False
+6645,Strong blur,6,frog,6,frog,0.24440604448318481,True,False
+2873,Strong blur,9,truck,9,truck,0.6131937503814697,True,True
+6044,Strong blur,7,horse,2,bird,0.3710200786590576,False,True
+9230,Strong blur,2,bird,3,cat,0.21425214409828186,False,False
+9213,Strong blur,2,bird,5,dog,0.4287639856338501,False,True
+5236,Strong blur,0,airplane,8,ship,0.3861653506755829,False,True
+4024,Strong blur,8,ship,2,bird,0.3197002708911896,False,False
+3115,Strong blur,5,dog,2,bird,0.5580687522888184,False,True
+8417,Strong blur,1,automobile,9,truck,0.4681498110294342,False,True
+3643,Strong blur,8,ship,8,ship,0.7991753220558167,True,True
+4149,Strong blur,9,truck,2,bird,0.4178171753883362,False,True
+8868,Strong blur,4,deer,2,bird,0.23900344967842102,False,False
+7520,Strong blur,4,deer,2,bird,0.3364601731300354,False,True
+6312,Strong blur,2,bird,2,bird,0.396016001701355,True,True
+706,Strong blur,2,bird,4,deer,0.2738359570503235,False,False
+1971,Strong blur,4,deer,5,dog,0.3093266487121582,False,False
+4143,Strong blur,5,dog,2,bird,0.36067506670951843,False,True
+6119,Strong blur,1,automobile,8,ship,0.3027428090572357,False,False
+2331,Strong blur,2,bird,2,bird,0.3168741464614868,True,False
+9735,Strong blur,6,frog,8,ship,0.6113952994346619,False,True
+9033,Strong blur,2,bird,2,bird,0.47506409883499146,True,True
+9587,Strong blur,7,horse,8,ship,0.5684057474136353,False,True
+4792,Strong blur,0,airplane,8,ship,0.3652326166629791,False,True
+8239,Strong blur,8,ship,8,ship,0.39565369486808777,True,True
+679,Strong blur,5,dog,2,bird,0.5495761036872864,False,True
+4615,Strong blur,5,dog,2,bird,0.28053152561187744,False,False
+2341,Strong blur,0,airplane,0,airplane,0.3864467144012451,True,True
+9824,Strong blur,1,automobile,8,ship,0.5369168519973755,False,True
+1030,Strong blur,3,cat,9,truck,0.34292298555374146,False,True
+4624,Strong blur,5,dog,5,dog,0.27962613105773926,True,False
+7380,Strong blur,7,horse,2,bird,0.40876495838165283,False,True
+2380,Strong blur,8,ship,8,ship,0.8179017305374146,True,True
+6325,Strong blur,7,horse,4,deer,0.4042515754699707,False,True
+2029,Strong blur,3,cat,4,deer,0.2535298764705658,False,False
+750,Strong blur,9,truck,9,truck,0.5049092769622803,True,True
+2535,Strong blur,0,airplane,5,dog,0.21364571154117584,False,False
+3502,Strong blur,8,ship,8,ship,0.5022651553153992,True,True
+4771,Strong blur,0,airplane,4,deer,0.3676546812057495,False,True
+2509,Strong blur,2,bird,5,dog,0.30165350437164307,False,False
+4401,Strong blur,1,automobile,2,bird,0.333950400352478,False,True
+2147,Strong blur,7,horse,2,bird,0.3066575229167938,False,False
+3085,Strong blur,2,bird,2,bird,0.40257012844085693,True,True
+2693,Strong blur,9,truck,8,ship,0.28982293605804443,False,False
+3138,Strong blur,8,ship,8,ship,0.7517725229263306,True,True
+3066,Strong blur,1,automobile,9,truck,0.5919232964515686,False,True
+9846,Strong blur,8,ship,8,ship,0.7842876315116882,True,True
+473,Strong blur,0,airplane,2,bird,0.41698408126831055,False,True
+734,Strong blur,9,truck,2,bird,0.4045867323875427,False,True
+9050,Strong blur,5,dog,2,bird,0.42335379123687744,False,True
+8640,Strong blur,1,automobile,4,deer,0.24471665918827057,False,False
+4146,Strong blur,2,bird,2,bird,0.5135856866836548,True,True
+9889,Strong blur,8,ship,8,ship,0.42436516284942627,True,True
+2277,Strong blur,5,dog,5,dog,0.6564753651618958,True,True
+8838,Strong blur,8,ship,8,ship,0.8529698848724365,True,True
+1675,Strong blur,5,dog,5,dog,0.3174762725830078,True,False
+2954,Strong blur,9,truck,4,deer,0.37016233801841736,False,True
+5168,Strong blur,7,horse,7,horse,0.269239217042923,True,False
+5732,Strong blur,3,cat,5,dog,0.27643463015556335,False,False
+414,Strong blur,1,automobile,0,airplane,0.3486110270023346,False,True
+1779,Strong blur,3,cat,2,bird,0.46841195225715637,False,True
+9155,Strong blur,5,dog,3,cat,0.3736642301082611,False,True
+8442,Strong blur,6,frog,2,bird,0.31107836961746216,False,False
+9366,Strong blur,2,bird,4,deer,0.24778319895267487,False,False
+9533,Strong blur,0,airplane,2,bird,0.3817940950393677,False,True
+4492,Strong blur,8,ship,8,ship,0.937925398349762,True,True
+7773,Strong blur,4,deer,4,deer,0.26874840259552,True,False
+2036,Strong blur,5,dog,3,cat,0.2677386701107025,False,False
+4060,Strong blur,6,frog,3,cat,0.5989173054695129,False,True
+8538,Strong blur,7,horse,2,bird,0.5771163702011108,False,True
+2835,Strong blur,4,deer,8,ship,0.4610799252986908,False,True
+4446,Strong blur,0,airplane,1,automobile,0.3893289864063263,False,True
+9127,Strong blur,8,ship,8,ship,0.5312319397926331,True,True
+2394,Strong blur,6,frog,4,deer,0.41695156693458557,False,True
+3554,Strong blur,1,automobile,1,automobile,0.3050929605960846,True,False
+2815,Strong blur,3,cat,2,bird,0.24448975920677185,False,False
+1389,Strong blur,5,dog,4,deer,0.5271096229553223,False,True
+3260,Strong blur,7,horse,4,deer,0.19519849121570587,False,False
+9554,Strong blur,7,horse,7,horse,0.5506710410118103,True,True
+6509,Strong blur,9,truck,1,automobile,0.37101882696151733,False,True
+5970,Strong blur,1,automobile,8,ship,0.4754696190357208,False,True
+1260,Strong blur,1,automobile,4,deer,0.28897371888160706,False,False
+916,Strong blur,3,cat,7,horse,0.19931553304195404,False,False
+4633,Strong blur,1,automobile,8,ship,0.27501770853996277,False,False
+531,Strong blur,0,airplane,5,dog,0.3732806444168091,False,True
+6544,Strong blur,0,airplane,8,ship,0.38526439666748047,False,True
+5433,Strong blur,3,cat,5,dog,0.4171255826950073,False,True
+6694,Strong blur,3,cat,4,deer,0.42929139733314514,False,True
+5159,Strong blur,6,frog,4,deer,0.3356129229068756,False,True
+2252,Strong blur,3,cat,3,cat,0.4608724117279053,True,True
+3458,Strong blur,5,dog,3,cat,0.2994735538959503,False,False
+2209,Strong blur,4,deer,4,deer,0.5626018047332764,True,True
+8847,Strong blur,5,dog,4,deer,0.5595735907554626,False,True
+7505,Strong blur,7,horse,5,dog,0.492551326751709,False,True
+7201,Strong blur,4,deer,2,bird,0.2615537941455841,False,False
+5587,Strong blur,0,airplane,8,ship,0.42974796891212463,False,True
+1497,Strong blur,8,ship,5,dog,0.35901403427124023,False,True
+5161,Strong blur,3,cat,3,cat,0.42873457074165344,True,True
+7175,Strong blur,7,horse,5,dog,0.2637206017971039,False,False
+9873,Strong blur,2,bird,2,bird,0.21731676161289215,True,False
+110,Strong blur,4,deer,4,deer,0.5058277249336243,True,True
+449,Strong blur,2,bird,2,bird,0.6082929372787476,True,True
+9641,Strong blur,6,frog,2,bird,0.42228204011917114,False,True
+155,Strong blur,5,dog,5,dog,0.570607602596283,True,True
+2737,Strong blur,8,ship,8,ship,0.5190010666847229,True,True
+7127,Strong blur,5,dog,5,dog,0.43951666355133057,True,True
+2810,Strong blur,9,truck,2,bird,0.2815990149974823,False,False
+8911,Strong blur,4,deer,8,ship,0.4063921570777893,False,True
+7042,Strong blur,8,ship,8,ship,0.7163527607917786,True,True
+8257,Strong blur,3,cat,4,deer,0.306382417678833,False,False
+6577,Strong blur,1,automobile,3,cat,0.3657182455062866,False,True
+6659,Strong blur,1,automobile,8,ship,0.2937466502189636,False,False
+1768,Strong blur,2,bird,2,bird,0.27115628123283386,True,False
+9342,Strong blur,6,frog,4,deer,0.45533037185668945,False,True
+7418,Strong blur,8,ship,4,deer,0.40931496024131775,False,True
+4245,Strong blur,1,automobile,2,bird,0.33844950795173645,False,True
+1079,Strong blur,6,frog,3,cat,0.3795100152492523,False,True
+9883,Strong blur,7,horse,2,bird,0.2994804084300995,False,False
+3896,Strong blur,7,horse,2,bird,0.3991122841835022,False,True
+3897,Strong blur,0,airplane,7,horse,0.3562862277030945,False,True
+242,Strong blur,8,ship,2,bird,0.2555367946624756,False,False
+8995,Strong blur,9,truck,4,deer,0.33000507950782776,False,True
+6818,Strong blur,7,horse,5,dog,0.21021564304828644,False,False
+5969,Strong blur,5,dog,2,bird,0.5444314479827881,False,True
+3639,Strong blur,7,horse,2,bird,0.565315306186676,False,True
+3523,Strong blur,4,deer,2,bird,0.29043781757354736,False,False
+6155,Strong blur,8,ship,8,ship,0.41389256715774536,True,True
+1782,Strong blur,3,cat,5,dog,0.5033760666847229,False,True
+5399,Strong blur,6,frog,8,ship,0.3465537428855896,False,True
+107,Strong blur,6,frog,6,frog,0.29923108220100403,True,False
+2852,Strong blur,2,bird,2,bird,0.4197552502155304,True,True
+2994,Strong blur,8,ship,8,ship,0.6278877854347229,True,True
+4207,Strong blur,1,automobile,8,ship,0.4903133809566498,False,True
+610,Strong blur,6,frog,6,frog,0.4246068298816681,True,True
+8643,Strong blur,0,airplane,8,ship,0.3771860599517822,False,True
+534,Strong blur,6,frog,6,frog,0.22497142851352692,True,False
+3571,Strong blur,5,dog,3,cat,0.3300674259662628,False,True
+2045,Strong blur,1,automobile,2,bird,0.3354817032814026,False,True
+9030,Strong blur,2,bird,2,bird,0.45987528562545776,True,True
+4354,Strong blur,7,horse,5,dog,0.22332370281219482,False,False
+4020,Strong blur,8,ship,8,ship,0.7261870503425598,True,True
+4328,Strong blur,0,airplane,4,deer,0.30585670471191406,False,False
+9915,Strong blur,2,bird,2,bird,0.6562813520431519,True,True
+1735,Strong blur,0,airplane,0,airplane,0.18484948575496674,True,False
+172,Strong blur,9,truck,2,bird,0.26343342661857605,False,False
+9573,Strong blur,2,bird,2,bird,0.2681397497653961,True,False
+881,Strong blur,4,deer,5,dog,0.26490288972854614,False,False
+9839,Strong blur,3,cat,5,dog,0.2888769805431366,False,False
+77,Strong blur,3,cat,5,dog,0.5333926677703857,False,True
+7081,Strong blur,4,deer,2,bird,0.27254006266593933,False,False
+2157,Strong blur,3,cat,5,dog,0.2939431369304657,False,False
+2333,Strong blur,6,frog,6,frog,0.4921497702598572,True,True
+7831,Strong blur,2,bird,4,deer,0.3384552001953125,False,True
+6286,Strong blur,8,ship,2,bird,0.434659481048584,False,True
+275,Strong blur,5,dog,2,bird,0.37999194860458374,False,True
+3837,Strong blur,9,truck,4,deer,0.48941001296043396,False,True
+6856,Strong blur,6,frog,3,cat,0.4425986111164093,False,True
+9737,Strong blur,5,dog,2,bird,0.2993149757385254,False,False
+7870,Strong blur,6,frog,4,deer,0.2713906168937683,False,False
+6507,Strong blur,4,deer,2,bird,0.45365971326828003,False,True
+9582,Strong blur,5,dog,2,bird,0.27293479442596436,False,False
+6263,Strong blur,2,bird,2,bird,0.3062000572681427,True,False
+420,Strong blur,4,deer,4,deer,0.3700827658176422,True,True
+6822,Strong blur,4,deer,2,bird,0.3188658356666565,False,False
+6977,Strong blur,7,horse,2,bird,0.3492845892906189,False,True
+6662,Strong blur,6,frog,4,deer,0.35405805706977844,False,True
+7731,Strong blur,1,automobile,2,bird,0.22234155237674713,False,False
+580,Strong blur,4,deer,4,deer,0.3820383846759796,True,True
+4749,Strong blur,2,bird,2,bird,0.3654515743255615,True,True
+6331,Strong blur,0,airplane,0,airplane,0.6046516299247742,True,True
+9807,Strong blur,1,automobile,2,bird,0.2605060636997223,False,False
+3877,Strong blur,4,deer,4,deer,0.3167281448841095,True,False
+9423,Strong blur,2,bird,4,deer,0.35619810223579407,False,True
+5947,Strong blur,5,dog,5,dog,0.5134599208831787,True,True
+7004,Strong blur,3,cat,4,deer,0.4950019419193268,False,True
+202,Strong blur,8,ship,8,ship,0.34692540764808655,True,True
+7633,Strong blur,7,horse,2,bird,0.4505406320095062,False,True
+1462,Strong blur,4,deer,4,deer,0.34766238927841187,True,True
+1584,Strong blur,7,horse,4,deer,0.651634931564331,False,True
+8427,Strong blur,2,bird,4,deer,0.44253385066986084,False,True
+4048,Strong blur,5,dog,4,deer,0.47322288155555725,False,True
+2919,Strong blur,8,ship,8,ship,0.7950618267059326,True,True
+4071,Strong blur,3,cat,6,frog,0.3645550012588501,False,True
+2751,Strong blur,2,bird,2,bird,0.4005512297153473,True,True
+255,Strong blur,0,airplane,4,deer,0.2594641447067261,False,False
+7119,Strong blur,5,dog,8,ship,0.7594246864318848,False,True
+7944,Strong blur,2,bird,2,bird,0.6694257259368896,True,True
+7537,Strong blur,4,deer,2,bird,0.39548105001449585,False,True
+5716,Strong blur,0,airplane,0,airplane,0.3649723529815674,True,True
+7362,Strong blur,9,truck,5,dog,0.3543056845664978,False,True
+4088,Strong blur,7,horse,7,horse,0.26068583130836487,True,False
+1480,Strong blur,1,automobile,5,dog,0.4430882930755615,False,True
+5512,Strong blur,9,truck,8,ship,0.44786131381988525,False,True
+7463,Strong blur,2,bird,0,airplane,0.5727019906044006,False,True
+2501,Strong blur,4,deer,6,frog,0.33135074377059937,False,True
+7554,Strong blur,7,horse,3,cat,0.3925769329071045,False,True
+9209,Strong blur,9,truck,2,bird,0.3806975185871124,False,True
+8778,Strong blur,3,cat,8,ship,0.31364190578460693,False,False
+8189,Strong blur,8,ship,4,deer,0.5015788674354553,False,True
+5921,Strong blur,7,horse,2,bird,0.33717259764671326,False,True
+1432,Strong blur,9,truck,8,ship,0.4919065237045288,False,True
+9054,Strong blur,8,ship,4,deer,0.2600748538970947,False,False
+1253,Strong blur,8,ship,5,dog,0.28660881519317627,False,False
+4189,Strong blur,1,automobile,8,ship,0.3337414562702179,False,True
+7452,Strong blur,4,deer,4,deer,0.5748077630996704,True,True
+2729,Strong blur,5,dog,3,cat,0.37561821937561035,False,True
+3832,Strong blur,7,horse,4,deer,0.24198758602142334,False,False
+3879,Strong blur,7,horse,7,horse,0.31957584619522095,True,False
+3521,Strong blur,8,ship,8,ship,0.3544721007347107,True,True
+2283,Strong blur,4,deer,6,frog,0.3436136245727539,False,True
+9107,Strong blur,5,dog,8,ship,0.2326793223619461,False,False
+1869,Strong blur,8,ship,8,ship,0.6050224900245667,True,True
+5345,Strong blur,4,deer,4,deer,0.3022686839103699,True,False
+9594,Strong blur,9,truck,4,deer,0.5618641376495361,False,True
+9569,Strong blur,6,frog,3,cat,0.34377801418304443,False,True
+8443,Strong blur,2,bird,2,bird,0.26139724254608154,True,False
+4195,Strong blur,3,cat,2,bird,0.32997065782546997,False,True
+2862,Strong blur,6,frog,5,dog,0.3620442748069763,False,True
+3445,Strong blur,0,airplane,5,dog,0.251346230506897,False,False
+1310,Strong blur,0,airplane,8,ship,0.6786425709724426,False,True
+1631,Strong blur,1,automobile,0,airplane,0.23586055636405945,False,False
+9774,Strong blur,5,dog,2,bird,0.2596241235733032,False,False
+417,Strong blur,7,horse,5,dog,0.42251259088516235,False,True
+9451,Strong blur,8,ship,0,airplane,0.28845059871673584,False,False
+1972,Strong blur,6,frog,5,dog,0.3223109543323517,False,True
+2127,Strong blur,2,bird,5,dog,0.21771389245986938,False,False
+5242,Strong blur,0,airplane,0,airplane,0.3761323094367981,True,True
+865,Strong blur,1,automobile,8,ship,0.559366762638092,False,True
+8465,Strong blur,9,truck,2,bird,0.354746013879776,False,True
+9917,Strong blur,2,bird,3,cat,0.30430784821510315,False,False
+7769,Strong blur,4,deer,4,deer,0.3620472252368927,True,True
+7242,Strong blur,7,horse,2,bird,0.29012995958328247,False,False
+7057,Strong blur,6,frog,6,frog,0.44072458148002625,True,True
+7933,Strong blur,3,cat,2,bird,0.2694050669670105,False,False
+2454,Strong blur,1,automobile,8,ship,0.33840373158454895,False,True
+1267,Strong blur,4,deer,4,deer,0.36459821462631226,True,True
+2616,Strong blur,1,automobile,8,ship,0.5043048858642578,False,True
+7541,Strong blur,0,airplane,2,bird,0.4361441731452942,False,True
+7037,Strong blur,7,horse,8,ship,0.34437310695648193,False,True
+7336,Strong blur,5,dog,4,deer,0.2868553400039673,False,False
+9476,Strong blur,8,ship,8,ship,0.8653688430786133,True,True
+2999,Strong blur,6,frog,6,frog,0.3438210189342499,True,True
+9727,Strong blur,6,frog,4,deer,0.4010758399963379,False,True
+2131,Strong blur,7,horse,7,horse,0.273250013589859,True,False
+1836,Strong blur,4,deer,4,deer,0.332358181476593,True,True
+4420,Strong blur,5,dog,3,cat,0.2847355902194977,False,False
+7038,Strong blur,0,airplane,8,ship,0.4621717631816864,False,True
+4688,Strong blur,7,horse,4,deer,0.22491946816444397,False,False
+7538,Strong blur,5,dog,4,deer,0.3268702030181885,False,True
+9584,Strong blur,3,cat,3,cat,0.2483057975769043,True,False
+922,Strong blur,9,truck,9,truck,0.39889562129974365,True,True
+874,Strong blur,3,cat,5,dog,0.5184348821640015,False,True
+5131,Strong blur,6,frog,4,deer,0.321332186460495,False,False
+9524,Strong blur,4,deer,4,deer,0.6407253742218018,True,True
+8514,Strong blur,7,horse,4,deer,0.2838679254055023,False,False
+2858,Strong blur,4,deer,4,deer,0.5473681092262268,True,True
+6925,Strong blur,2,bird,2,bird,0.46211370825767517,True,True
+4800,Strong blur,9,truck,9,truck,0.4653327167034149,True,True
+8233,Strong blur,4,deer,4,deer,0.4665498733520508,True,True
+90,Strong blur,0,airplane,8,ship,0.3567907214164734,False,True
+807,Strong blur,4,deer,6,frog,0.4146357476711273,False,True
+7405,Strong blur,7,horse,4,deer,0.33327916264533997,False,True
+4731,Strong blur,4,deer,4,deer,0.34299349784851074,True,True
+4222,Strong blur,8,ship,8,ship,0.3960837721824646,True,True
+9057,Strong blur,8,ship,8,ship,0.32429125905036926,True,True
+3702,Strong blur,1,automobile,4,deer,0.570598304271698,False,True
+8052,Strong blur,7,horse,5,dog,0.3399396538734436,False,True
+4603,Strong blur,6,frog,4,deer,0.2648845314979553,False,False
+9956,Strong blur,0,airplane,2,bird,0.43432050943374634,False,True
+9849,Strong blur,0,airplane,2,bird,0.4841472804546356,False,True
+7173,Strong blur,1,automobile,4,deer,0.35391783714294434,False,True
+1943,Strong blur,8,ship,8,ship,0.5549038648605347,True,True
+8845,Strong blur,2,bird,2,bird,0.4241570234298706,True,True
+5835,Strong blur,3,cat,4,deer,0.3410387635231018,False,True
+7043,Strong blur,6,frog,5,dog,0.25919109582901,False,False
+7910,Strong blur,3,cat,3,cat,0.4460761845111847,True,True
+6857,Strong blur,2,bird,5,dog,0.31940019130706787,False,False
+9857,Strong blur,0,airplane,2,bird,0.3115819990634918,False,False
+6665,Strong blur,4,deer,3,cat,0.2547301650047302,False,False
+5479,Strong blur,2,bird,2,bird,0.25743722915649414,True,False
+9013,Strong blur,7,horse,4,deer,0.2632812559604645,False,False
+6689,Strong blur,8,ship,4,deer,0.46570494771003723,False,True
+7448,Strong blur,9,truck,1,automobile,0.4773930311203003,False,True
+9517,Strong blur,9,truck,4,deer,0.2438594251871109,False,False
+4806,Strong blur,1,automobile,2,bird,0.45672133564949036,False,True
+1222,Strong blur,9,truck,2,bird,0.35789987444877625,False,True
+9463,Strong blur,9,truck,8,ship,0.6024499535560608,False,True
+8219,Strong blur,3,cat,3,cat,0.252117395401001,True,False
+8975,Strong blur,8,ship,8,ship,0.773425817489624,True,True
+5150,Strong blur,4,deer,4,deer,0.37966328859329224,True,True
+3108,Strong blur,8,ship,4,deer,0.23593230545520782,False,False
+6157,Strong blur,0,airplane,2,bird,0.27631843090057373,False,False
+9507,Strong blur,0,airplane,0,airplane,0.6261670589447021,True,True
+8578,Strong blur,2,bird,5,dog,0.5754306316375732,False,True
+8916,Strong blur,6,frog,4,deer,0.32763710618019104,False,True
+175,Strong blur,9,truck,9,truck,0.35229992866516113,True,True
+1874,Strong blur,8,ship,0,airplane,0.4324665069580078,False,True
+8348,Strong blur,6,frog,5,dog,0.3140186667442322,False,False
+4177,Strong blur,6,frog,5,dog,0.23188738524913788,False,False
+1427,Strong blur,9,truck,3,cat,0.24797874689102173,False,False
+8007,Strong blur,0,airplane,5,dog,0.25833049416542053,False,False
+6204,Strong blur,4,deer,2,bird,0.32668355107307434,False,True
+9938,Strong blur,9,truck,9,truck,0.28003934025764465,True,False
+6582,Strong blur,4,deer,4,deer,0.5789580941200256,True,True
+6274,Strong blur,9,truck,5,dog,0.30881109833717346,False,False
+5718,Strong blur,1,automobile,2,bird,0.2305864542722702,False,False
+8286,Strong blur,7,horse,2,bird,0.3106619417667389,False,False
+9135,Strong blur,7,horse,2,bird,0.3044133186340332,False,False
+6549,Strong blur,0,airplane,8,ship,0.40819066762924194,False,True
+8343,Strong blur,3,cat,3,cat,0.3513938784599304,True,True
+1956,Strong blur,7,horse,7,horse,0.3549731969833374,True,True
+2189,Strong blur,2,bird,2,bird,0.5259872674942017,True,True
+9442,Strong blur,4,deer,4,deer,0.2491198629140854,True,False
+6194,Strong blur,1,automobile,2,bird,0.37682467699050903,False,True
+9403,Strong blur,9,truck,5,dog,0.3443027138710022,False,True
+2734,Strong blur,7,horse,5,dog,0.35974210500717163,False,True
+3935,Strong blur,4,deer,7,horse,0.3424714505672455,False,True
+6980,Strong blur,0,airplane,8,ship,0.2948615550994873,False,False
+2177,Strong blur,9,truck,5,dog,0.30044832825660706,False,False
+6036,Strong blur,0,airplane,0,airplane,0.2228579819202423,True,False
+4946,Strong blur,4,deer,2,bird,0.3019263744354248,False,False
+4386,Strong blur,6,frog,2,bird,0.30177292227745056,False,False
+2187,Strong blur,5,dog,2,bird,0.3114427328109741,False,False
+9040,Strong blur,2,bird,5,dog,0.3056107461452484,False,False
+1752,Strong blur,5,dog,3,cat,0.33219078183174133,False,True
+7012,Strong blur,7,horse,7,horse,0.38214296102523804,True,True
+7433,Strong blur,5,dog,5,dog,0.5008009076118469,True,True
+3827,Strong blur,4,deer,4,deer,0.3311029374599457,True,True
+1895,Strong blur,8,ship,4,deer,0.33909517526626587,False,True
+4340,Strong blur,0,airplane,4,deer,0.38319021463394165,False,True
+8936,Strong blur,9,truck,8,ship,0.3828498125076294,False,True
+8294,Strong blur,8,ship,8,ship,0.9482427835464478,True,True
+663,Strong blur,6,frog,6,frog,0.38824936747550964,True,True
+2944,Strong blur,9,truck,2,bird,0.39933347702026367,False,True
+7875,Strong blur,2,bird,2,bird,0.4414227306842804,True,True
+7595,Strong blur,1,automobile,2,bird,0.20561513304710388,False,False
+6349,Strong blur,0,airplane,2,bird,0.45992594957351685,False,True
+443,Strong blur,9,truck,8,ship,0.6382243633270264,False,True
+4639,Strong blur,0,airplane,4,deer,0.31164467334747314,False,False
+9764,Strong blur,2,bird,2,bird,0.37836509943008423,True,True
+5770,Strong blur,8,ship,8,ship,0.5807518362998962,True,True
+9307,Strong blur,7,horse,2,bird,0.3884577453136444,False,True
+1168,Strong blur,3,cat,4,deer,0.3141855001449585,False,False
+2760,Strong blur,2,bird,2,bird,0.29460641741752625,True,False
+2507,Strong blur,0,airplane,3,cat,0.20109497010707855,False,False
+9601,Strong blur,1,automobile,5,dog,0.6250292062759399,False,True
+2921,Strong blur,8,ship,8,ship,0.9252288937568665,True,True
+2459,Strong blur,5,dog,5,dog,0.5129147171974182,True,True
+9368,Strong blur,1,automobile,8,ship,0.29728075861930847,False,False
+9957,Strong blur,0,airplane,0,airplane,0.5023422837257385,True,True
+3890,Strong blur,7,horse,4,deer,0.5409911870956421,False,True
+1997,Strong blur,9,truck,0,airplane,0.4195346534252167,False,True
+8284,Strong blur,2,bird,2,bird,0.33233022689819336,True,True
+721,Strong blur,8,ship,8,ship,0.5143905282020569,True,True
+323,Strong blur,3,cat,2,bird,0.24298103153705597,False,False
+2804,Strong blur,3,cat,2,bird,0.2218187153339386,False,False
+9469,Strong blur,0,airplane,4,deer,0.24381417036056519,False,False
+3878,Strong blur,5,dog,5,dog,0.39580926299095154,True,True
+6591,Strong blur,5,dog,4,deer,0.2791098356246948,False,False
+2855,Strong blur,3,cat,5,dog,0.5431463122367859,False,True
+9598,Strong blur,9,truck,1,automobile,0.2637890875339508,False,False
+2861,Strong blur,5,dog,5,dog,0.4109165072441101,True,True
+7372,Strong blur,5,dog,8,ship,0.5015876889228821,False,True
+2657,Strong blur,7,horse,4,deer,0.2921590805053711,False,False
+1589,Strong blur,6,frog,6,frog,0.29756876826286316,True,False
+5165,Strong blur,2,bird,2,bird,0.604616105556488,True,True
+5564,Strong blur,6,frog,8,ship,0.31478846073150635,False,False
+3846,Strong blur,9,truck,5,dog,0.31135135889053345,False,False
+9386,Strong blur,4,deer,4,deer,0.40116095542907715,True,True
+8603,Strong blur,1,automobile,5,dog,0.28386685252189636,False,False
+1568,Strong blur,0,airplane,0,airplane,0.20135726034641266,True,False
+2642,Strong blur,7,horse,2,bird,0.313206285238266,False,False
+5336,Strong blur,3,cat,3,cat,0.4922236204147339,True,True
+9041,Strong blur,5,dog,3,cat,0.28799769282341003,False,False
+1311,Strong blur,8,ship,8,ship,0.8892197012901306,True,True
+1369,Strong blur,8,ship,8,ship,0.8759167194366455,True,True
+2401,Strong blur,3,cat,5,dog,0.4366747736930847,False,True
+7573,Strong blur,1,automobile,8,ship,0.30435511469841003,False,False
+6512,Strong blur,2,bird,5,dog,0.27449432015419006,False,False
+9243,Strong blur,3,cat,3,cat,0.33920878171920776,True,True
+2646,Strong blur,3,cat,3,cat,0.40275534987449646,True,True
+1301,Strong blur,1,automobile,1,automobile,0.6460182070732117,True,True
+1881,Strong blur,9,truck,9,truck,0.32575705647468567,True,True
+4028,Strong blur,0,airplane,2,bird,0.42252928018569946,False,True
+8875,Strong blur,8,ship,3,cat,0.3929081857204437,False,True
+2247,Strong blur,5,dog,2,bird,0.3381386697292328,False,True
+5210,Strong blur,5,dog,5,dog,0.3394716680049896,True,True
+2927,Strong blur,8,ship,0,airplane,0.7544856667518616,False,True
+6435,Strong blur,9,truck,8,ship,0.7533572912216187,False,True
+1169,Strong blur,7,horse,4,deer,0.3278754651546478,False,True
+3340,Strong blur,6,frog,6,frog,0.2813452184200287,True,False
+8413,Strong blur,9,truck,2,bird,0.33031079173088074,False,True
+3365,Strong blur,9,truck,9,truck,0.3431355655193329,True,True
+1148,Strong blur,2,bird,4,deer,0.3335162103176117,False,True
+9349,Strong blur,9,truck,8,ship,0.5791049003601074,False,True
+2856,Strong blur,2,bird,5,dog,0.2871481776237488,False,False
+9464,Strong blur,4,deer,4,deer,0.4562642574310303,True,True
+9835,Strong blur,7,horse,5,dog,0.21858546137809753,False,False
+8271,Strong blur,3,cat,3,cat,0.3598814010620117,True,True
+3562,Strong blur,8,ship,8,ship,0.7271607518196106,True,True
+9365,Strong blur,6,frog,6,frog,0.30125129222869873,True,False
+5313,Strong blur,3,cat,4,deer,0.25071439146995544,False,False
+5994,Strong blur,4,deer,4,deer,0.2267438918352127,True,False
+8943,Strong blur,7,horse,5,dog,0.3048158884048462,False,False
+9461,Strong blur,4,deer,4,deer,0.37964963912963867,True,True
+7044,Strong blur,4,deer,5,dog,0.4843803942203522,False,True
+9472,Strong blur,8,ship,8,ship,0.2562873959541321,True,False
+1119,Strong blur,7,horse,4,deer,0.40063467621803284,False,True
+6317,Strong blur,9,truck,2,bird,0.2864803671836853,False,False
+3987,Strong blur,1,automobile,9,truck,0.24984699487686157,False,False
+9621,Strong blur,6,frog,6,frog,0.2211313545703888,True,False
+6043,Strong blur,5,dog,2,bird,0.5849390625953674,False,True
+9894,Strong blur,1,automobile,2,bird,0.24108931422233582,False,False
+9190,Strong blur,3,cat,5,dog,0.2430954873561859,False,False
+8648,Strong blur,1,automobile,8,ship,0.33462992310523987,False,True
+6861,Strong blur,8,ship,2,bird,0.2524707317352295,False,False
+654,Strong blur,9,truck,3,cat,0.40697598457336426,False,True
+9813,Strong blur,1,automobile,1,automobile,0.34009283781051636,True,True
+1187,Strong blur,1,automobile,2,bird,0.23361970484256744,False,False
+9234,Strong blur,2,bird,2,bird,0.31062251329421997,True,False
+7033,Strong blur,8,ship,8,ship,0.6936013102531433,True,True
+5082,Strong blur,6,frog,4,deer,0.21993637084960938,False,False
+7758,Strong blur,7,horse,7,horse,0.33459141850471497,True,True
+9285,Strong blur,8,ship,8,ship,0.8535024523735046,True,True
+8421,Strong blur,2,bird,3,cat,0.40641576051712036,False,True
+5276,Strong blur,9,truck,8,ship,0.4649929106235504,False,True
+3074,Strong blur,1,automobile,4,deer,0.2508332133293152,False,False
+8415,Strong blur,0,airplane,0,airplane,0.37215375900268555,True,True
+1164,Strong blur,8,ship,8,ship,0.48330187797546387,True,True
+5759,Strong blur,9,truck,5,dog,0.27675601840019226,False,False
+4656,Strong blur,9,truck,8,ship,0.22818635404109955,False,False
+2765,Strong blur,9,truck,8,ship,0.2938810884952545,False,False
+9841,Strong blur,0,airplane,0,airplane,0.6318807601928711,True,True
+3174,Strong blur,2,bird,1,automobile,0.26469990611076355,False,False
+5349,Strong blur,3,cat,3,cat,0.29271650314331055,True,False
+1063,Strong blur,4,deer,6,frog,0.3046293258666992,False,False
+8689,Strong blur,6,frog,6,frog,0.3794797956943512,True,True
+7962,Strong blur,3,cat,5,dog,0.3399578928947449,False,True
+925,Strong blur,5,dog,3,cat,0.48780885338783264,False,True
+9854,Strong blur,9,truck,9,truck,0.4747278392314911,True,True
+2198,Strong blur,8,ship,8,ship,0.1904989778995514,True,False
+4586,Strong blur,0,airplane,2,bird,0.5367092490196228,False,True
+1044,Strong blur,8,ship,8,ship,0.8430080413818359,True,True
+3483,Strong blur,0,airplane,2,bird,0.44515344500541687,False,True
+2875,Strong blur,1,automobile,8,ship,0.4826882481575012,False,True
+7733,Strong blur,0,airplane,0,airplane,0.6460456252098083,True,True
+1566,Strong blur,7,horse,2,bird,0.3683970868587494,False,True
+2415,Strong blur,6,frog,3,cat,0.26589488983154297,False,False
+3265,Strong blur,8,ship,8,ship,0.7561585307121277,True,True
+4198,Strong blur,8,ship,0,airplane,0.46137699484825134,False,True
+8026,Strong blur,0,airplane,8,ship,0.7957212328910828,False,True
+2847,Strong blur,8,ship,5,dog,0.2819458246231079,False,False
+7072,Strong blur,8,ship,8,ship,0.35482147336006165,True,True
+2321,Strong blur,2,bird,8,ship,0.27292829751968384,False,False
+1562,Strong blur,6,frog,6,frog,0.38054507970809937,True,True
+9322,Strong blur,2,bird,2,bird,0.40432801842689514,True,True
+9891,Strong blur,2,bird,2,bird,0.3251258134841919,True,True
+49,Strong blur,6,frog,6,frog,0.3033131957054138,True,False
+8227,Strong blur,7,horse,4,deer,0.4172550439834595,False,True
+7803,Strong blur,0,airplane,0,airplane,0.4570557773113251,True,True
+9195,Strong blur,6,frog,6,frog,0.25405624508857727,True,False
+7720,Strong blur,5,dog,5,dog,0.4952458441257477,True,True
+5380,Strong blur,1,automobile,9,truck,0.6901692748069763,False,True
+2519,Strong blur,4,deer,5,dog,0.25104498863220215,False,False
+2630,Strong blur,2,bird,2,bird,0.44813358783721924,True,True
+748,Strong blur,2,bird,2,bird,0.331938773393631,True,True
+7757,Strong blur,6,frog,6,frog,0.4079543650150299,True,True
+1038,Strong blur,2,bird,2,bird,0.4501406252384186,True,True
+6707,Strong blur,2,bird,2,bird,0.4772860109806061,True,True
+4181,Strong blur,0,airplane,0,airplane,0.25574594736099243,True,False
+3394,Strong blur,1,automobile,6,frog,0.37901973724365234,False,True
+6756,Strong blur,5,dog,5,dog,0.4979632496833801,True,True
+6525,Strong blur,3,cat,5,dog,0.3398466408252716,False,True
+1984,Strong blur,7,horse,5,dog,0.33878737688064575,False,True
+7911,Strong blur,2,bird,5,dog,0.33449676632881165,False,True
+1359,Strong blur,9,truck,1,automobile,0.45486798882484436,False,True
+6610,Strong blur,8,ship,8,ship,0.7568261623382568,True,True
+6420,Strong blur,7,horse,5,dog,0.38663458824157715,False,True
+858,Strong blur,7,horse,4,deer,0.2821255326271057,False,False
+21,Strong blur,0,airplane,2,bird,0.6289462447166443,False,True
+5802,Strong blur,6,frog,2,bird,0.31864190101623535,False,False
+9941,Strong blur,1,automobile,2,bird,0.3001684546470642,False,False
+7270,Strong blur,9,truck,9,truck,0.21712948381900787,True,False
+5899,Strong blur,1,automobile,2,bird,0.4169090986251831,False,True
+9398,Strong blur,8,ship,5,dog,0.38508763909339905,False,True
+1468,Strong blur,3,cat,5,dog,0.37663596868515015,False,True
+7166,Strong blur,1,automobile,1,automobile,0.42876315116882324,True,True
+4735,Strong blur,8,ship,8,ship,0.3619190752506256,True,True
+3662,Strong blur,6,frog,4,deer,0.3863641917705536,False,True
+1457,Strong blur,1,automobile,8,ship,0.6382824778556824,False,True
+7710,Strong blur,9,truck,8,ship,0.2798701226711273,False,False
+1197,Strong blur,0,airplane,2,bird,0.3254314661026001,False,True
+6755,Strong blur,9,truck,7,horse,0.39674264192581177,False,True
+8821,Strong blur,7,horse,2,bird,0.43749967217445374,False,True
+8553,Strong blur,7,horse,4,deer,0.31396031379699707,False,False
+3046,Strong blur,8,ship,8,ship,0.6746056079864502,True,True
+2752,Strong blur,3,cat,4,deer,0.40645647048950195,False,True
+4733,Strong blur,6,frog,5,dog,0.268660306930542,False,False
+3512,Strong blur,4,deer,4,deer,0.36785638332366943,True,True
+3532,Strong blur,5,dog,5,dog,0.5159812569618225,True,True
+7007,Strong blur,9,truck,9,truck,0.4090946316719055,True,True
+3893,Strong blur,9,truck,9,truck,0.2421954721212387,True,False
+2348,Strong blur,4,deer,0,airplane,0.3654782176017761,False,True
+622,Strong blur,1,automobile,1,automobile,0.3812617063522339,True,True
+4628,Strong blur,5,dog,5,dog,0.5091156363487244,True,True
+127,Strong blur,3,cat,3,cat,0.5406746864318848,True,True
+3504,Strong blur,9,truck,9,truck,0.25080928206443787,True,False
